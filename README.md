@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="docs/logo.png" width="128" alt="YOL AI loqosu">
+
 # YOL AI
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-[![Yüklə](https://img.shields.io/badge/Y%C3%9CKL%C6%8F-YOL%20AI%201.9-22e6dc?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.9.apk)
+[![Yüklə](https://img.shields.io/badge/Y%C3%9CKL%C6%8F-YOL%20AI%201.10-22e6dc?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.10.apk)
 
 Android 6.0 və yuxarı · 34 MB · Azərbaycanca, Русский, English
 
@@ -34,15 +36,15 @@ Android 6.0 və yuxarı · 34 MB · Azərbaycanca, Русский, English
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-Köhnə versiya varsa: Ayarlar → Proqram haqqında → Yeniləməni yoxla. Məlumatlarınız qalır.
+Köhnə versiya varsa: ana ekrandakı "Yeni versiya" kartında yeniləyin. 1.10-dan sonra proqram özü yükləyib quraşdırır. Məlumatlarınız qalır.
 
 ## На русском
 
-YOL AI: бесплатное приложение для водителей Азербайджана. Скорость и радары, штрафы, сервисы с отзывами, экзамен, помощь при аварии, чат с переводом. Язык меняется кнопкой **AZ** вверху главного экрана. [Скачать APK](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.9.apk)
+YOL AI: бесплатное приложение для водителей Азербайджана. Скорость и радары, штрафы, сервисы с отзывами, экзамен, помощь при аварии, чат с переводом. Язык меняется кнопкой **AZ** вверху главного экрана. [Скачать APK](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.10.apk)
 
 ## In English
 
-YOL AI is a free Android app for drivers in Azerbaijan: speed limits and radars, fines, car services with reviews, exam practice, accident help and a chat with translation. Change the language with the **AZ** button on the home screen. [Download APK](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.9.apk)
+YOL AI is a free Android app for drivers in Azerbaijan: speed limits and radars, fines, car services with reviews, exam practice, accident help and a chat with translation. Change the language with the **AZ** button on the home screen. [Download APK](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.10.apk)
 
 ![Üç dil](docs/diller.jpg)
 

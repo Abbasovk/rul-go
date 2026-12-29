@@ -1,5 +1,5 @@
 {
-  "version": "1.9",
-  "apk": "YOL-AI-1.9.apk",
-  "notes": "• Servisin Instagram və TikTok profilini proqram özü axtarır və nömrə ilə yoxlayır\n• Bir nəfərin yazdığı məlumat hamıya əsas məlumat kimi görünmür: başqa sürücü təsdiqləməlidir\n• \"Yalandır\" və \"Bu, həmin servis deyil\" düymələri\n• Daha 21 servisdə Instagram hazırdır"
+  "version": "1.10",
+  "apk": "YOL-AI-1.10.apk",
+  "notes": "• Yeni loqo\n• Yeniləmə artıq proqramın içində: özü yükləyir və quraşdırır\n• İlk açılışda tanışlıq: proqramda nə var, kim yaradıb, əlaqə\n• İstifadə şərtləri və park kodunu yoxlamaq üçün xəbərdarlıq"
 }
