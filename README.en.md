@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.19.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.19"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.20.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.20"></a>
 
 Android 6.0 or newer · 17 MB · Azərbaycanca, Русский, English
 
@@ -53,8 +53,10 @@ Each tile is one section. Every section is shown and explained below.
 
 - **At the top:** speed, limit and "Driving mode". The **EN** button changes the language, the gear opens settings.
 - **Reminder:** appears by itself when insurance, inspection or oil is due.
-- **Coloured buttons:** signs, fines, car, services, police, help and tools.
-- **Bottom bar:** Home, AI, Chat, Tests, Profile.
+- **Coloured buttons:** signs, fines, car, services, tests, police, help and tools.
+- **Music:** next, previous, seek and favourites are right here.
+- **Search:** type any word in the bar at the top to find a section, tool, fine or sign at once. Leave it empty to see every section.
+- **Bottom bar:** Home, Chat, AI, Profile. AI is in the middle.
 - **Your layout:** move blocks and hide what you do not need.
 
 <a id="ai"></a>
@@ -66,7 +68,7 @@ Each tile is one section. Every section is shown and explained below.
 - **Give commands:** "Add fuel 40 manat", "Remember parking", "Go to Ganja". It always asks "Yes / No" before saving.
 - **Ask:** rules and fines. A law card appears under the answer, and its amount comes from the database, not from the AI.
 - **Show a photo:** a dashboard light, a sign, a part.
-- **Speak:** it can read the answer aloud.
+- **Speak:** hold the AI button below, it listens right away and reads the answer aloud.
 - **Knows your car:** only with your permission. Your plate, VIN and location are not sent.
 
 <a id="drive"></a>
@@ -250,6 +252,8 @@ The gear button at the top right of the home screen.
 | | what for |
 |---|---|
 | **See my car records** | When on, answers fit your car |
+| **Conversation mode** | Listens again after each answer |
+| **My commands** | Your frequent phrases in one tap |
 | **Read the answer aloud** | When you ask by voice |
 | **Remember the chat** | Only on this phone |
 | **Speech language** | az, ru or en |
@@ -260,7 +264,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.19.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.20.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## ❓ Common questions
 

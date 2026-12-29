@@ -1,6 +1,6 @@
 {
-  "version": "1.19",
-  "apk": "YOL-AI-1.19.apk",
+  "version": "1.20",
+  "apk": "YOL-AI-1.20.apk",
   "support": true,
-  "notes": "• AI köməkçi indi iş də görür: \"Benzin 40 manat yaz\", \"Park etdim\", \"Gəncəyə gedək\"\n• Canlı robot, səslə danışmaq və şəkil göstərmək\n• İcazə versəniz, maşınınızın servisini və xərclərini bilir\n• Cərimə və imtahan kartları, söhbət yadda qalır"
+  "notes": "• Axtar: istənilən bölmə, cərimə və nişan bir yerdən tapılır\n• AI köməkçi yeni pəncərədə dinləyir: işıqlı kənarlar, canlı dalğa. AI düyməsini basıb saxlayın\n• Söhbət rejimi, öz tapşırıqlarınız, danışıq sürəti\n• Yeni şüşə ikonlar, pleyer ana ekrandadır\n• Aşağıda 4 düymə, AI ortada. Testlər ana ekrandadır\n• Daha sürətli açılış, zəif telefonlar üçün yüngül rejim"
 }

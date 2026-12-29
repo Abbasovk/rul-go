@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.19, 29.12.2026
+Versiya 1.20, 29.12.2026
 
 ## Azərbaycanca
 
@@ -36,7 +36,7 @@ Yazdığınız sual, göndərdiyiniz şəkil və tərcümə olunan mətn cavab �
 
 **Kamera, mikrofon, Bluetooth**
 
-Yalnız videoregistrator, foto ilə tanıma və OBD səhifəsində, siz icazə verəndə. Videolar telefonda qalır. Səslə danışanda nitqi telefonun öz xidməti (adətən Google) tanıyır, proqram səsi yazmır.
+Yalnız videoregistrator, səslə danışmaq, foto ilə tanıma və OBD səhifəsində, siz icazə verəndə. Videolar telefonda qalır. Səslə danışanda nitqi telefonun öz xidməti (adətən Google) tanıyır, proqram səsi yazmır.
 
 **Yalnız telefonda qalanlar**
 
@@ -90,7 +90,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Камера, микрофон, Bluetooth**
 
-Только на страницах видеорегистратора, узнавания по фото и OBD и только с вашего разрешения. Видео остаются в телефоне. Когда вы говорите голосом, речь распознаёт служба самого телефона (обычно Google), программа звук не записывает.
+Только на страницах видеорегистратора, голосового ввода, узнавания по фото и OBD и только с вашего разрешения. Видео остаются в телефоне. Когда вы говорите голосом, речь распознаёт служба самого телефона (обычно Google), программа звук не записывает.
 
 **Что остаётся только в телефоне**
 
@@ -144,7 +144,7 @@ Your question, the photo you send and the text being translated go to Google Gem
 
 **Camera, microphone, Bluetooth**
 
-Only on the dashcam, photo recognition and OBD pages, and only with your permission. Videos stay on the phone. When you speak, your phone's own service (usually Google) turns speech into text, the app does not record the sound.
+Only on the dashcam, voice input, photo recognition and OBD pages, and only with your permission. Videos stay on the phone. When you speak, your phone's own service (usually Google) turns speech into text, the app does not record the sound.
 
 **What stays on the phone only**
 

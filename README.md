@@ -8,7 +8,7 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.19.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.19"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.20.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.20"></a>
 
 Android 6.0 və yuxarı · 17 MB · Azərbaycanca, Русский, English
 
@@ -53,8 +53,10 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 
 - **Yuxarıda:** sürət, hədd və "Sürüş rejimi". **AZ** düyməsi dili, dişli çarx ayarları açır.
 - **Xatırlatma:** sığorta, baxış və ya yağın vaxtı yaxınlaşanda özü görünür.
-- **Rəngli düymələr:** nişanlar, cərimələr, maşın, servislər, polis, kömək və alətlər.
-- **Aşağıdakı panel:** Əsas, AI, Çat, Testlər, Profil.
+- **Rəngli düymələr:** nişanlar, cərimələr, maşın, servislər, testlər, polis, kömək və alətlər.
+- **Musiqi:** irəli, geri, vaxtı çəkmək və sevimlilərə yazmaq elə buradadır.
+- **Axtar:** yuxarıdakı zolağa istənilən sözü yazın: bölmə, alət, cərimə və ya nişan dərhal tapılır. Boş saxlasanız, bütün bölmələrin siyahısı görünür.
+- **Aşağıdakı panel:** Əsas, Çat, AI, Profil. AI düz ortadadır.
 - **Öz düzülüşünüz:** blokların yerini dəyişin, artığını gizlədin.
 
 <a id="ai"></a>
@@ -66,7 +68,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 - **Əmr verin:** "Benzin 40 manat yaz", "Park etdim", "Gəncəyə gedək". Yazmazdan əvvəl həmişə "Bəli / Xeyr" soruşur.
 - **Soruşun:** qaydalar və cərimələr. Cavabın altında maddə kartı çıxır, məbləğ rəsmi mətndən götürülmüş bazadandır.
 - **Şəkil göstərin:** paneldəki lampa, nişan, detal.
-- **Səslə danışın:** cavabı ucadan oxuya bilir.
+- **Səslə danışın:** aşağıdakı AI düyməsini basıb saxlayın, dərhal dinləyir və cavabı ucadan oxuyur.
 - **Maşınınızı tanıyır:** yalnız siz icazə versəniz. Nömrə, VIN və yer göndərilmir.
 
 <a id="drive"></a>
@@ -250,6 +252,8 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 | | nə üçündür |
 |---|---|
 | **Maşınımın yazılarını görsün** | Yandırsanız, cavablar maşınınıza uyğun olur |
+| **Söhbət rejimi** | Cavabdan sonra özü yenidən dinləyir |
+| **Öz tapşırıqlarım** | Tez-tez dediyiniz sözlər bir toxunuşda |
 | **Cavabı ucadan oxusun** | Səslə soruşanda |
 | **Söhbət yadda qalsın** | Yalnız bu telefonda |
 | **Danışıq dili** | az, ru və ya en |
@@ -260,7 +264,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.19.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.20.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## ❓ Tez-tez verilən suallar
 
