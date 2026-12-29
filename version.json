@@ -1,6 +1,6 @@
 {
-  "version": "1.18",
-  "apk": "YOL-AI-1.18.apk",
+  "version": "1.19",
+  "apk": "YOL-AI-1.19.apk",
   "support": true,
-  "notes": "• Çatın dilini özünüz seçin: Azərbaycanca, Русский, English. Hamının yazdığı bu dildə görünür\n• Öz mesajınızın da altında tərcüməsi çıxır\n• Çat ayarlarında \"Tərcüməni yoxla\" düyməsi"
+  "notes": "• AI köməkçi indi iş də görür: \"Benzin 40 manat yaz\", \"Park etdim\", \"Gəncəyə gedək\"\n• Canlı robot, səslə danışmaq və şəkil göstərmək\n• İcazə versəniz, maşınınızın servisini və xərclərini bilir\n• Cərimə və imtahan kartları, söhbət yadda qalır"
 }
