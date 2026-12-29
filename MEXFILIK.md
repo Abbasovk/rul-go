@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.15, 29.12.2026
+Versiya 1.16, 29.12.2026
 
 ## Azərbaycanca
 
@@ -44,7 +44,7 @@ Səfərlər, servis kitabçası, xərclər, sənədlərin vaxtı, videolar və a
 
 **Başqa saytlar**
 
-Musiqi axtarışı Deezer, LRCLIB və YouTube-a gedir. Cərimə, xəbər və başqa saytlar proqramın içində açılanda onların öz qaydaları işləyir. YOL AI orada yazdığınız şifrəni və kart nömrəsini saxlamır. Dəstək düyməsi brauzerdə tips.az saytını açır, ödəniş yalnız orada olur.
+Musiqi axtarışı Deezer, LRCLIB və YouTube-a gedir. Cərimə, xəbər və başqa saytlar proqramın içində açılanda onların öz qaydaları işləyir. YOL AI orada yazdığınız şifrəni və kart nömrəsini saxlamır. Dəstək düyməsi tips.az saytını brauzerin öz pəncərəsində açır, ödəniş yalnız orada olur.
 
 **Xəta hesabatı**
 
@@ -98,7 +98,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Другие сайты**
 
-Поиск музыки идёт через Deezer, LRCLIB и YouTube. Когда внутри программы открывается сайт штрафов, новостей или другой сайт, там действуют его правила. YOL AI не сохраняет пароли и номера карт, которые вы там вводите. Кнопка поддержки открывает в браузере сайт tips.az, оплата идёт только там.
+Поиск музыки идёт через Deezer, LRCLIB и YouTube. Когда внутри программы открывается сайт штрафов, новостей или другой сайт, там действуют его правила. YOL AI не сохраняет пароли и номера карт, которые вы там вводите. Кнопка поддержки открывает сайт tips.az в собственном окне браузера, оплата идёт только там.
 
 **Отчёт об ошибке**
 
@@ -152,7 +152,7 @@ Trips, the service book, expenses, document dates, videos and settings. If Andro
 
 **Other websites**
 
-Music search goes to Deezer, LRCLIB and YouTube. When a fines, news or other website opens inside the app, its own rules apply. YOL AI does not save passwords or card numbers you type there. The support button opens tips.az in your browser and payment happens only there.
+Music search goes to Deezer, LRCLIB and YouTube. When a fines, news or other website opens inside the app, its own rules apply. YOL AI does not save passwords or card numbers you type there. The support button opens tips.az in the browser's own window and payment happens only there.
 
 **Crash report**
 

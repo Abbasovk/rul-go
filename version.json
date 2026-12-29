@@ -1,6 +1,6 @@
 {
-  "version": "1.15",
-  "apk": "YOL-AI-1.15.apk",
+  "version": "1.16",
+  "apk": "YOL-AI-1.16.apk",
   "support": true,
-  "notes": "• Yeni düymə: \"Proqrama dəstək ol\" (Ayarlar və \"Proqram haqqında\"). Könüllüdür\n• Bütün bölmələr əvvəlki kimi pulsuzdur"
+  "notes": "• \"Proqrama dəstək ol\" düyməsi: ödəniş səhifəsi proqramın üstündə açılır, xaç düyməsi geri qaytarır\n• Könüllüdür, bütün bölmələr əvvəlki kimi pulsuzdur"
 }
