@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
-  "apk": "YOL-AI-1.5.apk",
-  "notes": "• Musiqi: 30 saniyəlik parçalar yoxdur, mahnılar və kliplər tətbiqin içində tam oxunur\n• Sürüş rejimi: «Hara gedirik?» və yolun hologramı, dönüş nişanları, səsli göstəriş\n• Avtomobilim: yol havası, cərimə və sığorta yoxlaması, VIN məlumatı\n• Yeni versiyalar tətbiqin içindən yenilənir"
+  "version": "1.6",
+  "apk": "YOL-AI-1.6.apk",
+  "notes": "• Kliplərdə video görünür, saytlar titrəmir\n• Musiqi: klip axtarışı, «Kliplərim», kiçik pleyer və aydın «Kiçilt» düyməsi\n• Xəbərlər və servislər: təmir, PPF, yağ, yanacaq, restoran, ulduz və rəylər\n• Park kodu: AzParking üçün hazır SMS (1181)\n• Təkliflər Ayarlar bölməsinə keçdi"
 }
