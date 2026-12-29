@@ -2,6 +2,6 @@
 
 Sürücülər üçün Android tətbiqi. Burada yalnız hazır quraşdırma faylları (APK) yerləşir.
 
-**[Son versiyanı yüklə](https://github.com/Abbasovk/yol-ai-releases/releases/latest)**
+**[YOL AI 1.5 yüklə](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.5.apk)**
 
-Tətbiq yeni versiyanı özü yoxlayır: Profil → Tətbiq haqqında.
+Tətbiq yeni versiyanı `version.json` faylından özü yoxlayır: Ayarlar → Proqram haqqında.
