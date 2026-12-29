@@ -1,5 +1,5 @@
 {
-  "version": "1.13",
-  "apk": "YOL-AI-1.13.apk",
-  "notes": "• Yaxındakı sürücülər: razılıq verəni xəritədə görün, siqnal göndərin (Alətlər)\n• Avtomobil xəbərləri öz dilinizdə\n• Cərimələr və qaydalar yeni versiya gözləmədən təzələnir, dəyişən yerdə \"Yeni\" nişanı"
+  "version": "1.14",
+  "apk": "YOL-AI-1.14.apk",
+  "notes": "• Radar xəbərdarlığı Waze açıq olanda və ekran sönəndə də işləyir\n• Hesabı silmək olur (Profil)\n• Şəxsi məlumatlar səhifəsi: nə saxlanılır, kim görür\n• Proqram qəfil bağlansa, hesabatı yalnız siz icazə verəndə göndərir"
 }

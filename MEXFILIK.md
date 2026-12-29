@@ -1,0 +1,167 @@
+# YOL AI: şəxsi məlumatlar
+
+[Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
+
+Versiya 1.14, 29.12.2026
+
+## Azərbaycanca
+
+**Qısaca**
+
+Reklam yoxdur, məlumatınız satılmır, hərəkətləriniz statistika üçün izlənmir. Hesab açmadan da proqramın çox bölməsi işləyir.
+
+**Hesab**
+
+E-poçtunuz, qeydiyyat və son giriş vaxtı Google Firebase-də saxlanılır. Şifrəni heç kim görə bilmir, proqramı yaradan da. Hesabsız istifadə edəndə sizə adsız nömrə verilir ki, bir adam iki dəfə səs verməsin.
+
+**Profil və yazılar**
+
+Ad, şəhər, maşın, şəkil və profildə yazdığınız qalan sahələr hesabı olan sürücülərə görünür. Dövlət nömrəsi və WhatsApp yalnız siz açanda görünür. Çat mesajı, satış elanı, rəy, park kodu və yol işarəsi hamı üçündür. Proqramı yaradan onları bazada görə və qaydanı pozanı silə bilər.
+
+**Yeriniz**
+
+Spidometr, radar və sürət həddi telefonun özündə hesablanır. Hava, marşrut, ünvan, sürət həddi və yaxındakı obyektlər üçün yeriniz və ya ətrafınız həmin xidmətlərə yalnız cavab almaq üçün göndərilir: Open-Meteo, OpenStreetMap, OSRM.
+
+**Proqram arxada olanda**
+
+Sürüş ekranından və ya maşın gedəndə başqa proqrama keçsəniz, GPS radar xəbərdarlığı üçün işləməyə davam edir. Bu vaxt yuxarıda bildiriş görünür, oradan söndürmək olar. 15 dəqiqə dayananda özü bağlanır. Ayarlarda tam söndürmək mümkündür.
+
+**Yaxındakı sürücülər**
+
+Yalnız siz razılıq verəndə yeriniz yaxınlıqdakı istifadəçilərə görünür. Yalnız son yer saxlanılır, getdiyiniz yol yazılmır. Proqramdan çıxanda və ya 4 dəqiqə dayananda yeriniz silinir.
+
+**Süni intellekt**
+
+Yazdığınız sual, göndərdiyiniz şəkil və tərcümə olunan mətn cavab üçün Google-un Gemini xidmətinə gedir. Orada şəxsi sənəd və ya şifrə yazmayın.
+
+**Kamera, mikrofon, Bluetooth**
+
+Yalnız videoregistrator, foto ilə tanıma və OBD səhifəsində, siz icazə verəndə. Videolar telefonda qalır.
+
+**Yalnız telefonda qalanlar**
+
+Səfərlər, servis kitabçası, xərclər, sənədlərin vaxtı, videolar və ayarlar. Android ehtiyat nüsxəsi açıqdırsa, telefon onları sizin Google hesabınıza köçürə bilər.
+
+**Başqa saytlar**
+
+Musiqi axtarışı Deezer, LRCLIB və YouTube-a gedir. Cərimə, xəbər və başqa saytlar proqramın içində açılanda onların öz qaydaları işləyir. YOL AI orada yazdığınız şifrəni və kart nömrəsini saxlamır.
+
+**Xəta hesabatı**
+
+Proqram qəfil bağlanıbsa, növbəti açılışda soruşur. Yalnız "Göndər" bassanız, xətanın yeri, telefonun modeli, Android versiyası və proqramın adsız nömrəsi Firebase Crashlytics-ə göndərilir.
+
+**Hesabı silmək**
+
+Profil → "Hesabı sil". Hesab, profil, elan, çat mesajları, GIF-lər və rəylərin mətni silinir. Ad yazılmayan təklif, zarafat, park kodu, yol işarəsi, şikayət, bəyənmə və rəyin ulduzu adsız qalır.
+
+**Suallar**
+
+Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
+
+## Русский
+
+**Коротко**
+
+Рекламы нет, ваши данные не продаются, ваши действия не отслеживаются для статистики. Большая часть разделов работает и без аккаунта.
+
+**Аккаунт**
+
+Почта, время регистрации и последнего входа хранятся в Google Firebase. Пароль не может увидеть никто, даже создатель программы. Без аккаунта вам даётся номер без имени, чтобы один человек не голосовал дважды.
+
+**Профиль и записи**
+
+Имя, город, машина, фото и остальные поля профиля видны водителям с аккаунтом. Госномер и WhatsApp видны, только если вы сами их открыли. Сообщение в чате, объявление, отзыв, код парковки и отметка на дороге видны всем. Создатель программы видит их в базе и может удалить то, что нарушает правила.
+
+**Ваше место**
+
+Спидометр, радары и лимит скорости считаются в самом телефоне. Для погоды, маршрута, адреса, лимита скорости и мест рядом ваше место или район отправляется этим службам только для получения ответа: Open-Meteo, OpenStreetMap, OSRM.
+
+**Когда программа свёрнута**
+
+Если перейти в другую программу с экрана вождения или во время движения, GPS продолжает работать ради предупреждений о радарах. В это время сверху видно уведомление, там же можно выключить. После 15 минут стоянки всё отключается само. В настройках можно выключить совсем.
+
+**Водители рядом**
+
+Ваше место видно людям поблизости, только если вы согласились. Хранится только последнее место, ваш путь не записывается. Когда вы выходите из программы или стоите 4 минуты, место удаляется.
+
+**Искусственный интеллект**
+
+Ваш вопрос, отправленное фото и переводимый текст уходят в службу Google Gemini, чтобы получить ответ. Не пишите туда пароли и данные документов.
+
+**Камера, микрофон, Bluetooth**
+
+Только на страницах видеорегистратора, узнавания по фото и OBD и только с вашего разрешения. Видео остаются в телефоне.
+
+**Что остаётся только в телефоне**
+
+Поездки, сервисная книжка, расходы, сроки документов, видео и настройки. Если на телефоне включена резервная копия Android, телефон может сохранить их в ваш аккаунт Google.
+
+**Другие сайты**
+
+Поиск музыки идёт через Deezer, LRCLIB и YouTube. Когда внутри программы открывается сайт штрафов, новостей или другой сайт, там действуют его правила. YOL AI не сохраняет пароли и номера карт, которые вы там вводите.
+
+**Отчёт об ошибке**
+
+Если программа внезапно закрылась, при следующем запуске она спросит вас. Только если нажать «Отправить», место ошибки, модель телефона, версия Android и номер программы без имени уйдут в Firebase Crashlytics.
+
+**Как удалить аккаунт**
+
+Профиль → «Удалить аккаунт». Удаляются аккаунт, профиль, объявление, сообщения в чате, GIF и текст отзывов. Предложения, шутки, коды парковки, отметки на дороге, жалобы, лайки и звёзды отзывов, где имени нет, остаются без имени.
+
+**Вопросы**
+
+Написать создателю можно на странице «О программе».
+
+## English
+
+**In short**
+
+There are no ads, your data is not sold, and your actions are not tracked for statistics. Most sections work without an account.
+
+**Account**
+
+Your e-mail and the time of sign-up and last sign-in are stored in Google Firebase. Nobody can see your password, not even the author of the app. Without an account you get a nameless number so that one person cannot vote twice.
+
+**Profile and posts**
+
+Your name, city, car, photo and the other profile fields are visible to drivers with an account. Your plate and WhatsApp are visible only if you turn them on. Chat messages, sale ads, reviews, parking codes and road reports are for everyone. The author of the app can see them in the database and can delete what breaks the rules.
+
+**Your location**
+
+The speedometer, speed cameras and speed limits are worked out on the phone. For weather, routes, addresses, speed limits and places nearby, your location or area is sent to these services only to get an answer: Open-Meteo, OpenStreetMap, OSRM.
+
+**When the app is in the background**
+
+If you switch to another app from the driving screen or while moving, GPS keeps working for speed camera alerts. A notification is shown the whole time and you can turn it off there. After 15 minutes without moving it stops by itself. You can turn it off completely in the settings.
+
+**Drivers nearby**
+
+Your location is visible to people close to you only if you agree. Only the last place is stored, your route is not recorded. When you leave the app or stand still for 4 minutes, it is deleted.
+
+**Artificial intelligence**
+
+Your question, the photo you send and the text being translated go to Google Gemini to get an answer. Do not write passwords or document details there.
+
+**Camera, microphone, Bluetooth**
+
+Only on the dashcam, photo recognition and OBD pages, and only with your permission. Videos stay on the phone.
+
+**What stays on the phone only**
+
+Trips, the service book, expenses, document dates, videos and settings. If Android backup is on, the phone may copy them to your own Google account.
+
+**Other websites**
+
+Music search goes to Deezer, LRCLIB and YouTube. When a fines, news or other website opens inside the app, its own rules apply. YOL AI does not save passwords or card numbers you type there.
+
+**Crash report**
+
+If the app closed suddenly, it asks you the next time it opens. Only if you tap "Send", the place of the error, phone model, Android version and a nameless app number go to Firebase Crashlytics.
+
+**Deleting your account**
+
+Profile → "Delete account". Your account, profile, sale ad, chat messages, GIFs and the text of reviews are deleted. Suggestions, jokes, parking codes, road reports, complaints, likes and review stars, which carry no name, stay without a name.
+
+**Questions**
+
+You can write to the author from the "About" page.
