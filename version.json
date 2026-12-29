@@ -1,5 +1,6 @@
 {
-  "version": "1.14",
-  "apk": "YOL-AI-1.14.apk",
-  "notes": "• Radar xəbərdarlığı Waze açıq olanda və ekran sönəndə də işləyir\n• Hesabı silmək olur (Profil)\n• Şəxsi məlumatlar səhifəsi: nə saxlanılır, kim görür\n• Proqram qəfil bağlansa, hesabatı yalnız siz icazə verəndə göndərir"
+  "version": "1.15",
+  "apk": "YOL-AI-1.15.apk",
+  "support": true,
+  "notes": "• Yeni düymə: \"Proqrama dəstək ol\" (Ayarlar və \"Proqram haqqında\"). Könüllüdür\n• Bütün bölmələr əvvəlki kimi pulsuzdur"
 }
