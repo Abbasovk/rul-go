@@ -1,0 +1,35 @@
+{
+ "v": 2,
+ "files": {
+  "fines.json": {
+   "h": "f14eda1c8882ea49d09d4e8bf4b2ebeade3f40585e1c330ff85f135eb7dc1d78",
+   "s": 162998
+  },
+  "services.json": {
+   "h": "a0e386014970b1b5ec9eba707a8d50b0155f1bf3c8cdda103f66e43252daf2c1",
+   "s": 356014
+  },
+  "questions.json": {
+   "h": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "s": 3
+  },
+  "radars.json": {
+   "h": "44d3210d84c9916f60a8b8f54a08a32e035813e97c3681073d4606213fbd064e",
+   "s": 127162
+  },
+  "words.json": {
+   "h": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+   "s": 3
+  },
+  "signs.json": {
+   "h": "258e228e03f5650a68139af972badc15147ff694aabc12689f2d9846631eeae6",
+   "s": 14256
+  },
+  "texts.json": {
+   "h": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+   "s": 3
+  }
+ },
+ "changes": [],
+ "checked": "29.12.2026"
+}
