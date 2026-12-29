@@ -6,9 +6,9 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-[![Yüklə](https://img.shields.io/badge/Y%C3%9CKL%C6%8F-YOL%20AI%201.10-22e6dc?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.10.apk)
+[![Yüklə](https://img.shields.io/badge/Y%C3%9CKL%C6%8F-YOL%20AI%201.11-22e6dc?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.11.apk)
 
-Android 6.0 və yuxarı · 34 MB · Azərbaycanca, Русский, English
+Android 6.0 və yuxarı · 36 MB · Azərbaycanca, Русский, English
 
 ![Ana ekran, naviqator, alətlər və servislər](docs/ana.jpg)
 
@@ -18,17 +18,23 @@ Android 6.0 və yuxarı · 34 MB · Azərbaycanca, Русский, English
 
 | | |
 |---|---|
-| **Sürüş rejimi** | Spidometr, yolun sürət həddi, radar xəbərdarlığı, səsli marşrut |
+| **Sürüş rejimi** | Spidometr, yolun sürət həddi, radar xəbərdarlığı, səsli marşrut, sürücülərin çala və qəza işarələri, sürət qabaq şüşədə |
+| **AVTO KLUB** | 500-dən çox sualla viktorina, faktlar, xəbərlər, AI mexanik, şəkildən maşını tanıma, nömrə analizi, təxmini qiymət |
+| **Videoregistrator** | Yolu telefonla çəkir, zərbədə videonu özü qoruyur |
+| **Maşını yoxla (OBD)** | ELM327 adapteri ilə Check Engine kodları və mühərrikin göstəriciləri |
 | **Cərimələr** | 317 pozuntu, axtarış və bal; cəriməni saytla, SMS ilə və ya E-polis ilə yoxlamaq |
 | **Servislər** | 2500-dən çox yer: nömrə, WhatsApp, ulduz, rəy, TikTok və Instagram paylaşımları |
 | **Yol polisi** | Maşın nömrəsinə görə rəylər və "Polis saxladı" bələdçisi |
 | **Alətlər** | Qəza köməkçisi, SOS, paneldəki işıqlar, yanacaq sərfiyyatı, səfərin qiyməti, taksi iş günü |
 | **İmtahan** | Şəkilli yol vəziyyətləri, 4 cavab, izahlar |
-| **Avtomobilim** | Sənədlərin vaxtı, yağ dəyişmə, xərclər, VIN, park yeri, AzParking kodu |
-| **Çat** | Ümumi çat, avtomatik tərcümə, günün memi, sürücü profili, maşın elanları |
+| **Avtomobilim** | Servis kitabçası və PDF hesabat, sənədlərin vaxtı, xərclər, səfərlər və sürüş balı, VIN, park yeri, AzParking kodu |
+| **Çat** | Ümumi çat, cavab və reaksiyalar, GIF, avtomatik tərcümə, günün memi, sürücü profili, maşın elanları |
+| **Görünüş** | Telefondakı ikon üçün 6 loqo və 3 rəng, canlı fon, öz düymələriniz |
 | **Musiqi** | Tam kliplər (YouTube), telefondakı mahnılar |
 
 ![Cərimə yoxlama, polis saxladı bələdçisi, paneldəki işıqlar və çat](docs/yeni.jpg)
+
+![AVTO KLUB, servis kitabçası, OBD və görünüş](docs/klub.jpg)
 
 ## Necə quraşdırım?
 
@@ -40,11 +46,11 @@ Köhnə versiya varsa: ana ekrandakı "Yeni versiya" kartında yeniləyin. 1.10-
 
 ## На русском
 
-YOL AI: бесплатное приложение для водителей Азербайджана. Скорость и радары, штрафы, сервисы с отзывами, экзамен, помощь при аварии, чат с переводом. Язык меняется кнопкой **AZ** вверху главного экрана. [Скачать APK](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.10.apk)
+YOL AI: бесплатное приложение для водителей Азербайджана. Скорость и радары, штрафы, сервисы с отзывами, экзамен, помощь при аварии, чат с переводом, AVTO KLUB с викториной и ИИ-механиком, видеорегистратор, чтение ошибок машины, сервисная книжка. Язык меняется кнопкой **AZ** вверху главного экрана. [Скачать APK](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.11.apk)
 
 ## In English
 
-YOL AI is a free Android app for drivers in Azerbaijan: speed limits and radars, fines, car services with reviews, exam practice, accident help and a chat with translation. Change the language with the **AZ** button on the home screen. [Download APK](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.10.apk)
+YOL AI is a free Android app for drivers in Azerbaijan: speed limits and radars, fines, car services with reviews, exam practice, accident help, a chat with translation, a car club with a quiz and an AI mechanic, a dashcam, OBD fault codes and a service book. Change the language with the **AZ** button on the home screen. [Download APK](https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.11.apk)
 
 ![Üç dil](docs/diller.jpg)
 
