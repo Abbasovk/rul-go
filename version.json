@@ -1,6 +1,6 @@
 {
-  "version": "1.17",
-  "apk": "YOL-AI-1.17.apk",
+  "version": "1.18",
+  "apk": "YOL-AI-1.18.apk",
   "support": true,
-  "notes": "• Mem bölməsi yenidir: internetdən əsl avtomemlər və sürücü lətifələri (Çat → Mem)\n• Çatda tərcümə düzəldi: \"hello\", \"салам\" kimi sözlər dərhal tərcümə olunur\n• Avto tərcümə özü açıqdır, istəsəniz söndürün"
+  "notes": "• Çatın dilini özünüz seçin: Azərbaycanca, Русский, English. Hamının yazdığı bu dildə görünür\n• Öz mesajınızın da altında tərcüməsi çıxır\n• Çat ayarlarında \"Tərcüməni yoxla\" düyməsi"
 }
