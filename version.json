@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
-  "apk": "YOL-AI-1.7.apk",
-  "notes": "• Sürüş ekranını özünüz qurun: saat, hava, istiqamət, musiqi, səfər məlumatı, yaxın yerlər. Yerini dəyişin, gizlədin, böyüdün\n• Ana ekran da dəyişir, 6 rəng seçimi\n• Servislər: 20 bölmə – evakuator, elektrik şarj, avtoelektrik, parkinq, avto icarə, avtosalon, sığorta, avtoməktəb və başqaları\n• Təcili zəng: 112, 102, 103, 101"
+  "version": "1.8",
+  "apk": "YOL-AI-1.8.apk",
+  "notes": "• Dil: bütün proqram azərbaycanca, rusca və ingiliscə (ana ekranda AZ düyməsi)\n• Cərimələrimi yoxla: işləyən yolu özü tapır, SMS 5666 ilə internetsiz də olur\n• Servislər: iri nömrə, WhatsApp, ulduz, rəy, + və son TikTok/Instagram paylaşımları\n• Yol polisi: maşın nömrəsinə görə rəy və \"Polis saxladı\" bələdçisi\n• Çat: günün memi, mesajların tərcüməsi, profil şəkilləri\n• Profil: şəkil, WhatsApp, Instagram, Waze, maşın şəkli və satış elanı\n• Alətlər: qəza köməkçisi, SOS, paneldəki işıqlar, yanacaq, səfərin qiyməti, taksi iş günü, maşın alarkən yoxlama, yeni sürücü, tərcümə"
 }
