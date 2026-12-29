@@ -1,0 +1,17 @@
+{
+ "channels": [
+  {
+   "name": "automotivememes",
+   "title": "Автомемы"
+  }
+ ],
+ "jokes": [
+  39,
+  3,
+  118
+ ],
+ "skip": [
+  "automotivememes/8042",
+  "automotivememes/8037"
+ ]
+}

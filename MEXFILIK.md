@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.16, 29.12.2026
+Versiya 1.17, 29.12.2026
 
 ## Azərbaycanca
 
@@ -32,7 +32,7 @@ Yalnız siz razılıq verəndə yeriniz yaxınlıqdakı istifadəçilərə gör�
 
 **Süni intellekt**
 
-Yazdığınız sual, göndərdiyiniz şəkil və tərcümə olunan mətn cavab üçün Google-un Gemini xidmətinə gedir. Orada şəxsi sənəd və ya şifrə yazmayın.
+Yazdığınız sual, göndərdiyiniz şəkil və tərcümə olunan mətn cavab üçün Google-un Gemini xidmətinə gedir. Gemini cavab verməsə, tərcümə olunan cümlə adınız olmadan MyMemory xidmətinə gedir. Orada şəxsi sənəd və ya şifrə yazmayın.
 
 **Kamera, mikrofon, Bluetooth**
 
@@ -44,7 +44,7 @@ Səfərlər, servis kitabçası, xərclər, sənədlərin vaxtı, videolar və a
 
 **Başqa saytlar**
 
-Musiqi axtarışı Deezer, LRCLIB və YouTube-a gedir. Cərimə, xəbər və başqa saytlar proqramın içində açılanda onların öz qaydaları işləyir. YOL AI orada yazdığınız şifrəni və kart nömrəsini saxlamır. Dəstək düyməsi tips.az saytını brauzerin öz pəncərəsində açır, ödəniş yalnız orada olur.
+Musiqi axtarışı Deezer, LRCLIB və YouTube-a gedir. Memlər açıq Telegram kanalından, lətifələr anekdot.ru saytından yüklənir. Cərimə, xəbər və başqa saytlar proqramın içində açılanda onların öz qaydaları işləyir. YOL AI orada yazdığınız şifrəni və kart nömrəsini saxlamır. Dəstək düyməsi tips.az saytını brauzerin öz pəncərəsində açır, ödəniş yalnız orada olur.
 
 **Xəta hesabatı**
 
@@ -86,7 +86,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Искусственный интеллект**
 
-Ваш вопрос, отправленное фото и переводимый текст уходят в службу Google Gemini, чтобы получить ответ. Не пишите туда пароли и данные документов.
+Ваш вопрос, отправленное фото и переводимый текст уходят в службу Google Gemini, чтобы получить ответ. Если Gemini не отвечает, предложение для перевода без вашего имени уходит в службу MyMemory. Не пишите туда пароли и данные документов.
 
 **Камера, микрофон, Bluetooth**
 
@@ -98,7 +98,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Другие сайты**
 
-Поиск музыки идёт через Deezer, LRCLIB и YouTube. Когда внутри программы открывается сайт штрафов, новостей или другой сайт, там действуют его правила. YOL AI не сохраняет пароли и номера карт, которые вы там вводите. Кнопка поддержки открывает сайт tips.az в собственном окне браузера, оплата идёт только там.
+Поиск музыки идёт через Deezer, LRCLIB и YouTube. Мемы загружаются из открытого Telegram-канала, анекдоты с сайта anekdot.ru. Когда внутри программы открывается сайт штрафов, новостей или другой сайт, там действуют его правила. YOL AI не сохраняет пароли и номера карт, которые вы там вводите. Кнопка поддержки открывает сайт tips.az в собственном окне браузера, оплата идёт только там.
 
 **Отчёт об ошибке**
 
@@ -152,7 +152,7 @@ Trips, the service book, expenses, document dates, videos and settings. If Andro
 
 **Other websites**
 
-Music search goes to Deezer, LRCLIB and YouTube. When a fines, news or other website opens inside the app, its own rules apply. YOL AI does not save passwords or card numbers you type there. The support button opens tips.az in the browser's own window and payment happens only there.
+Music search goes to Deezer, LRCLIB and YouTube. Memes load from a public Telegram channel and jokes from anekdot.ru. When a fines, news or other website opens inside the app, its own rules apply. YOL AI does not save passwords or card numbers you type there. The support button opens tips.az in the browser's own window and payment happens only there.
 
 **Crash report**
 

@@ -1,6 +1,6 @@
 {
-  "version": "1.16",
-  "apk": "YOL-AI-1.16.apk",
+  "version": "1.17",
+  "apk": "YOL-AI-1.17.apk",
   "support": true,
-  "notes": "• \"Proqrama dəstək ol\" düyməsi: ödəniş səhifəsi proqramın üstündə açılır, xaç düyməsi geri qaytarır\n• Könüllüdür, bütün bölmələr əvvəlki kimi pulsuzdur"
+  "notes": "• Mem bölməsi yenidir: internetdən əsl avtomemlər və sürücü lətifələri (Çat → Mem)\n• Çatda tərcümə düzəldi: \"hello\", \"салам\" kimi sözlər dərhal tərcümə olunur\n• Avto tərcümə özü açıqdır, istəsəniz söndürün"
 }
