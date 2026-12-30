@@ -1,6 +1,6 @@
 {
- "version": "1.31",
- "apk": "YOL-AI-1.31.apk",
+ "version": "1.32",
+ "apk": "YOL-AI-1.32.apk",
  "support": true,
- "notes": "• Sürüş rejimində binalı canlı xəritə: 4 mövzu, 6 maşın, istədiyiniz rəng və yer\n• Xəritəni barmaqla yaxınlaşdırıb sürüşdürmək olur, basılı saxlayanda ayarları açılır\n• \"Yaxındakı sürücülər\" xəritəsi də yeni görünüşdə\n• Aşağı paneli dəyişmək olur: düymələri və görünüşünü özünüz seçirsiniz"
+ "notes": "• Ana ekranda canlı şəhər: yol axır, bayraq dalğalanır\n• 11 şəhər: Bakı, Gəncə, Şuşa, Şəki, Naxçıvan, Lənkəran, Quba, Qəbələ, Şamaxı, Sumqayıt, Ağdam\n• Səhər, gündüz, axşam və gecə özü dəyişir, yağış və qar da görünür\n• Ayarlar → Görünüşü dəyiş → Şəhər mövzusu"
 }

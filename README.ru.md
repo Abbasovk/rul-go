@@ -8,9 +8,9 @@
 
 **Бесплатное Android-приложение для водителей Азербайджана**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.31.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: YOL AI 1.31"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.32.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: YOL AI 1.32"></a>
 
-Android 6.0 и новее · 19 МБ · Azərbaycanca, Русский, English
+Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English
 
 </div>
 
@@ -235,7 +235,7 @@ Android 6.0 и новее · 19 МБ · Azərbaycanca, Русский, English
 | | для чего |
 |---|---|
 | **Тёмная / Светлая / Система** | Цвет экрана |
-| **Сменить оформление** | Иконка на телефоне (6 логотипов, 3 цвета), живой фон, цвет программы, форма кнопок |
+| **Сменить оформление** | Живой город (11 городов: время суток и погода меняются сами), иконка на телефоне (6 логотипов, 3 цвета), живой фон, цвет программы, форма кнопок |
 | **Настроить главный экран** | Переставить, добавить или скрыть блоки |
 | **Нижняя панель** | Выбрать кнопки и вид |
 | **Карта** | Тема, форма, место, машина, цвета |
@@ -293,7 +293,7 @@ Android 6.0 и новее · 19 МБ · Azərbaycanca, Русский, English
 2. Откройте скачанный файл. Если телефон спросит, выберите «Разрешить из этого источника».
 3. Нажмите **Установить**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.31.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.32.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
 
 ## Частые вопросы
 
