@@ -16,38 +16,35 @@ Android 6.0 or newer · 19 MB · Azərbaycanca, Русский, English
 
 ## What is inside?
 
-Each tile is one section. Every section is shown and explained below.
+Tap a cover to jump to its section.
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="#drive"><img src="docs/i/home.png" width="56" alt=""></a><br><b>Driving mode</b><br>Speed, limits, radars, spoken route</td>
-<td width="50%" valign="top"><a href="#ai"><img src="docs/i/ai.png" width="56" alt=""></a><br><b>AI assistant</b><br>Ask, command, show a photo</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#fines"><img src="docs/i/fines.png" width="56" alt=""></a><br><b>Fines</b><br>317 violations, amounts and points</td>
-<td width="50%" valign="top"><a href="#fines"><img src="docs/i/signs.png" width="56" alt=""></a><br><b>Road signs</b><br>121 signs with pictures and meanings</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#garage"><img src="docs/i/garage.png" width="56" alt=""></a><br><b>My car</b><br>Service, papers, expenses, parking</td>
-<td width="50%" valign="top"><a href="#help"><img src="docs/i/service.png" width="56" alt=""></a><br><b>Services and news</b><br>Over 2,500 places, phones and reviews</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#exam"><img src="docs/i/exam.png" width="56" alt=""></a><br><b>Exam</b><br>Picture questions, 4 answers, explanations</td>
-<td width="50%" valign="top"><a href="#chat"><img src="docs/i/chat.png" width="56" alt=""></a><br><b>Chat</b><br>Drivers' chat with automatic translation</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#club"><img src="docs/i/club.png" width="56" alt=""></a><br><b>AVTO KLUB</b><br>Quiz, facts, AI mechanic, games</td>
-<td width="50%" valign="top"><a href="#help"><img src="docs/i/sos.png" width="56" alt=""></a><br><b>Help</b><br>Accident steps, SOS, 102, 103, 112</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#chat"><img src="docs/i/music.png" width="56" alt=""></a><br><b>Music</b><br>YouTube clips and songs on your phone</td>
-<td width="50%" valign="top"><a href="#settings"><img src="docs/i/hud.png" width="56" alt=""></a><br><b>Appearance</b><br>6 logos, colours, live background, your layout</td>
-</tr>
-</table>
+<div align="center">
+
+<a href="#drive"><img src="docs/en/c/drive.webp" width="32%" alt="Driving mode"></a>
+<a href="#map"><img src="docs/en/c/map.webp" width="32%" alt="Map with buildings"></a>
+<a href="#ai"><img src="docs/en/c/ai.webp" width="32%" alt="AI assistant"></a>
+
+<a href="#fines"><img src="docs/en/c/fines.webp" width="32%" alt="Fines"></a>
+<a href="#fines"><img src="docs/en/c/signs.webp" width="32%" alt="Road signs"></a>
+<a href="#garage"><img src="docs/en/c/garage.webp" width="32%" alt="My car"></a>
+
+<a href="#help"><img src="docs/en/c/service.webp" width="32%" alt="Services and fuel"></a>
+<a href="#exam"><img src="docs/en/c/exam.webp" width="32%" alt="Driving exam"></a>
+<a href="#help"><img src="docs/en/c/help.webp" width="32%" alt="Help"></a>
+
+<a href="#chat"><img src="docs/en/c/chat.webp" width="32%" alt="Chat"></a>
+<a href="#map"><img src="docs/en/c/near.webp" width="32%" alt="Drivers nearby"></a>
+<a href="#club"><img src="docs/en/c/club.webp" width="32%" alt="AVTO KLUB"></a>
+
+<a href="#games"><img src="docs/en/c/games.webp" width="32%" alt="Games"></a>
+<a href="#chat"><img src="docs/en/c/music.webp" width="32%" alt="Music"></a>
+<a href="#settings"><img src="docs/en/c/style.webp" width="32%" alt="Your own style"></a>
+
+</div>
 
 <a id="home"></a>
 
-## 🏠 Home screen
+## Home screen
 
 <img src="docs/en/home.webp" width="100%" alt="Home screen">
 
@@ -55,6 +52,7 @@ Each tile is one section. Every section is shown and explained below.
 - **At the top:** speed, limit and "Driving mode". The **EN** button changes the language, the gear opens settings.
 - **Reminder:** appears by itself when insurance, inspection or oil is due.
 - **Coloured buttons:** signs, fines, car, services, tests, police, help and tools.
+- **Fuel today:** AI-92, Premium 95, Super 98, diesel and gas prices on the home screen, refreshed with a button.
 - **Music:** next, previous, seek and favourites are right here.
 - **Search:** type any word in the bar at the top to find a section, tool, fine or sign at once. Leave it empty to see every section.
 - **Bottom bar:** Home, Chat, AI, My car, Profile. Hold a button to put another section there and change the style.
@@ -62,7 +60,7 @@ Each tile is one section. Every section is shown and explained below.
 
 <a id="ai"></a>
 
-## 🤖 AI assistant
+## AI assistant
 
 <img src="docs/en/ai.webp" width="100%" alt="AI assistant">
 
@@ -74,31 +72,41 @@ Each tile is one section. Every section is shown and explained below.
 
 <a id="drive"></a>
 
-## 🚗 Driving mode
+## Driving mode
 
 <img src="docs/en/drive.webp" width="100%" alt="Driving mode">
 
 - **Speedometer and limit:** the screen turns red and a voice warns you when you speed.
 - **Speed cameras:** a warning with the distance. It also works while Waze is open or the screen is off.
 - **Route:** turns are shown and spoken.
-- **Map with buildings:** 4 themes, 6 cars, any colour. Pinch to zoom, place it where you like.
 - **Road marks:** potholes, accidents, speed bumps, reported by drivers.
 - **My trips:** distance, time and a driving score, kept only on your phone.
 
+<a id="map"></a>
+
+## Map with buildings
+
+<img src="docs/en/map.webp" width="100%" alt="Map with buildings">
+
+- **4 themes:** Classic, Night, Sunset, Neon. The background, speedometer and buttons follow the map colour.
+- **6 cars, any colour:** the car stays on the road, and the map and buildings turn with it.
+- **You choose the place and size:** under the speedometer, on top, at the side or full screen. Pinch to zoom.
+- **Drivers nearby:** only those who agreed are visible. You can send them a signal such as "Your brake light is out".
+
 <a id="fines"></a>
 
-## 🧾 Fines and signs
+## Fines and signs
 
 <img src="docs/en/fines.webp" width="100%" alt="Fines and signs">
 
 - **Search:** type "phone", "belt" or "red light" and see the amount and points.
 - **Check my fines:** by the official site, SMS or E-polis.
 - **Updates:** when the law changes, the data refreshes without a new app version.
-- **Road signs:** 121 signs, groups and search.
+- **Road signs:** 265 signs, groups and search.
 
 <a id="garage"></a>
 
-## 🔧 My car
+## My car
 
 <img src="docs/en/garage.webp" width="100%" alt="My car">
 
@@ -111,7 +119,7 @@ Each tile is one section. Every section is shown and explained below.
 
 <a id="help"></a>
 
-## 🆘 Help and services
+## Help and services
 
 <img src="docs/en/help.webp" width="100%" alt="Help and services">
 
@@ -122,7 +130,7 @@ Each tile is one section. Every section is shown and explained below.
 
 <a id="exam"></a>
 
-## 📝 Exam
+## Exam
 
 <img src="docs/en/exam.webp" width="100%" alt="Exam">
 
@@ -132,7 +140,7 @@ Each tile is one section. Every section is shown and explained below.
 
 <a id="club"></a>
 
-## 🏁 AVTO KLUB
+## AVTO KLUB
 
 <img src="docs/en/club.webp" width="100%" alt="AVTO KLUB">
 
@@ -143,19 +151,29 @@ Each tile is one section. Every section is shown and explained below.
 
 <a id="chat"></a>
 
-## 💬 Chat and fun
+## Chat and fun
 
 <img src="docs/en/chat.webp" width="100%" alt="Chat and fun">
 
 - **Read in your language:** choose az, ru or en and all messages appear in it.
-- **Games:** chess, draughts, backgammon, dominoes ("Telephone", 101, kozel), cards (durak, bura, 101, nines, solitaire), "Leave the car park" and 2048. Against the phone, someone nearby or other drivers online, up to four at a table: you see who you play with and can message them.
 - **Replies, reactions, GIFs,** driver profiles and car ads.
 - **Memes and jokes** from the internet, fresh every day.
 - **Music:** the official YouTube player and songs on your phone.
 
+<a id="games"></a>
+
+## Games
+
+<img src="docs/en/games.webp" width="100%" alt="Games">
+
+- **Board games:** chess, draughts, long and short nard, four in a row.
+- **Dominoes and cards:** "Telefon", 101, kozel, durak, bura, nines, solitaire.
+- **With whom:** the phone (offline), someone next to you, or online, up to four at a table. You see your opponent and can write to them.
+- **On your own:** "Leave the car park" and 2048. No money or bets in any game.
+
 <a id="tools"></a>
 
-## 🧰 Driver tools: what does each button do?
+## Driver tools: what does each button do?
 
 Inside the **Tools** button on the home screen.
 
@@ -200,7 +218,7 @@ Inside the **Tools** button on the home screen.
 
 <a id="settings"></a>
 
-## ⚙️ Settings: what does each item do?
+## Settings: what does each item do?
 
 The gear button at the top right of the home screen.
 
@@ -265,11 +283,11 @@ The gear button at the top right of the home screen.
 | **Remember the chat** | Only on this phone |
 | **Speech language** | az, ru or en |
 
-## 👤 Built by one person
+## Built by one person
 
 **Kamran Abbasov.** No company, no team: from the idea to the latest version, one person runs it all. More than 2 months of work, 20,000 lines of code, 3 languages.
 
-## 📲 How do I install it?
+## How do I install it?
 
 1. On your phone, tap **DOWNLOAD** at the top.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
@@ -277,7 +295,7 @@ The gear button at the top right of the home screen.
 
 <a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.31.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
-## ❓ Common questions
+## Common questions
 
 **Is it paid?** No. Every section is free and support is optional.
 

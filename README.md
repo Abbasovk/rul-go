@@ -16,38 +16,35 @@ Android 6.0 və yuxarı · 19 MB · Azərbaycanca, Русский, English
 
 ## Proqramda nə var?
 
-Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
+Üz şəklinə toxunun, bölmənin izahı açılsın.
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="#drive"><img src="docs/i/home.png" width="56" alt=""></a><br><b>Sürüş rejimi</b><br>Sürət, hədd, radar, səsli marşrut</td>
-<td width="50%" valign="top"><a href="#ai"><img src="docs/i/ai.png" width="56" alt=""></a><br><b>AI köməkçi</b><br>Soruşun, tapşırın, şəkil göstərin</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#fines"><img src="docs/i/fines.png" width="56" alt=""></a><br><b>Cərimələr</b><br>317 pozuntu, məbləğ və bal</td>
-<td width="50%" valign="top"><a href="#fines"><img src="docs/i/signs.png" width="56" alt=""></a><br><b>Yol nişanları</b><br>121 nişan şəkil və izahla</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#garage"><img src="docs/i/garage.png" width="56" alt=""></a><br><b>Avtomobilim</b><br>Servis, sənəd, xərc, park yeri</td>
-<td width="50%" valign="top"><a href="#help"><img src="docs/i/service.png" width="56" alt=""></a><br><b>Servislər və xəbərlər</b><br>2500-dən çox yer, nömrə və rəylər</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#exam"><img src="docs/i/exam.png" width="56" alt=""></a><br><b>İmtahan</b><br>Şəkilli suallar, 4 cavab, izah</td>
-<td width="50%" valign="top"><a href="#chat"><img src="docs/i/chat.png" width="56" alt=""></a><br><b>Çat</b><br>Sürücülərin çatı, avtomatik tərcümə</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#club"><img src="docs/i/club.png" width="56" alt=""></a><br><b>AVTO KLUB</b><br>Viktorina, faktlar, AI mexanik, oyunlar</td>
-<td width="50%" valign="top"><a href="#help"><img src="docs/i/sos.png" width="56" alt=""></a><br><b>Kömək</b><br>Qəza addımları, SOS, 102, 103, 112</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#chat"><img src="docs/i/music.png" width="56" alt=""></a><br><b>Musiqi</b><br>YouTube klipləri və telefondakı mahnılar</td>
-<td width="50%" valign="top"><a href="#settings"><img src="docs/i/hud.png" width="56" alt=""></a><br><b>Görünüş</b><br>6 loqo, rənglər, canlı fon, öz düzülüşünüz</td>
-</tr>
-</table>
+<div align="center">
+
+<a href="#drive"><img src="docs/az/c/drive.webp" width="32%" alt="Sürüş rejimi"></a>
+<a href="#map"><img src="docs/az/c/map.webp" width="32%" alt="Binalı xəritə"></a>
+<a href="#ai"><img src="docs/az/c/ai.webp" width="32%" alt="AI köməkçi"></a>
+
+<a href="#fines"><img src="docs/az/c/fines.webp" width="32%" alt="Cərimələr"></a>
+<a href="#fines"><img src="docs/az/c/signs.webp" width="32%" alt="Yol nişanları"></a>
+<a href="#garage"><img src="docs/az/c/garage.webp" width="32%" alt="Avtomobilim"></a>
+
+<a href="#help"><img src="docs/az/c/service.webp" width="32%" alt="Servis və yanacaq"></a>
+<a href="#exam"><img src="docs/az/c/exam.webp" width="32%" alt="İmtahan"></a>
+<a href="#help"><img src="docs/az/c/help.webp" width="32%" alt="Kömək"></a>
+
+<a href="#chat"><img src="docs/az/c/chat.webp" width="32%" alt="Çat"></a>
+<a href="#map"><img src="docs/az/c/near.webp" width="32%" alt="Yaxındakı sürücülər"></a>
+<a href="#club"><img src="docs/az/c/club.webp" width="32%" alt="AVTO KLUB"></a>
+
+<a href="#games"><img src="docs/az/c/games.webp" width="32%" alt="Oyunlar"></a>
+<a href="#chat"><img src="docs/az/c/music.webp" width="32%" alt="Musiqi"></a>
+<a href="#settings"><img src="docs/az/c/style.webp" width="32%" alt="Öz görünüşünüz"></a>
+
+</div>
 
 <a id="home"></a>
 
-## 🏠 Ana ekran
+## Ana ekran
 
 <img src="docs/az/home.webp" width="100%" alt="Ana ekran">
 
@@ -55,6 +52,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 - **Yuxarıda:** sürət, hədd və "Sürüş rejimi". **AZ** düyməsi dili, dişli çarx ayarları açır.
 - **Xatırlatma:** sığorta, baxış və ya yağın vaxtı yaxınlaşanda özü görünür.
 - **Rəngli düymələr:** nişanlar, cərimələr, maşın, servislər, testlər, polis, kömək və alətlər.
+- **Yanacaq bu gün:** AI-92, Premium 95, Super 98, dizel və qaz qiymətləri ana ekrandadır, düymə ilə təzələnir.
 - **Musiqi:** irəli, geri, vaxtı çəkmək və sevimlilərə yazmaq elə buradadır.
 - **Axtar:** yuxarıdakı zolağa istənilən sözü yazın: bölmə, alət, cərimə və ya nişan dərhal tapılır. Boş saxlasanız, bütün bölmələrin siyahısı görünür.
 - **Aşağıdakı panel:** Əsas, Çat, AI, Avtomobilim, Profil. Düyməni basılı saxlayın: başqa bölmə qoymaq və görünüşünü dəyişmək olur.
@@ -62,7 +60,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 
 <a id="ai"></a>
 
-## 🤖 AI köməkçi
+## AI köməkçi
 
 <img src="docs/az/ai.webp" width="100%" alt="AI köməkçi">
 
@@ -74,31 +72,41 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 
 <a id="drive"></a>
 
-## 🚗 Sürüş rejimi
+## Sürüş rejimi
 
 <img src="docs/az/drive.webp" width="100%" alt="Sürüş rejimi">
 
 - **Spidometr və hədd:** həddi aşanda ekran qızarır və səslə deyir.
 - **Radarlar:** məsafə ilə xəbərdarlıq. Waze açıq olanda və ekran sönəndə də işləyir.
 - **Marşrut:** dönmələr ekranda görünür və səslə deyilir.
-- **Binalı xəritə:** 4 mövzu, 6 maşın, istənilən rəng. Barmaqla böyüdülür, yerini siz seçirsiniz.
 - **Yol işarələri:** çala, qəza, süni maneə. Sürücülər özləri qeyd edir.
 - **Səfərlərim:** məsafə, vaxt və sürüş balı. Yalnız telefonda qalır.
 
+<a id="map"></a>
+
+## Binalı xəritə
+
+<img src="docs/az/map.webp" width="100%" alt="Binalı xəritə">
+
+- **4 mövzu:** Klassik, Gecə, Qürub, Neon. Fon, spidometr və düymələr xəritənin rənginə uyğunlaşır.
+- **6 maşın, istənilən rəng:** maşın yolun üstündə gedir, xəritə dönəndə binalar da dönür.
+- **Yeri və ölçüsü sizdən:** spidometrin altında, yuxarıda, yanda və ya bütün ekranda. Barmaqla böyüdülür.
+- **Yaxındakı sürücülər:** yalnız özü razılıq verənlər görünür. Onlara "Stop işığınız yanmır" kimi siqnal göndərmək olur.
+
 <a id="fines"></a>
 
-## 🧾 Cərimələr və nişanlar
+## Cərimələr və nişanlar
 
 <img src="docs/az/fines.webp" width="100%" alt="Cərimələr və nişanlar">
 
 - **Axtarış:** "telefon", "kəmər", "qırmızı" yazın, məbləğ və bal dərhal çıxır.
 - **Cərimələrimi yoxla:** rəsmi sayt, SMS və ya E-polis ilə.
 - **Yenilənmə:** qanun dəyişəndə məlumat proqramı yeniləmədən təzələnir.
-- **Yol nişanları:** 121 nişan, qruplar və axtarış.
+- **Yol nişanları:** 265 nişan, qruplar və axtarış.
 
 <a id="garage"></a>
 
-## 🔧 Avtomobilim
+## Avtomobilim
 
 <img src="docs/az/garage.webp" width="100%" alt="Avtomobilim">
 
@@ -111,7 +119,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 
 <a id="help"></a>
 
-## 🆘 Kömək və servislər
+## Kömək və servislər
 
 <img src="docs/az/help.webp" width="100%" alt="Kömək və servislər">
 
@@ -122,7 +130,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 
 <a id="exam"></a>
 
-## 📝 İmtahan
+## İmtahan
 
 <img src="docs/az/exam.webp" width="100%" alt="İmtahan">
 
@@ -132,7 +140,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 
 <a id="club"></a>
 
-## 🏁 AVTO KLUB
+## AVTO KLUB
 
 <img src="docs/az/club.webp" width="100%" alt="AVTO KLUB">
 
@@ -143,19 +151,29 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 
 <a id="chat"></a>
 
-## 💬 Çat və əyləncə
+## Çat və əyləncə
 
 <img src="docs/az/chat.webp" width="100%" alt="Çat və əyləncə">
 
 - **Öz dilinizdə oxuyun:** az, ru və ya en seçin, bütün mesajlar o dildə görünür.
-- **Oyunlar:** şahmat, dama, nərd, domino ("Telefon", 101, kozel), kartlar (durak, bura, 101, doqquzluq, kosinka), "Parkdan çıx" və 2048. Telefonla, yanınızdakı ilə və ya onlayn, bir masada dörd nəfərə qədər: rəqibi görürsünüz və ona yazırsınız.
 - **Cavab, reaksiya, GIF,** sürücü profili və maşın elanları.
 - **Memlər və lətifələr** internetdən, hər gün təzə.
 - **Musiqi:** YouTube-un rəsmi pleyeri və telefondakı mahnılar.
 
+<a id="games"></a>
+
+## Oyunlar
+
+<img src="docs/az/games.webp" width="100%" alt="Oyunlar">
+
+- **Lövhə oyunları:** şahmat, dama, uzun və qısa nərd, dörd daş.
+- **Domino və kart:** "Telefon", 101, kozel, durak, bura, doqquzluq, kosinka.
+- **Kiminlə:** telefonla (internetsiz), yanınızdakı ilə və ya onlayn, bir masada dörd nəfərə qədər. Rəqibi görür və ona yazırsınız.
+- **Tək oynamaq üçün:** "Parkdan çıx" və 2048. Heç bir oyunda pul və mərc yoxdur.
+
 <a id="tools"></a>
 
-## 🧰 Sürücü alətləri: hər düymə nə üçündür?
+## Sürücü alətləri: hər düymə nə üçündür?
 
 Ana ekranda **Alətlər** düyməsinin içində.
 
@@ -200,7 +218,7 @@ Ana ekranda **Alətlər** düyməsinin içində.
 
 <a id="settings"></a>
 
-## ⚙️ Ayarlar: hər bənd nə üçündür?
+## Ayarlar: hər bənd nə üçündür?
 
 Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 
@@ -265,11 +283,11 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 | **Söhbət yadda qalsın** | Yalnız bu telefonda |
 | **Danışıq dili** | az, ru və ya en |
 
-## 👤 Bir nəfər yaradıb
+## Bir nəfər yaradıb
 
 **Kamran Abbasov.** Nə şirkət, nə komanda: ideyadan son versiyaya qədər hər şeyi bir nəfər aparır. 2 aydan çox iş, 20 000 sətir kod, 3 dil.
 
-## 📲 Necə quraşdırım?
+## Necə quraşdırım?
 
 1. Telefonda yuxarıdakı **YÜKLƏ** düyməsinə toxunun.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
@@ -277,7 +295,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 
 <a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.31.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
-## ❓ Tez-tez verilən suallar
+## Tez-tez verilən suallar
 
 **Pulludur?** Xeyr. Bütün bölmələr pulsuzdur, dəstək könüllüdür.
 
