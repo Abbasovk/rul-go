@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.25, 30.12.2026
+Versiya 1.27, 30.12.2026
 
 ## Azərbaycanca
 
@@ -36,7 +36,7 @@ Yalnız siz razılıq verəndə yeriniz yaxınlıqdakı istifadəçilərə gör�
 
 **Oyunlar**
 
-Telefonla və tək oynanan oyunlar telefonun özündə qalır. Onlayn oyunda adınız, gedişlər və oyunun içindəki mesajlar bazada saxlanılır və yalnız rəqibinizə görünür. Rəqib axtaranda adınızı hesabı olan sürücülər görür. Bitmiş oyun 3 gündən sonra, siz və ya rəqib proqramı açanda silinir.
+Telefonla və tək oynanan oyunlar telefonun özündə qalır. Onlayn oyunda adınız, gedişlər və oyunun içindəki mesajlar bazada saxlanılır və yalnız eyni oyunda olanlara (ən çox dörd nəfər) görünür. Rəqib axtaranda adınızı hesabı olan sürücülər görür. Bitmiş oyun 3 gündən sonra, oynayanlardan biri proqramı açanda silinir.
 
 **Süni intellekt**
 
@@ -98,7 +98,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Игры**
 
-Игры с телефоном и в одиночку остаются в самом телефоне. В онлайн-игре имя, ходы и сообщения внутри игры хранятся в базе и видны только сопернику. Когда вы ищете соперника, ваше имя видят водители с аккаунтом. Законченная игра удаляется через 3 дня, когда вы или соперник откроете программу.
+Игры с телефоном и в одиночку остаются в самом телефоне. В онлайн-игре имя, ходы и сообщения внутри игры хранятся в базе и видны только тем, кто в этой же игре (не больше четырёх человек). Когда вы ищете соперника, ваше имя видят водители с аккаунтом. Законченная игра удаляется через 3 дня, когда кто-то из игроков откроет программу.
 
 **Искусственный интеллект**
 
@@ -160,7 +160,7 @@ Your location is visible to people close to you only if you agree. Only the last
 
 **Games**
 
-Games against the phone and solo games stay on the phone. In an online game your name, moves and in-game messages are stored in the database and seen only by your opponent. While you look for an opponent, drivers with an account see your name. A finished game is deleted after 3 days, when you or your opponent opens the app.
+Games against the phone and solo games stay on the phone. In an online game your name, moves and in-game messages are stored in the database and seen only by the people in that game (four at most). While you look for an opponent, drivers with an account see your name. A finished game is deleted after 3 days, when one of the players opens the app.
 
 **Artificial intelligence**
 

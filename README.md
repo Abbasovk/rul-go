@@ -8,7 +8,7 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.25"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.27.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.27"></a>
 
 Android 6.0 və yuxarı · 18 MB · Azərbaycanca, Русский, English
 
@@ -51,6 +51,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 
 <img src="docs/az/home.webp" width="100%" alt="Ana ekran">
 
+- **Canlı bələdçi (?):** kiçik telefonda barmaq göstərir, hansı bölmə haradadır və hara toxunmaq lazımdır.
 - **Yuxarıda:** sürət, hədd və "Sürüş rejimi". **AZ** düyməsi dili, dişli çarx ayarları açır.
 - **Xatırlatma:** sığorta, baxış və ya yağın vaxtı yaxınlaşanda özü görünür.
 - **Rəngli düymələr:** nişanlar, cərimələr, maşın, servislər, testlər, polis, kömək və alətlər.
@@ -146,7 +147,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 <img src="docs/az/chat.webp" width="100%" alt="Çat və əyləncə">
 
 - **Öz dilinizdə oxuyun:** az, ru və ya en seçin, bütün mesajlar o dildə görünür.
-- **Oyunlar:** şahmat, dama, dörd daş, "Parkdan çıx" və 2048. Telefonla, yanınızdakı ilə və ya onlayn başqa sürücü ilə: rəqibi görürsünüz və ona yazırsınız.
+- **Oyunlar:** şahmat, dama, nərd, domino ("Telefon", 101, kozel), kartlar (durak, bura, 101, doqquzluq, kosinka), "Parkdan çıx" və 2048. Telefonla, yanınızdakı ilə və ya onlayn, bir masada dörd nəfərə qədər: rəqibi görürsünüz və ona yazırsınız.
 - **Cavab, reaksiya, GIF,** sürücü profili və maşın elanları.
 - **Memlər və lətifələr** internetdən, hər gün təzə.
 - **Musiqi:** YouTube-un rəsmi pleyeri və telefondakı mahnılar.
@@ -267,7 +268,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.27.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## ❓ Tez-tez verilən suallar
 

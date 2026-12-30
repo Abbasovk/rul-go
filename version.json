@@ -1,6 +1,6 @@
 {
- "version": "1.25",
- "apk": "YOL-AI-1.25.apk",
+ "version": "1.27",
+ "apk": "YOL-AI-1.27.apk",
  "support": true,
- "notes": "• Yeni bölmə: Oyunlar. Şahmat, dama, dörd daş, \"Parkdan çıx\" və 2048\n• Hamısı proqramın içində, internetsiz də işləyir\n• Onlayn: başqa sürücü ilə oynayın və ona yazın"
+ "notes": "• Canlı bələdçi: barmaq göstərir, nə haradadır və hara toxunmaq lazımdır. Axtarışın yanındakı \"?\" işarəsi\n• Yeni oyunlar: domino (101, Telefon, kozel), kartlar (durak, bura, 101, doqquzluq, kosinka), uzun və qısa nərd\n• Dörd nəfərə qədər: telefonla, bir telefonda və ya onlayn, yazışma ilə"
 }

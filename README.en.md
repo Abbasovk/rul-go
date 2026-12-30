@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.25"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.27.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.27"></a>
 
 Android 6.0 or newer · 18 MB · Azərbaycanca, Русский, English
 
@@ -51,6 +51,7 @@ Each tile is one section. Every section is shown and explained below.
 
 <img src="docs/en/home.webp" width="100%" alt="Home screen">
 
+- **Live guide (?):** in a small phone a finger shows where each section is and where to tap.
 - **At the top:** speed, limit and "Driving mode". The **EN** button changes the language, the gear opens settings.
 - **Reminder:** appears by itself when insurance, inspection or oil is due.
 - **Coloured buttons:** signs, fines, car, services, tests, police, help and tools.
@@ -146,7 +147,7 @@ Each tile is one section. Every section is shown and explained below.
 <img src="docs/en/chat.webp" width="100%" alt="Chat and fun">
 
 - **Read in your language:** choose az, ru or en and all messages appear in it.
-- **Games:** chess, draughts, four in a row, "Leave the car park" and 2048. Against the phone, someone nearby or another driver online: you see who you play with and can message them.
+- **Games:** chess, draughts, backgammon, dominoes ("Telephone", 101, kozel), cards (durak, bura, 101, nines, solitaire), "Leave the car park" and 2048. Against the phone, someone nearby or other drivers online, up to four at a table: you see who you play with and can message them.
 - **Replies, reactions, GIFs,** driver profiles and car ads.
 - **Memes and jokes** from the internet, fresh every day.
 - **Music:** the official YouTube player and songs on your phone.
@@ -267,7 +268,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.27.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## ❓ Common questions
 
