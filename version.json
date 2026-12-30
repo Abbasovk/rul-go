@@ -1,6 +1,6 @@
 {
- "version": "1.29",
- "apk": "YOL-AI-1.29.apk",
+ "version": "1.31",
+ "apk": "YOL-AI-1.31.apk",
  "support": true,
- "notes": "• Dil siyahısı və digər açılan siyahılar yeni, yumru görünüşdə\n• Radar yaxınlaşanda sürət həddi yol nişanı kimi görünür, yazı kəsilmir\n• Yanacaq qiymətlərini \"yenilə\" düyməsi ilə yoxlamaq olur"
+ "notes": "• Sürüş rejimində binalı canlı xəritə: 4 mövzu, 6 maşın, istədiyiniz rəng və yer\n• Xəritəni barmaqla yaxınlaşdırıb sürüşdürmək olur, basılı saxlayanda ayarları açılır\n• \"Yaxındakı sürücülər\" xəritəsi də yeni görünüşdə\n• Aşağı paneli dəyişmək olur: düymələri və görünüşünü özünüz seçirsiniz"
 }

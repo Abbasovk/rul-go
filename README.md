@@ -8,9 +8,9 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.29.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.29"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.31.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.31"></a>
 
-Android 6.0 və yuxarı · 18 MB · Azərbaycanca, Русский, English
+Android 6.0 və yuxarı · 19 MB · Azərbaycanca, Русский, English
 
 </div>
 
@@ -57,7 +57,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 - **Rəngli düymələr:** nişanlar, cərimələr, maşın, servislər, testlər, polis, kömək və alətlər.
 - **Musiqi:** irəli, geri, vaxtı çəkmək və sevimlilərə yazmaq elə buradadır.
 - **Axtar:** yuxarıdakı zolağa istənilən sözü yazın: bölmə, alət, cərimə və ya nişan dərhal tapılır. Boş saxlasanız, bütün bölmələrin siyahısı görünür.
-- **Aşağıdakı panel:** Əsas, Çat, AI, Profil. AI düz ortadadır.
+- **Aşağıdakı panel:** Əsas, Çat, AI, Avtomobilim, Profil. Düyməni basılı saxlayın: başqa bölmə qoymaq və görünüşünü dəyişmək olur.
 - **Öz düzülüşünüz:** blokların yerini dəyişin, artığını gizlədin.
 
 <a id="ai"></a>
@@ -81,6 +81,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 - **Spidometr və hədd:** həddi aşanda ekran qızarır və səslə deyir.
 - **Radarlar:** məsafə ilə xəbərdarlıq. Waze açıq olanda və ekran sönəndə də işləyir.
 - **Marşrut:** dönmələr ekranda görünür və səslə deyilir.
+- **Binalı xəritə:** 4 mövzu, 6 maşın, istənilən rəng. Barmaqla böyüdülür, yerini siz seçirsiniz.
 - **Yol işarələri:** çala, qəza, süni maneə. Sürücülər özləri qeyd edir.
 - **Səfərlərim:** məsafə, vaxt və sürüş balı. Yalnız telefonda qalır.
 
@@ -218,6 +219,8 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 | **Tünd / Açıq / Sistem** | Ekranın rəngi |
 | **Görünüşü dəyiş** | Telefondakı ikon (6 loqo, 3 rəng), canlı fon, proqramın rəngi, düymələrin forması |
 | **Ana ekranı düzəlt** | Blokların yerini dəyişmək, əlavə etmək, gizlətmək |
+| **Aşağı panel** | Düymələri və görünüşünü seçmək |
+| **Xəritə** | Mövzu, forma, yer, maşın, rənglər |
 | **Sürüş ekranını düzəlt** | Saat, musiqi, hava, istiqamət |
 | **İkonların və spidometrin ölçüsü** | Böyütmək və ya kiçiltmək |
 
@@ -272,7 +275,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.29.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.31.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## ❓ Tez-tez verilən suallar
 
@@ -288,6 +291,6 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 
 ---
 
-Cərimə və qayda mətnləri məlumat üçündür, rəsmi mənbə: [e-qanun.az](https://e-qanun.az). AI səhv edə bilər. Ekranlardakı maşın və yazılar nümunədir. Xəritə: © OpenStreetMap, Overture Maps.
+Cərimə və qayda mətnləri məlumat üçündür, rəsmi mənbə: [e-qanun.az](https://e-qanun.az). AI səhv edə bilər. Ekranlardakı maşın və yazılar nümunədir. Xəritə: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps.
 
 [Proqrama dəstək ol](https://tips.az/yol_ai#donate-form) · [Şəxsi məlumatlar](MEXFILIK.md) · <b>Azərbaycanca</b> · <a href="README.ru.md">Русский</a> · <a href="README.en.md">English</a>

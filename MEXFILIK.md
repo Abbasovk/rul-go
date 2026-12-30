@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.29, 30.12.2026
+Versiya 1.31, 30.12.2026
 
 ## Azərbaycanca
 
@@ -20,7 +20,7 @@ Ad, şəhər, maşın, şəkil və profildə yazdığınız qalan sahələr hesa
 
 **Yeriniz**
 
-Spidometr, radar və sürət həddi telefonun özündə hesablanır. Hava, marşrut, ünvan, sürət həddi və yaxındakı obyektlər üçün yeriniz və ya ətrafınız həmin xidmətlərə yalnız cavab almaq üçün göndərilir: Open-Meteo, OpenStreetMap, OSRM.
+Spidometr, radar və sürət həddi telefonun özündə hesablanır. Hava, marşrut, ünvan, sürət həddi və yaxındakı obyektlər üçün yeriniz və ya ətrafınız həmin xidmətlərə yalnız cavab almaq üçün göndərilir: Open-Meteo, OpenStreetMap, OSRM. Xəritədəki binalar OpenFreeMap saytından yüklənir: ona dəqiq yeriniz yox, təxminən 2 km-lik xəritə parçasının nömrəsi gedir.
 
 **Radar yanında sürət**
 
@@ -82,7 +82,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Ваше место**
 
-Спидометр, радары и лимит скорости считаются в самом телефоне. Для погоды, маршрута, адреса, лимита скорости и мест рядом ваше место или район отправляется этим службам только для получения ответа: Open-Meteo, OpenStreetMap, OSRM.
+Спидометр, радары и лимит скорости считаются в самом телефоне. Для погоды, маршрута, адреса, лимита скорости и мест рядом ваше место или район отправляется этим службам только для получения ответа: Open-Meteo, OpenStreetMap, OSRM. Здания на карте загружаются с сайта OpenFreeMap: он получает не точное место, а номер участка карты размером около 2 км.
 
 **Скорость у радара**
 
@@ -144,7 +144,7 @@ Your name, city, car, photo and the other profile fields are visible to drivers 
 
 **Your location**
 
-The speedometer, speed cameras and speed limits are worked out on the phone. For weather, routes, addresses, speed limits and places nearby, your location or area is sent to these services only to get an answer: Open-Meteo, OpenStreetMap, OSRM.
+The speedometer, speed cameras and speed limits are worked out on the phone. For weather, routes, addresses, speed limits and places nearby, your location or area is sent to these services only to get an answer: Open-Meteo, OpenStreetMap, OSRM. Buildings on the map come from OpenFreeMap: it gets the number of a map tile about 2 km wide, not your exact location.
 
 **Speed at cameras**
 

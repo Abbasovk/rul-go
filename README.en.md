@@ -8,9 +8,9 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.29.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.29"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.31.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.31"></a>
 
-Android 6.0 or newer · 18 MB · Azərbaycanca, Русский, English
+Android 6.0 or newer · 19 MB · Azərbaycanca, Русский, English
 
 </div>
 
@@ -57,7 +57,7 @@ Each tile is one section. Every section is shown and explained below.
 - **Coloured buttons:** signs, fines, car, services, tests, police, help and tools.
 - **Music:** next, previous, seek and favourites are right here.
 - **Search:** type any word in the bar at the top to find a section, tool, fine or sign at once. Leave it empty to see every section.
-- **Bottom bar:** Home, Chat, AI, Profile. AI is in the middle.
+- **Bottom bar:** Home, Chat, AI, My car, Profile. Hold a button to put another section there and change the style.
 - **Your layout:** move blocks and hide what you do not need.
 
 <a id="ai"></a>
@@ -81,6 +81,7 @@ Each tile is one section. Every section is shown and explained below.
 - **Speedometer and limit:** the screen turns red and a voice warns you when you speed.
 - **Speed cameras:** a warning with the distance. It also works while Waze is open or the screen is off.
 - **Route:** turns are shown and spoken.
+- **Map with buildings:** 4 themes, 6 cars, any colour. Pinch to zoom, place it where you like.
 - **Road marks:** potholes, accidents, speed bumps, reported by drivers.
 - **My trips:** distance, time and a driving score, kept only on your phone.
 
@@ -218,6 +219,8 @@ The gear button at the top right of the home screen.
 | **Dark / Light / System** | Screen theme |
 | **Change the look** | The phone icon (6 logos, 3 colours), live background, app colour, button shape |
 | **Edit the home screen** | Move, add or hide blocks |
+| **Bottom bar** | Choose the buttons and style |
+| **Map** | Theme, shape, place, car, colours |
 | **Edit the driving screen** | Clock, music, weather, direction |
 | **Icon and speedometer size** | Make them bigger or smaller |
 
@@ -272,7 +275,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.29.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.31.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## ❓ Common questions
 
@@ -288,6 +291,6 @@ The gear button at the top right of the home screen.
 
 ---
 
-Fines and rules are for information, the official source is [e-qanun.az](https://e-qanun.az). AI can make mistakes. The car and records on the screens are samples. Map: © OpenStreetMap, Overture Maps.
+Fines and rules are for information, the official source is [e-qanun.az](https://e-qanun.az). AI can make mistakes. The car and records on the screens are samples. Map: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps.
 
 [Support the app](https://tips.az/yol_ai#donate-form) · [Privacy](MEXFILIK.md) · <a href="README.md">Azərbaycanca</a> · <a href="README.ru.md">Русский</a> · <b>English</b>
