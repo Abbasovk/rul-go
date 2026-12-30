@@ -1,1 +1,814 @@
-{}
+{
+"Şlaqbaumlu dəmiryol keçidi": [
+"Ж/д переезд со шлагбаумом",
+"Level crossing with a barrier"
+],
+"Şlaqbaumsuz dəmiryol keçidi": [
+"Ж/д переезд без шлагбаума",
+"Level crossing without a barrier"
+],
+"Birxətli dəmiryol": [
+"Однопутная железная дорога",
+"Single-track railway"
+],
+"Çoxxətli dəmiryol": [
+"Многопутная железная дорога",
+"Multi-track railway"
+],
+"Dəmiryol keçidinə yaxınlaşma (sağda, 3 zolaq)": [
+"Приближение к переезду (справа, 3 полосы)",
+"Approaching a level crossing (right, 3 stripes)"
+],
+"Dəmiryol keçidinə yaxınlaşma (sağda, 2 zolaq)": [
+"Приближение к переезду (справа, 2 полосы)",
+"Approaching a level crossing (right, 2 stripes)"
+],
+"Dəmiryol keçidinə yaxınlaşma (sağda, 1 zolaq)": [
+"Приближение к переезду (справа, 1 полоса)",
+"Approaching a level crossing (right, 1 stripe)"
+],
+"Dəmiryol keçidinə yaxınlaşma (solda, 3 zolaq)": [
+"Приближение к переезду (слева, 3 полосы)",
+"Approaching a level crossing (left, 3 stripes)"
+],
+"Dəmiryol keçidinə yaxınlaşma (solda, 2 zolaq)": [
+"Приближение к переезду (слева, 2 полосы)",
+"Approaching a level crossing (left, 2 stripes)"
+],
+"Dəmiryol keçidinə yaxınlaşma (solda, 1 zolaq)": [
+"Приближение к переезду (слева, 1 полоса)",
+"Approaching a level crossing (left, 1 stripe)"
+],
+"Eyni əhəmiyyətli yolların kəsişməsi (çarpaz)": [
+"Пересечение равнозначных дорог (крест-накрест)",
+"Junction of equal roads (X-shaped)"
+],
+"Eyni əhəmiyyətli yolların kəsişməsi (düz)": [
+"Пересечение равнозначных дорог (прямое)",
+"Junction of equal roads (crossroads)"
+],
+"Eyni əhəmiyyətli yolların kəsişməsi (sağdan yol)": [
+"Пересечение равнозначных дорог (дорога справа)",
+"Junction of equal roads (road on the right)"
+],
+"Eyni əhəmiyyətli yolların kəsişməsi (soldan yol)": [
+"Пересечение равнозначных дорог (дорога слева)",
+"Junction of equal roads (road on the left)"
+],
+"Eyni əhəmiyyətli yolların kəsişməsi (T şəkilli)": [
+"Пересечение равнозначных дорог (Т-образное)",
+"Junction of equal roads (T-junction)"
+],
+"Eyni əhəmiyyətli yolların kəsişməsi (Y şəkilli)": [
+"Пересечение равнозначных дорог (Y-образное)",
+"Junction of equal roads (Y-junction)"
+],
+"Təhlükəli döngə (sağa)": [
+"Опасный поворот (направо)",
+"Dangerous bend (right)"
+],
+"Təhlükəli döngə (sola)": [
+"Опасный поворот (налево)",
+"Dangerous bend (left)"
+],
+"Təhlükəli döngələr (birincisi sağa)": [
+"Опасные повороты (первый направо)",
+"Dangerous bends (first to the right)"
+],
+"Təhlükəli döngələr (birincisi sola)": [
+"Опасные повороты (первый налево)",
+"Dangerous bends (first to the left)"
+],
+"Çökmüş yol": [
+"Просевшая дорога",
+"Dip in the road"
+],
+"Qabarıq yol": [
+"Выпуклость на дороге",
+"Hump in the road"
+],
+"Yolun daralması (hər iki tərəfdən)": [
+"Сужение дороги (с обеих сторон)",
+"Road narrows (both sides)"
+],
+"Yolun daralması (sağdan)": [
+"Сужение дороги (справа)",
+"Road narrows (right side)"
+],
+"Yolun daralması (soldan)": [
+"Сужение дороги (слева)",
+"Road narrows (left side)"
+],
+"Piyada keçidi (xəbərdarlıq)": [
+"Пешеходный переход (предупреждение)",
+"Pedestrian crossing ahead (warning)"
+],
+"Döngənin istiqaməti (sağa)": [
+"Направление поворота (направо)",
+"Bend direction (right)"
+],
+"Döngənin istiqaməti (sola)": [
+"Направление поворота (налево)",
+"Bend direction (left)"
+],
+"Döngənin istiqaməti (sağa və sola)": [
+"Направление поворота (в обе стороны)",
+"Bend direction (both ways)"
+],
+"Tıxac yaranmış sahə": [
+"Приближение к затору",
+"Traffic jam ahead"
+],
+"Baş yol": [
+"Главная дорога",
+"Priority road"
+],
+"Baş yolun qurtaracağı": [
+"Конец главной дороги",
+"End of priority road"
+],
+"İkinci dərəcəli yolla kəsişmə": [
+"Пересечение со второстепенной дорогой",
+"Junction with a minor road"
+],
+"İkinci dərəcəli yolun sağdan bitişməsi": [
+"Примыкание второстепенной дороги справа",
+"Minor road joins from the right"
+],
+"İkinci dərəcəli yolun soldan bitişməsi": [
+"Примыкание второстепенной дороги слева",
+"Minor road joins from the left"
+],
+"Yol verin": [
+"Уступите дорогу",
+"Give way"
+],
+"Dayanmadan keçmək qadağandır (STOP)": [
+"Движение без остановки запрещено (STOP)",
+"Stop"
+],
+"Qarşıdan hərəkətin üstünlüyü": [
+"Преимущество встречного движения",
+"Oncoming traffic has priority"
+],
+"Qarşıdan hərəkətə nisbətən üstünlük": [
+"Преимущество перед встречным движением",
+"Priority over oncoming traffic"
+],
+"Giriş qadağandır": [
+"Въезд запрещён",
+"No entry"
+],
+"Yük avtomobillərinin hərəkəti qadağandır": [
+"Движение грузовых автомобилей запрещено",
+"No trucks"
+],
+"Traktorların hərəkəti qadağandır": [
+"Движение тракторов запрещено",
+"No tractors"
+],
+"Qoşqu ilə hərəkət qadağandır": [
+"Движение с прицепом запрещено",
+"No trailers"
+],
+"At-araba ilə hərəkət qadağandır": [
+"Движение гужевых повозок запрещено",
+"No animal-drawn vehicles"
+],
+"Velosipedlə hərəkət qadağandır": [
+"Движение на велосипедах запрещено",
+"No bicycles"
+],
+"Kütlənin məhdudlaşdırılması": [
+"Ограничение массы",
+"Weight limit"
+],
+"Oxa düşən ağırlığın məhdudlaşdırılması": [
+"Ограничение нагрузки на ось",
+"Axle load limit"
+],
+"Hündürlüyün məhdudlaşdırılması": [
+"Ограничение высоты",
+"Height limit"
+],
+"Enin məhdudlaşdırılması": [
+"Ограничение ширины",
+"Width limit"
+],
+"Uzunluğun məhdudlaşdırılması": [
+"Ограничение длины",
+"Length limit"
+],
+"Minimum ara məsafəsinin məhdudlaşdırılması": [
+"Ограничение минимальной дистанции",
+"Minimum distance"
+],
+"Gömrükxana": [
+"Таможня",
+"Customs"
+],
+"Təhlükə": [
+"Опасность",
+"Danger"
+],
+"Yük avtomobillərinin ötməsi qadağandır": [
+"Обгон грузовым автомобилям запрещён",
+"No overtaking by trucks"
+],
+"Yük avtomobillərinin ötməsi qadağan zonasının qurtaracağı": [
+"Конец зоны запрещения обгона грузовым автомобилям",
+"End of no overtaking by trucks"
+],
+"Maksimum sürətin məhdudlaşdırılması": [
+"Ограничение максимальной скорости",
+"Speed limit"
+],
+"Səs siqnalı vermək qadağandır": [
+"Подача звукового сигнала запрещена",
+"No horn"
+],
+"Dayanmaq qadağandır": [
+"Остановка запрещена",
+"No stopping"
+],
+"Durmaq qadağandır": [
+"Стоянка запрещена",
+"No parking"
+],
+"Bütün məhdudiyyətlər zonasının qurtaracağı": [
+"Конец зоны всех ограничений",
+"End of all restrictions"
+],
+"Nəqliyyat növlərinə görə sürətin məhdudlaşdırılması": [
+"Ограничение скорости по видам транспорта",
+"Speed limits by vehicle type"
+],
+"Təhlükəli yükü olan nəqliyyatın hərəkəti qadağandır": [
+"Движение с опасными грузами запрещено",
+"No dangerous goods"
+],
+"Partlayıcı və tezalışan yüklə hərəkət qadağandır": [
+"Движение со взрывчатыми и огнеопасными грузами запрещено",
+"No explosive or flammable goods"
+],
+"Təhlükəli yükü olan nəqliyyatın istiqaməti (sola)": [
+"Направление движения с опасными грузами (налево)",
+"Route for dangerous goods (left)"
+],
+"Təhlükəli yükü olan nəqliyyatın istiqaməti (düz)": [
+"Направление движения с опасными грузами (прямо)",
+"Route for dangerous goods (straight)"
+],
+"Təhlükəli yükü olan nəqliyyatın istiqaməti (sağa)": [
+"Направление движения с опасными грузами (направо)",
+"Route for dangerous goods (right)"
+],
+"Avtomagistral": [
+"Автомагистраль",
+"Motorway"
+],
+"Avtomagistralın qurtaracağı": [
+"Конец автомагистрали",
+"End of motorway"
+],
+"Avtomobillər üçün yol": [
+"Дорога для автомобилей",
+"Road for motor vehicles"
+],
+"Avtomobillər üçün yolun qurtaracağı": [
+"Конец дороги для автомобилей",
+"End of road for motor vehicles"
+],
+"Birtərəfli yol": [
+"Дорога с односторонним движением",
+"One-way road"
+],
+"Birtərəfli yolun qurtaracağı": [
+"Конец дороги с односторонним движением",
+"End of one-way road"
+],
+"Birtərəfli yola çıxış (sola)": [
+"Выезд на дорогу с односторонним движением (налево)",
+"Entry to a one-way road (left)"
+],
+"Birtərəfli yola çıxış (sağa)": [
+"Выезд на дорогу с односторонним движением (направо)",
+"Entry to a one-way road (right)"
+],
+"Zolaqlarda hərəkət istiqamətləri (bütün zolaqlar)": [
+"Направления движения по полосам (все полосы)",
+"Lane directions (all lanes)"
+],
+"Zolaqda hərəkət istiqaməti (bir zolaq)": [
+"Направление движения по полосе (одна полоса)",
+"Lane direction (one lane)"
+],
+"Zolağın başlanğıcı (sağda)": [
+"Начало полосы (справа)",
+"Lane starts (right)"
+],
+"Zolağın başlanğıcı (solda)": [
+"Начало полосы (слева)",
+"Lane starts (left)"
+],
+"Zolağın qurtaracağı (sağda)": [
+"Конец полосы (справа)",
+"Lane ends (right)"
+],
+"Zolağın qurtaracağı (solda)": [
+"Конец полосы (слева)",
+"Lane ends (left)"
+],
+"Üçzolaqlı yolda istiqamətlər (iki zolaq sizin)": [
+"Направления на трёхполосной дороге (две полосы ваши)",
+"Three-lane road (two lanes are yours)"
+],
+"Üçzolaqlı yolda istiqamətlər (bir zolaq sizin)": [
+"Направления на трёхполосной дороге (одна полоса ваша)",
+"Three-lane road (one lane is yours)"
+],
+"İctimai nəqliyyat üçün zolaq": [
+"Полоса для общественного транспорта",
+"Bus lane"
+],
+"İctimai nəqliyyat zolağı olan yol": [
+"Дорога с полосой для общественного транспорта",
+"Road with a bus lane"
+],
+"İctimai nəqliyyat zolağı olan yola çıxış (soldan)": [
+"Выезд на дорогу с полосой для общественного транспорта (налево)",
+"Entry to a road with a bus lane (left)"
+],
+"İctimai nəqliyyat zolağı olan yola çıxış (sağdan)": [
+"Выезд на дорогу с полосой для общественного транспорта (направо)",
+"Entry to a road with a bus lane (right)"
+],
+"İctimai nəqliyyat zolağı olan yolun qurtaracağı": [
+"Конец дороги с полосой для общественного транспорта",
+"End of road with a bus lane"
+],
+"Geriyə dönmə yeri": [
+"Место для разворота",
+"U-turn place"
+],
+"Geriyə dönmə yerinin zonası": [
+"Зона для разворота",
+"U-turn zone"
+],
+"Avtobus və ya trolleybus dayanacağı": [
+"Остановка автобуса или троллейбуса",
+"Bus or trolleybus stop"
+],
+"Tramvay dayanacağı": [
+"Остановка трамвая",
+"Tram stop"
+],
+"Taksi duracağı": [
+"Стоянка такси",
+"Taxi rank"
+],
+"Duracaq yeri (parkinq)": [
+"Место стоянки (парковка)",
+"Parking"
+],
+"Piyada keçidi (sağda qoyulan)": [
+"Пешеходный переход (справа от дороги)",
+"Pedestrian crossing (right side)"
+],
+"Piyada keçidi (solda qoyulan)": [
+"Пешеходный переход (слева от дороги)",
+"Pedestrian crossing (left side)"
+],
+"Yeraltı piyada keçidi (sağa enir)": [
+"Подземный пешеходный переход (спуск направо)",
+"Pedestrian subway (steps down right)"
+],
+"Yeraltı piyada keçidi (sola enir)": [
+"Подземный пешеходный переход (спуск налево)",
+"Pedestrian subway (steps down left)"
+],
+"Yerüstü piyada keçidi (sağa qalxır)": [
+"Надземный пешеходный переход (подъём направо)",
+"Footbridge (steps up right)"
+],
+"Yerüstü piyada keçidi (sola qalxır)": [
+"Надземный пешеходный переход (подъём налево)",
+"Footbridge (steps up left)"
+],
+"Tövsiyə edilən sürət": [
+"Рекомендуемая скорость",
+"Recommended speed"
+],
+"Dalan (düz)": [
+"Тупик (прямо)",
+"No through road (ahead)"
+],
+"Dalan (sağda)": [
+"Тупик (справа)",
+"No through road (right)"
+],
+"Dalan (solda)": [
+"Тупик (слева)",
+"No through road (left)"
+],
+"İstiqamətlərin ilkin göstəricisi": [
+"Предварительный указатель направлений",
+"Advance direction sign (several)"
+],
+"İstiqamətin ilkin göstəricisi": [
+"Предварительный указатель направления",
+"Advance direction sign (one)"
+],
+"Hərəkət sxemi": [
+"Схема движения",
+"Route diagram"
+],
+"İstiqamət göstəricisi (bir yer)": [
+"Указатель направления (одно место)",
+"Direction sign (one place)"
+],
+"İstiqamət göstəricisi (bir neçə yer)": [
+"Указатель направления (несколько мест)",
+"Direction sign (several places)"
+],
+"Yaşayış məntəqəsinin başlanğıcı (ağ fon)": [
+"Начало населённого пункта (белый фон)",
+"Start of built-up area (white)"
+],
+"Yaşayış məntəqəsinin qurtaracağı (ağ fon)": [
+"Конец населённого пункта (белый фон)",
+"End of built-up area (white)"
+],
+"Yaşayış məntəqəsinin başlanğıcı (göy fon)": [
+"Начало населённого пункта (синий фон)",
+"Start of built-up area (blue)"
+],
+"Yaşayış məntəqəsinin qurtaracağı (göy fon)": [
+"Конец населённого пункта (синий фон)",
+"End of built-up area (blue)"
+],
+"Obyektin adı": [
+"Наименование объекта",
+"Name of a place"
+],
+"Məsafələr göstəricisi": [
+"Указатель расстояний",
+"Distance sign"
+],
+"Kilometr göstəricisi": [
+"Километровый знак",
+"Kilometre marker"
+],
+"Marşrut nömrəsi": [
+"Номер маршрута",
+"Route number"
+],
+"Marşrut nömrəsi və istiqaməti": [
+"Номер и направление маршрута",
+"Route number and direction"
+],
+"Yük avtomobilləri üçün istiqamət (düz)": [
+"Направление для грузовиков (прямо)",
+"Truck route (straight)"
+],
+"Yük avtomobilləri üçün istiqamət (sağa)": [
+"Направление для грузовиков (направо)",
+"Truck route (right)"
+],
+"Yük avtomobilləri üçün istiqamət (sola)": [
+"Направление для грузовиков (налево)",
+"Truck route (left)"
+],
+"Kənardankeçmə sxemi": [
+"Схема объезда",
+"Detour diagram"
+],
+"Kənardankeçmə (düz)": [
+"Объезд (прямо)",
+"Detour (straight)"
+],
+"Kənardankeçmə (sola)": [
+"Объезд (налево)",
+"Detour (left)"
+],
+"Kənardankeçmə (sağa)": [
+"Объезд (направо)",
+"Detour (right)"
+],
+"Stop-xətt": [
+"Стоп-линия",
+"Stop line"
+],
+"Durmaq qadağandır zonası": [
+"Зона запрещения стоянки",
+"No parking zone"
+],
+"Durmaq qadağandır zonasının qurtaracağı": [
+"Конец зоны запрещения стоянки",
+"End of no parking zone"
+],
+"Müəyyən vaxtda durmaq qadağandır zonası": [
+"Зона запрещения стоянки в определённое время",
+"Timed no parking zone"
+],
+"Müəyyən vaxtda durmaq qadağandır zonasının qurtaracağı": [
+"Конец зоны запрещения стоянки в определённое время",
+"End of timed no parking zone"
+],
+"Duracaq zonası": [
+"Зона стоянки",
+"Parking zone"
+],
+"Duracaq zonasının qurtaracağı": [
+"Конец зоны стоянки",
+"End of parking zone"
+],
+"Maksimal sürətin məhdudiyyəti zonası": [
+"Зона ограничения скорости",
+"Speed limit zone"
+],
+"Maksimal sürətin məhdudiyyəti zonasının qurtaracağı": [
+"Конец зоны ограничения скорости (зональный)",
+"End of speed limit zone"
+],
+"Qəza dayanacağı yeri (zolaq)": [
+"Место аварийной остановки (карман)",
+"Emergency lay-by"
+],
+"Qəza dayanacağı yeri (yol kənarı)": [
+"Место аварийной остановки (у края дороги)",
+"Emergency stopping place (roadside)"
+],
+"Qəza çıxışı (sola)": [
+"Аварийный выход (налево)",
+"Emergency exit (left)"
+],
+"Qəza çıxışı (sağa)": [
+"Аварийный выход (направо)",
+"Emergency exit (right)"
+],
+"Qəza çıxışı (hər iki tərəfə)": [
+"Аварийный выход (в обе стороны)",
+"Emergency exit (both ways)"
+],
+"Avtomagistraldan çıxışa 300 m": [
+"До съезда с автомагистрали 300 м",
+"300 m to motorway exit"
+],
+"Avtomagistraldan çıxışa 200 m": [
+"До съезда с автомагистрали 200 м",
+"200 m to motorway exit"
+],
+"Avtomagistraldan çıxışa 100 m": [
+"До съезда с автомагистрали 100 м",
+"100 m to motorway exit"
+],
+"Yaşayış zonası": [
+"Жилая зона",
+"Residential zone"
+],
+"Yaşayış zonasının qurtaracağı": [
+"Конец жилой зоны",
+"End of residential zone"
+],
+"Daimi sağa dönmə": [
+"Постоянный поворот направо",
+"Right turn at any time"
+],
+"Avtomobillərə texniki xidmət məntəqəsi": [
+"Пункт техобслуживания автомобилей",
+"Car repair"
+],
+"Çimərlik": [
+"Пляж",
+"Beach"
+],
+"Təcili əlaqə telefonu": [
+"Телефон экстренной связи",
+"Emergency phone"
+],
+"Yanğınsöndürən": [
+"Огнетушитель",
+"Fire extinguisher"
+],
+"Obyektə qədər məsafə": [
+"Расстояние до объекта",
+"Distance to the object"
+],
+"STOP nişanına qədər məsafə": [
+"Расстояние до знака STOP",
+"Distance to the STOP sign"
+],
+"Obyektə qədər məsafə (sağa)": [
+"Расстояние до объекта (направо)",
+"Distance to the object (right)"
+],
+"Obyektə qədər məsafə (sola)": [
+"Расстояние до объекта (налево)",
+"Distance to the object (left)"
+],
+"Qüvvədə olma zonası (uzunluq)": [
+"Зона действия (длина)",
+"Length of the zone"
+],
+"Qüvvədə olma zonası (nişandan qabağa)": [
+"Зона действия (вперёд от знака)",
+"Zone ahead of the sign"
+],
+"Qüvvədə olma zonasının sonu": [
+"Конец зоны действия",
+"End of the zone"
+],
+"Qüvvədə olma zonasının davamı": [
+"Продолжение зоны действия",
+"Zone continues"
+],
+"Qüvvədə olma zonası (sağa)": [
+"Зона действия (направо)",
+"Zone to the right"
+],
+"Qüvvədə olma zonası (sola)": [
+"Зона действия (налево)",
+"Zone to the left"
+],
+"Qüvvədə olma zonası (ox yuxarı)": [
+"Зона действия (стрелка вверх)",
+"Zone (arrow up)"
+],
+"Qüvvədə olma istiqaməti (sağa)": [
+"Направление действия (направо)",
+"Direction (right)"
+],
+"Qüvvədə olma istiqaməti (sola)": [
+"Направление действия (налево)",
+"Direction (left)"
+],
+"Qüvvədə olma istiqaməti (hər iki tərəfə)": [
+"Направление действия (в обе стороны)",
+"Direction (both ways)"
+],
+"Nəqliyyat növü: yük avtomobili": [
+"Вид транспорта: грузовик",
+"Vehicle type: truck"
+],
+"Nəqliyyat növü: qoşqulu nəqliyyat": [
+"Вид транспорта: с прицепом",
+"Vehicle type: with trailer"
+],
+"Nəqliyyat növü: minik avtomobili": [
+"Вид транспорта: легковой автомобиль",
+"Vehicle type: car"
+],
+"Nəqliyyat növü: avtobus": [
+"Вид транспорта: автобус",
+"Vehicle type: bus"
+],
+"Nəqliyyat növü: traktor": [
+"Вид транспорта: трактор",
+"Vehicle type: tractor"
+],
+"Nəqliyyat növü: motosiklet": [
+"Вид транспорта: мотоцикл",
+"Vehicle type: motorcycle"
+],
+"Nəqliyyat növü: velosiped": [
+"Вид транспорта: велосипед",
+"Vehicle type: bicycle"
+],
+"Kiçik elektrik nəqliyyat vasitələri": [
+"Малый электротранспорт (самокаты)",
+"Small electric vehicles (scooters)"
+],
+"Şənbə, bazar və bayram günləri": [
+"Суббота, воскресенье и праздники",
+"Weekends and holidays"
+],
+"İş günləri": [
+"Рабочие дни",
+"Working days"
+],
+"Həftənin günləri": [
+"Дни недели",
+"Days of the week"
+],
+"Qüvvədə olma vaxtı (hər gün)": [
+"Время действия (каждый день)",
+"Hours (every day)"
+],
+"Qüvvədə olma vaxtı (şənbə, bazar, bayram)": [
+"Время действия (выходные и праздники)",
+"Hours (weekends and holidays)"
+],
+"Qüvvədə olma vaxtı (iş günləri)": [
+"Время действия (рабочие дни)",
+"Hours (working days)"
+],
+"Qüvvədə olma vaxtı (gün və saat)": [
+"Время действия (день и часы)",
+"Hours (day and time)"
+],
+"Xidməti parklanma yeri": [
+"Служебная парковка",
+"Official parking"
+],
+"Elektromobillər üçün doldurma yeri": [
+"Место зарядки электромобилей",
+"EV charging place"
+],
+"Duracağa qoyulma üsulu: yola paralel": [
+"Способ постановки: вдоль дороги",
+"How to park: along the road"
+],
+"Duracağa qoyulma üsulu: iki təkər səkidə": [
+"Способ постановки: два колеса на тротуаре",
+"How to park: two wheels on the pavement"
+],
+"Duracağa qoyulma üsulu: tam səkidə": [
+"Способ постановки: полностью на тротуаре",
+"How to park: fully on the pavement"
+],
+"Duracağa qoyulma üsulu: qabağı səkiyə, yolda": [
+"Способ постановки: передом к тротуару, на дороге",
+"How to park: nose to the pavement, on the road"
+],
+"Duracağa qoyulma üsulu: arxası səkiyə, yolda": [
+"Способ постановки: задом к тротуару, на дороге",
+"How to park: rear to the pavement, on the road"
+],
+"Duracağa qoyulma üsulu: qabaq təkərlər səkidə": [
+"Способ постановки: передние колёса на тротуаре",
+"How to park: front wheels on the pavement"
+],
+"Duracağa qoyulma üsulu: arxa təkərlər səkidə": [
+"Способ постановки: задние колёса на тротуаре",
+"How to park: rear wheels on the pavement"
+],
+"Duracağa qoyulma üsulu: qabaqla tam səkidə": [
+"Способ постановки: передом, полностью на тротуаре",
+"How to park: nose in, fully on the pavement"
+],
+"Duracağa qoyulma üsulu: arxa ilə tam səkidə": [
+"Способ постановки: задом, полностью на тротуаре",
+"How to park: rear in, fully on the pavement"
+],
+"İşləməyən mühərriklə durma": [
+"Стоянка с неработающим двигателем",
+"Park with engine off"
+],
+"Pullu xidmətlər": [
+"Платные услуги",
+"Paid service"
+],
+"Durma müddətinin məhdudlaşdırılması": [
+"Ограничение времени стоянки",
+"Parking time limit"
+],
+"Avtomobillərə baxış üçün yer": [
+"Место для осмотра автомобилей",
+"Vehicle inspection ramp"
+],
+"İcazə verilən kütlənin məhdudlaşdırılması": [
+"Ограничение разрешённой массы",
+"Permitted mass limit"
+],
+"Təhlükəli yol qırağı": [
+"Опасная обочина",
+"Dangerous verge"
+],
+"Baş yolun istiqaməti": [
+"Направление главной дороги",
+"Direction of the priority road"
+],
+"Hərəkət zolağı": [
+"Полоса движения",
+"Lane"
+],
+"Görmə qabiliyyəti tam məhdud olan piyadalar": [
+"Слепые пешеходы",
+"Blind pedestrians"
+],
+"Yaş örtük": [
+"Влажное покрытие",
+"Wet surface"
+],
+"Əlilliyi olan şəxslər": [
+"Для лиц с инвалидностью",
+"For disabled persons"
+],
+"Əlilliyi olan şəxslərdən başqa": [
+"Кроме лиц с инвалидностью",
+"Except disabled persons"
+],
+"Faranın yaxın işığı ilə hərəkət": [
+"Движение с ближним светом фар",
+"Dipped headlights"
+],
+"Əlavə məlumat lövhəcikləri": [
+"Таблички дополнительной информации",
+"Additional plates"
+],
+"Məlumatverici-göstərici nişanlar": [
+"Информационно-указательные знаки",
+"Information signs"
+]
+}

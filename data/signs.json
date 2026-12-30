@@ -1,1 +1,1592 @@
-[{"n":"1.1","a":"Şlaqbaumlu dəmir yol keçidi","g":"Xəbərdarlıq nişanları","i":"1.1"},{"n":"1.2","a":"Şlaqbaumsuz dəmir yol keçidi","g":"Xəbərdarlıq nişanları","i":"1.2"},{"n":"1.3.1","a":"Birxətli dəmir yolu","g":"Xəbərdarlıq nişanları","i":"1.3.1"},{"n":"1.3.2","a":"Çoxxətli dəmir yolu","g":"Xəbərdarlıq nişanları","i":"1.3.2"},{"n":"1.4.1","a":"Dəmir yol keçidinə yaxınlaşma","g":"Xəbərdarlıq nişanları","i":"1.4.1"},{"n":"1.4.2","a":"Dəmir yol keçidinə yaxınlaşma","g":"Xəbərdarlıq nişanları","i":"1.4.2"},{"n":"1.4.3","a":"Dəmir yol keçidinə yaxınlaşma","g":"Xəbərdarlıq nişanları","i":"1.4.3"},{"n":"1.4.4","a":"Dəmir yol keçidinə yaxınlaşma","g":"Xəbərdarlıq nişanları","i":"1.4.4"},{"n":"1.4.5","a":"Dəmir yol keçidinə yaxınlaşma","g":"Xəbərdarlıq nişanları","i":"1.4.5"},{"n":"1.4.6","a":"Dəmir yol keçidinə yaxınlaşma","g":"Xəbərdarlıq nişanları","i":"1.4.6"},{"n":"1.5","a":"Tramvay xətti ilə kəsişmə","g":"Xəbərdarlıq nişanları","i":"1.5"},{"n":"1.6","a":"Eyni əhəmiyyətli yolların kəsişməsi","g":"Xəbərdarlıq nişanları","i":"1.6"},{"n":"1.7","a":"Dairəvi hərəkətlə kəsişmə","g":"Xəbərdarlıq nişanları","i":"1.7"},{"n":"1.8","a":"Svetoforla nizamlama","g":"Xəbərdarlıq nişanları","i":"1.8"},{"n":"1.9","a":"Ayrılan körpü","g":"Xəbərdarlıq nişanları","i":"1.9"},{"n":"1.10","a":"Sahilboyuna çıxış","g":"Xəbərdarlıq nişanları","i":"1.10"},{"n":"1.11.1","a":"Təhlükəli döngə","g":"Xəbərdarlıq nişanları","i":"1.11.1"},{"n":"1.11.2","a":"Təhlükəli döngə","g":"Xəbərdarlıq nişanları","i":"1.11.2"},{"n":"1.12.1","a":"Təhlükəli döngələr","g":"Xəbərdarlıq nişanları","i":"1.12.1"},{"n":"1.12.2","a":"Təhlükəli döngələr","g":"Xəbərdarlıq nişanları","i":"1.12.2"},{"n":"1.13","a":"Sərt eniş","g":"Xəbərdarlıq nişanları","i":"1.13"},{"n":"1.14","a":"Sərt yoxuş","g":"Xəbərdarlıq nişanları","i":"1.14"},{"n":"1.15","a":"Sürüşkən yol","g":"Xəbərdarlıq nişanları","i":"1.15"},{"n":"1.16","a":"Nahamar yol","g":"Xəbərdarlıq nişanları","i":"1.16"},{"n":"1.17","a":"Çınqıl sıçrayışı","g":"Xəbərdarlıq nişanları","i":"1.18"},{"n":"1.18.1","a":"Yolun daralması","g":"Xəbərdarlıq nişanları","i":"1.20.1"},{"n":"1.18.2","a":"Yolun daralması","g":"Xəbərdarlıq nişanları","i":"1.20.2"},{"n":"1.18.3","a":"Yolun daralması","g":"Xəbərdarlıq nişanları","i":"1.20.3"},{"n":"1.19","a":"İkitərəfli hərəkət","g":"Xəbərdarlıq nişanları","i":"1.21"},{"n":"1.20","a":"Piyada keçidi","g":"Xəbərdarlıq nişanları","i":"1.22"},{"n":"1.21","a":"Uşaqlar","g":"Xəbərdarlıq nişanları","i":""},{"n":"1.22","a":"Velosiped zolağı ilə kəsişmə","g":"Xəbərdarlıq nişanları","i":"1.24"},{"n":"1.23","a":"Yol işləri","g":"Xəbərdarlıq nişanları","i":"1.23"},{"n":"1.24","a":"Mal-qara keçidi","g":"Xəbərdarlıq nişanları","i":"1.26"},{"n":"1.25","a":"Vəhşi heyvanlar","g":"Xəbərdarlıq nişanları","i":"1.27"},{"n":"1.26","a":"Daş uçqunu","g":"Xəbərdarlıq nişanları","i":"1.28"},{"n":"1.27","a":"Yandan əsən külək","g":"Xəbərdarlıq nişanları","i":"1.29"},{"n":"1.28","a":"Alçaqdan uçan təyyarələr","g":"Xəbərdarlıq nişanları","i":"1.30"},{"n":"1.29","a":"Tunel","g":"Xəbərdarlıq nişanları","i":"1.31"},{"n":"1.30","a":"Digər təhlükələr","g":"Xəbərdarlıq nişanları","i":"1.33"},{"n":"1.31.1","a":"Döngənin istiqaməti","g":"Xəbərdarlıq nişanları","i":"1.34.1"},{"n":"1.31.2","a":"Döngənin istiqaməti","g":"Xəbərdarlıq nişanları","i":"1.34.2"},{"n":"1.31.3","a":"Döngənin istiqaməti","g":"Xəbərdarlıq nişanları","i":"1.34.3"},{"n":"2.1","a":"Nizamlanmayan yolayrıclarını keçməkdə üstünlük verilən yol.","g":"Üstünlük nişanları","i":"2.1"},{"n":"2.2","a":"Üstünlük verilən yolun qurtaracağı","g":"Üstünlük nişanları","i":"2.2"},{"n":"2.3.1","a":"Sağdan ikinci dərəcəli yolun bitişməsi.","g":"Üstünlük nişanları","i":"2.3.2"},{"n":"2.4","a":"Yol ver","g":"Üstünlük nişanları","i":"2.4"},{"n":"2.5","a":"Dayanmadan keçmək qadağandır. Stop-xətt qarşısında, bu nişan olmadıqda isə hərəkət hissələrinin kəsişmə xətti qarşısında dayanmadan hərəkət etməsi qadağandır. Sürücü kəsişən yola yaxınlaşarkən, 7.13 lövhəsini gördükdə isə baş yolla hərəkət edən nəqliyyat vasitəsinə yol verməlidir. Bu nişan dəmir yol keçidi və ya digər postlar qarşısında da quraşdırıla bilər. Bu hallarda sürücü nəqliyyat vasitəsini stop-xəttin qarşısında, bu xətt olmadıqda 2.5 nişanının qarşısında dayandırmalıdır.","g":"Üstünlük nişanları","i":"2.5"},{"n":"2.6","a":"Əgər qarşıdan gələn nəqliyyat vasitəsinin hərəkəti üçün maneə yaradılacaqsa, yolun daralmış sahəsinə girmək qadağandır. Sürücü qarşı tərəfdən yolun daralmış sahəsinə yaxınlaşmaqda olan və ya bu sahədə hərəkət edən nəqliyyat vasitəsinə yol verməlidir.","g":"Üstünlük nişanları","i":"2.6"},{"n":"2.7","a":"Sürücü yolun bu daralmış sahəsində hərəkət edərkən qarşıdan gələn nəqliyyat vasitəsi qarşısında üstünlüyə malikdir","g":"Üstünlük nişanları","i":"2.7"},{"n":"3.1","a":"yalnız qoyulduğu istiqamətdə hərəkət qadağandir. Qarşı tərəfdən hərəkət var","g":"Qadağan nişanları","i":"3.1"},{"n":"3.2","a":"Bütün nəqliyyat vasitələrinin hərəkəti qadağandır.","g":"Qadağan nişanları","i":"3.2"},{"n":"3.3","a":"Mexaniki nəqliyyat vasitələrinin hərəkəti qadağandır","g":"Qadağan nişanları","i":"3.3"},{"n":"3.4","a":"İcazə verilən maksimum kütləsi (əgər nişanda kütlə göstərilməmişdirsə) 3,5 t-dan və ya icazə verilən maksimum kütləsi nişanda göstərilən kütlədən artıq olan yük avtomobillərinin, nəqliyyat avtoqatarlarının, traktorların və özügedən maşınlann hərəkəti qadağandır. Bu nişanı sərnişin daşımalrı üçün təyin olunmuş yük avtomobillərinin hərakətini qadağan etmir.","g":"Qadağan nişanları","i":"3.4"},{"n":"3.5","a":"Motosikletlərin hərəkəti qadağandır","g":"Qadağan nişanları","i":"3.5"},{"n":"3.6","a":"Traktorlann və özügedən maşınlann hərəkəti qadağandır.","g":"Qadağan nişanları","i":"3.6"},{"n":"3.7","a":"Yük avtomobillərinin və traktorların tipindən asılı olmayaraq qoşqu ilə və ya nasaz mexaniki nəqliyyat vasitələrini yedəyə almaqla hərəkəti qadağandır. Bu nişan qoşqu ilə hərəkət edən minik avtomobillərinin hərəkətini qadağan etmir.","g":"Qadağan nişanları","i":"3.7"},{"n":"3.8","a":"At-arabalarının (kirşələrinin), yük heyvanlarının hərəkəti və həmçinin mal-qaranın ötürülməsi qadağandır.","g":"Qadağan nişanları","i":"3.8"},{"n":"3.9","a":"Velosipedlərdə və mopedlərdə hərəkət qadağandır.","g":"Qadağan nişanları","i":"3.9"},{"n":"3.10","a":"Piyadaların hərəkəti qadağandır","g":"Qadağan nişanları","i":"3.10"},{"n":"3.11","a":"Ümumi faktiki kütləsi nişanda göstərilən kütlədən artıq olan nəqliyyat vasitələrinin və həmçinin nəqliyyat vasitələrinin avtoqatarlarının hərəkəti qadağandır.","g":"Qadağan nişanları","i":"3.11"},{"n":"3.12","a":"Hər hansı bir oxuna düşən faktiki ağıriıq nişanda göstərilən həddən artıq olan nəqliyyat vasitələrinin hərakəti qadağandır.","g":"Qadağan nişanları","i":"3.12"},{"n":"3.13","a":"Qabarit hündürlüyü (yük ilə və ya yüksüz) nişanda göstərilən həddən artıq olan nəqliyyat vasitələrinin hərəkəti qadağandır.","g":"Qadağan nişanları","i":"3.13"},{"n":"3.14","a":"Qabarit eni (yük ilə və ya yüksüz) nişanda göstərilən həddən artıq olan nəqliyyat vasitələrinin hərakəti qadağandır.","g":"Qadağan nişanları","i":"3.14"},{"n":"3.15","a":"Qabarit uzunluğu (yük iləvə ya yüksüz) nişanda göstərilən həddən artıq olan nəqliyyat vasitələrinin (avtoqatariann) hərəkəti qadağandır.","g":"Qadağan nişanları","i":"3.15"},{"n":"3.16","a":"Nəqliyyat vasitələrinin arasındakı məsafə (distansiya) nişanda göstərilən həddən az olarsa, onların hərəkəti qadağandır.","g":"Qadağan nişanları","i":"3.16"},{"n":"3.17.1","a":"Gömrükxananın (nəzarət məntəqəsinin) qarşısında dayanmadan hərəkət etmək qadağandır.","g":"Qadağan nişanları","i":"3.17.1"},{"n":"3.17.2","a":"Yol-nəqliyyat hadisəsi, qəza va ya digər təhlükələrlə əlaqədar olaraq istisna olmamaq şərti ilə bütün nəqliyyat vasitələrinin hərəkəti qadağandır.","g":"Qadağan nişanları","i":"3.17.2"},{"n":"3.18.1","a":"Sağa dönmək qadağandır","g":"Qadağan nişanları","i":"3.18.1"},{"n":"3.18.2","a":"Sola dönmək qadağandır","g":"Qadağan nişanları","i":"3.18.2"},{"n":"3.19","a":"Geriyə dönmək qadağandır","g":"Qadağan nişanları","i":"3.19"},{"n":"3.20","a":"Bütün nəqliyyat vasitələrinə ötmək qadağandır.","g":"Qadağan nişanları","i":"3.20"},{"n":"3.21","a":"Ötməyin qadağan edildiyi zonanın qurtaracağı","g":"Qadağan nişanları","i":"3.21"},{"n":"3.22","a":"İcazə verilən maksimum kütləsi 3,5 t-dan artıq olan yük avtomobillərinə bütün nəqliyyat vasitələrini ötmək qadağandır.","g":"Qadağan nişanları","i":"3.22"},{"n":"3.23","a":"Yük avtomobillərinin ötməsi qadağan edilmiş zonanın qurtaracağı","g":"Qadağan nişanları","i":"3.23"},{"n":"3.24","a":"Nişanda göstərilmiş həddən (km/saat) artıq sürətlə hərəkət etmək qadağandır.","g":"Qadağan nişanları","i":"3.24"},{"n":"3.25","a":"Maksimum sürətin məhdudlaşdırıldığı zonanın qurtaracağı","g":"Qadağan nişanları","i":"3.25"},{"n":"3.26","a":"Yol-nəqliyyat hadisəsinin qarşısını almaq halları istisna olmaqla qalan bütün hallarda səs siqnalının verilməsi qadağandır.","g":"Qadağan nişanları","i":"3.26"},{"n":"3.27","a":"Nəqliyyat vasitələrinin dayanması və durması qadağandır.","g":"Qadağan nişanları","i":"3.27"},{"n":"3.28","a":"Nəqliyyat vasitələrinin durması qadağandır. Bu nişan dayanmanı qadağan etmir.","g":"Qadağan nişanları","i":"3.28"},{"n":"3.29","a":"Ayın tək günlərində durmaq qadağandır","g":"Qadağan nişanları","i":"3.29"},{"n":"3.30","a":"Ayın cüt günlərində durmaq qadağandır","g":"Qadağan nişanları","i":"3.30"},{"n":"3.31","a":"Eyni vaxtda bir neçə nişanın qüvvədə olduğu sahənin bitməsini bildirir.","g":"Qadağan nişanları","i":"3.31"},{"n":"3.32","a":"Ehtiyat üçün ayrılmış duracaq yeri","g":"Qadağan nişanları","i":""},{"n":"3.33","a":"Nəqliyyat vasitələrinin kateqoriyalarına uyğun sürətin məhdudlaşdırılması","g":"Qadağan nişanları","i":""},{"n":"3.34","a":"Təhlükəli yükü olan nəqliyyat vasitələrinin hərəkəti qadağandır","g":"Qadağan nişanları","i":"3.32"},{"n":"3.35","a":"Partlayıcı və tezalışan yükü olan nəqliyyat vasitələrinin hərəkəti qadağandır","g":"Qadağan nişanları","i":"3.33"},{"n":"4.1.1","a":"Düzünə hərəkət","g":"Məcburi hərəkət istiqaməti","i":"4.1.1"},{"n":"4.1.2","a":"Sağa hərəkət","g":"Məcburi hərəkət istiqaməti","i":"4.1.2"},{"n":"4.1.3","a":"Sola hərəkət","g":"Məcburi hərəkət istiqaməti","i":"4.1.3"},{"n":"4.1.4","a":"Düzünə və ya sağa hərəkət","g":"Məcburi hərəkət istiqaməti","i":"4.1.4"},{"n":"4.1.5","a":"Düzünə və ya sola hərəkət","g":"Məcburi hərəkət istiqaməti","i":"4.1.5"},{"n":"4.1.6","a":"Sağa və ya sola hərəkət","g":"Məcburi hərəkət istiqaməti","i":""},{"n":"4.2.1","a":"Maneəni sağdan keçmə","g":"Məcburi hərəkət istiqaməti","i":"4.2.1"},{"n":"4.2.2","a":"Maneəni soldan keçmə","g":"Məcburi hərəkət istiqaməti","i":"4.2.2"},{"n":"4.2.3","a":"Maneəni sağdan və ya soldan keçmə","g":"Məcburi hərəkət istiqaməti","i":"4.2.3"},{"n":"4.3","a":"Dairəvi hərəkət","g":"Məcburi hərəkət istiqaməti","i":"4.3"},{"n":"4.4","a":"Minik avtomobillərinin hərəkəti","g":"Məcburi hərəkət istiqaməti","i":"4.4"},{"n":"4.5","a":"Velosiped zolağı","g":"Məcburi hərəkət istiqaməti","i":"4.4.1"},{"n":"4.6","a":"Piyada zolağı","g":"Məcburi hərəkət istiqaməti","i":"4.5.1"},{"n":"4.7","a":"Minimum sürətin məhdudlaşdırılması","g":"Məcburi hərəkət istiqaməti","i":"4.6"},{"n":"4.8","a":"Minimum sürətin məhdudlaşdırıldığı zonanın qurtaracağı","g":"Məcburi hərəkət istiqaməti","i":"4.7"},{"n":"4.9.1","a":"Təhlükəli yükü olan nəqliyyat vasitələrinin hərəkət istiqaməti","g":"Məcburi hərəkət istiqaməti","i":"4.8.1"},{"n":"4.9.2","a":"Təhlükəli yükü olan nəqliyyat vasitələrinin hərəkət istiqaməti","g":"Məcburi hərəkət istiqaməti","i":"4.8.2"},{"n":"4.9.3","a":"Təhlükəli yükü olan nəqliyyat vasitələrinin hərəkət istiqaməti","g":"Məcburi hərəkət istiqaməti","i":"4.8.3"},{"n":"6.1","a":"İlk tibbi yardım məntəqəsi","g":"Servis nişanları","i":"7.1"},{"n":"6.2","a":"Xəstəxana","g":"Servis nişanları","i":"7.2"},{"n":"6.3","a":"Yanacaqdoldurma məntəqəsi","g":"Servis nişanları","i":"7.3"},{"n":"6.4","a":"Avtomobillərə texniki xidmət","g":"Servis nişanları","i":"7.4"},{"n":"6.5","a":"Avtomobillərin yuyulma məntəqəsi","g":"Servis nişanları","i":"7.5"},{"n":"6.6","a":"Telefon","g":"Servis nişanları","i":"7.6"},{"n":"6.7","a":"Yeməkxana","g":"Servis nişanları","i":"7.7"},{"n":"6.8","a":"İçməli su","g":"Servis nişanları","i":"7.8"},{"n":"6.9","a":"Mehmanxana və ya motel","g":"Servis nişanları","i":"7.9"},{"n":"6.10","a":"Kempinq","g":"Servis nişanları","i":"7.10"},{"n":"6.11","a":"Dincəlmə yeri","g":"Servis nişanları","i":"7.11"},{"n":"6.12","a":"Yol polisinin daimi məntəqəsi","g":"Servis nişanları","i":"6.12"},{"n":"6.13","a":"Polis hissəsi","g":"Servis nişanları","i":"6.13"},{"n":"6.14","a":"İnformasiya stendi","g":"Servis nişanları","i":"6.14"},{"n":"6.15","a":"Tualet","g":"Servis nişanları","i":"7.18"},{"n":"6.16","a":"Hovuz və ya çimərlik","g":"Servis nişanları","i":"6.17"}]
+[
+{
+"n": "1.1",
+"a": "Şlaqbaumlu dəmiryol keçidi",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.1"
+},
+{
+"n": "1.2",
+"a": "Şlaqbaumsuz dəmiryol keçidi",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.2"
+},
+{
+"n": "1.3.1",
+"a": "Birxətli dəmiryol",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.3.1"
+},
+{
+"n": "1.3.2",
+"a": "Çoxxətli dəmiryol",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.3.2"
+},
+{
+"n": "1.4.1",
+"a": "Dəmiryol keçidinə yaxınlaşma (sağda, 3 zolaq)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.4.1"
+},
+{
+"n": "1.4.2",
+"a": "Dəmiryol keçidinə yaxınlaşma (sağda, 2 zolaq)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.4.2"
+},
+{
+"n": "1.4.3",
+"a": "Dəmiryol keçidinə yaxınlaşma (sağda, 1 zolaq)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.4.3"
+},
+{
+"n": "1.4.4",
+"a": "Dəmiryol keçidinə yaxınlaşma (solda, 3 zolaq)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.4.4"
+},
+{
+"n": "1.4.5",
+"a": "Dəmiryol keçidinə yaxınlaşma (solda, 2 zolaq)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.4.5"
+},
+{
+"n": "1.4.6",
+"a": "Dəmiryol keçidinə yaxınlaşma (solda, 1 zolaq)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.4.6"
+},
+{
+"n": "1.5",
+"a": "Tramvay xətti ilə kəsişmə",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.5"
+},
+{
+"n": "1.6.1",
+"a": "Eyni əhəmiyyətli yolların kəsişməsi (çarpaz)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.6"
+},
+{
+"n": "1.6.2",
+"a": "Eyni əhəmiyyətli yolların kəsişməsi (düz)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.6.2"
+},
+{
+"n": "1.6.3",
+"a": "Eyni əhəmiyyətli yolların kəsişməsi (sağdan yol)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.6.3"
+},
+{
+"n": "1.6.4",
+"a": "Eyni əhəmiyyətli yolların kəsişməsi (soldan yol)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.6.4"
+},
+{
+"n": "1.6.5",
+"a": "Eyni əhəmiyyətli yolların kəsişməsi (T şəkilli)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.6.5"
+},
+{
+"n": "1.6.6",
+"a": "Eyni əhəmiyyətli yolların kəsişməsi (Y şəkilli)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.6.6"
+},
+{
+"n": "1.7",
+"a": "Dairəvi hərəkətlə kəsişmə",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.7"
+},
+{
+"n": "1.8",
+"a": "Svetoforla nizamlama",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.8"
+},
+{
+"n": "1.9",
+"a": "Ayrılan körpü",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.9"
+},
+{
+"n": "1.10",
+"a": "Sahilboyuna çıxış",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.10"
+},
+{
+"n": "1.11.1",
+"a": "Təhlükəli döngə (sağa)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.11.1"
+},
+{
+"n": "1.11.2",
+"a": "Təhlükəli döngə (sola)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.11.2"
+},
+{
+"n": "1.12.1",
+"a": "Təhlükəli döngələr (birincisi sağa)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.12.1"
+},
+{
+"n": "1.12.2",
+"a": "Təhlükəli döngələr (birincisi sola)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.12.2"
+},
+{
+"n": "1.13",
+"a": "Sərt eniş",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.13"
+},
+{
+"n": "1.14",
+"a": "Sərt yoxuş",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.14"
+},
+{
+"n": "1.15",
+"a": "Sürüşkən yol",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.15"
+},
+{
+"n": "1.16.1",
+"a": "Nahamar yol",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.16"
+},
+{
+"n": "1.16.2",
+"a": "Çökmüş yol",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.16.2"
+},
+{
+"n": "1.16.3",
+"a": "Qabarıq yol",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.17"
+},
+{
+"n": "1.17",
+"a": "Çınqıl sıçrayışı",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.18"
+},
+{
+"n": "1.18.1",
+"a": "Yolun daralması (hər iki tərəfdən)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.20.1"
+},
+{
+"n": "1.18.2",
+"a": "Yolun daralması (sağdan)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.20.2"
+},
+{
+"n": "1.18.3",
+"a": "Yolun daralması (soldan)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.20.3"
+},
+{
+"n": "1.19",
+"a": "İkitərəfli hərəkət",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.21"
+},
+{
+"n": "1.20",
+"a": "Piyada keçidi (xəbərdarlıq)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.22"
+},
+{
+"n": "1.21",
+"a": "Uşaqlar",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.23c"
+},
+{
+"n": "1.22",
+"a": "Velosiped zolağı ilə kəsişmə",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.24"
+},
+{
+"n": "1.23",
+"a": "Yol işləri",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.23"
+},
+{
+"n": "1.24",
+"a": "Mal-qara keçidi",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.26"
+},
+{
+"n": "1.25",
+"a": "Vəhşi heyvanlar",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.27"
+},
+{
+"n": "1.26",
+"a": "Daş uçqunu",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.28"
+},
+{
+"n": "1.27",
+"a": "Yandan əsən külək",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.29"
+},
+{
+"n": "1.28",
+"a": "Alçaqdan uçan təyyarələr",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.30"
+},
+{
+"n": "1.29",
+"a": "Tunel",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.31"
+},
+{
+"n": "1.30",
+"a": "Digər təhlükələr",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.33"
+},
+{
+"n": "1.31.1",
+"a": "Döngənin istiqaməti (sağa)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.34.1"
+},
+{
+"n": "1.31.2",
+"a": "Döngənin istiqaməti (sola)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.34.2"
+},
+{
+"n": "1.31.3",
+"a": "Döngənin istiqaməti (sağa və sola)",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.34.3"
+},
+{
+"n": "1.32",
+"a": "Qəza",
+"g": "Xəbərdarlıq nişanları",
+"i": "1.32"
+},
+{
+"n": "1.33",
+"a": "Tıxac yaranmış sahə",
+"g": "Xəbərdarlıq nişanları",
+"i": "j1.33"
+},
+{
+"n": "2.1",
+"a": "Baş yol",
+"g": "Üstünlük nişanları",
+"i": "2.1"
+},
+{
+"n": "2.2",
+"a": "Baş yolun qurtaracağı",
+"g": "Üstünlük nişanları",
+"i": "2.2"
+},
+{
+"n": "2.3.1",
+"a": "İkinci dərəcəli yolla kəsişmə",
+"g": "Üstünlük nişanları",
+"i": "2.3.1"
+},
+{
+"n": "2.3.2",
+"a": "İkinci dərəcəli yolun sağdan bitişməsi",
+"g": "Üstünlük nişanları",
+"i": "2.3.2"
+},
+{
+"n": "2.3.3",
+"a": "İkinci dərəcəli yolun soldan bitişməsi",
+"g": "Üstünlük nişanları",
+"i": "2.3.3"
+},
+{
+"n": "2.4",
+"a": "Yol verin",
+"g": "Üstünlük nişanları",
+"i": "2.4"
+},
+{
+"n": "2.5",
+"a": "Dayanmadan keçmək qadağandır (STOP)",
+"g": "Üstünlük nişanları",
+"i": "2.5"
+},
+{
+"n": "2.6",
+"a": "Qarşıdan hərəkətin üstünlüyü",
+"g": "Üstünlük nişanları",
+"i": "2.6"
+},
+{
+"n": "2.7",
+"a": "Qarşıdan hərəkətə nisbətən üstünlük",
+"g": "Üstünlük nişanları",
+"i": "2.7"
+},
+{
+"n": "3.1",
+"a": "Giriş qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.1"
+},
+{
+"n": "3.2",
+"a": "Hərəkət qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.2"
+},
+{
+"n": "3.3",
+"a": "Mexaniki nəqliyyat vasitələrinin hərəkəti qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.3"
+},
+{
+"n": "3.4",
+"a": "Yük avtomobillərinin hərəkəti qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.4"
+},
+{
+"n": "3.5",
+"a": "Motosikletlərin hərəkəti qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.5"
+},
+{
+"n": "3.6",
+"a": "Traktorların hərəkəti qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.6"
+},
+{
+"n": "3.7",
+"a": "Qoşqu ilə hərəkət qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.7"
+},
+{
+"n": "3.8",
+"a": "At-araba ilə hərəkət qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.8"
+},
+{
+"n": "3.9",
+"a": "Velosipedlə hərəkət qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.9"
+},
+{
+"n": "3.10",
+"a": "Piyadaların hərəkəti qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.10"
+},
+{
+"n": "3.11",
+"a": "Kütlənin məhdudlaşdırılması",
+"g": "Qadağan nişanları",
+"i": "3.11"
+},
+{
+"n": "3.12",
+"a": "Oxa düşən ağırlığın məhdudlaşdırılması",
+"g": "Qadağan nişanları",
+"i": "3.12"
+},
+{
+"n": "3.13",
+"a": "Hündürlüyün məhdudlaşdırılması",
+"g": "Qadağan nişanları",
+"i": "3.13"
+},
+{
+"n": "3.14",
+"a": "Enin məhdudlaşdırılması",
+"g": "Qadağan nişanları",
+"i": "3.14"
+},
+{
+"n": "3.15",
+"a": "Uzunluğun məhdudlaşdırılması",
+"g": "Qadağan nişanları",
+"i": "3.15"
+},
+{
+"n": "3.16",
+"a": "Minimum ara məsafəsinin məhdudlaşdırılması",
+"g": "Qadağan nişanları",
+"i": "3.16"
+},
+{
+"n": "3.17.1",
+"a": "Gömrükxana",
+"g": "Qadağan nişanları",
+"i": "3.17.1"
+},
+{
+"n": "3.17.2",
+"a": "Təhlükə",
+"g": "Qadağan nişanları",
+"i": "3.17.2"
+},
+{
+"n": "3.18.1",
+"a": "Sağa dönmək qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.18.1"
+},
+{
+"n": "3.18.2",
+"a": "Sola dönmək qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.18.2"
+},
+{
+"n": "3.19",
+"a": "Geriyə dönmək qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.19"
+},
+{
+"n": "3.20",
+"a": "Ötmək qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.20"
+},
+{
+"n": "3.21",
+"a": "Ötməyin qadağan edildiyi zonanın qurtaracağı",
+"g": "Qadağan nişanları",
+"i": "3.21"
+},
+{
+"n": "3.22",
+"a": "Yük avtomobillərinin ötməsi qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.22"
+},
+{
+"n": "3.23",
+"a": "Yük avtomobillərinin ötməsi qadağan zonasının qurtaracağı",
+"g": "Qadağan nişanları",
+"i": "3.23"
+},
+{
+"n": "3.24",
+"a": "Maksimum sürətin məhdudlaşdırılması",
+"g": "Qadağan nişanları",
+"i": "3.24"
+},
+{
+"n": "3.25",
+"a": "Maksimum sürətin məhdudlaşdırıldığı zonanın qurtaracağı",
+"g": "Qadağan nişanları",
+"i": "3.25"
+},
+{
+"n": "3.26",
+"a": "Səs siqnalı vermək qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.26"
+},
+{
+"n": "3.27",
+"a": "Dayanmaq qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.27"
+},
+{
+"n": "3.28",
+"a": "Durmaq qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.28"
+},
+{
+"n": "3.29",
+"a": "Ayın tək günlərində durmaq qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.29"
+},
+{
+"n": "3.30",
+"a": "Ayın cüt günlərində durmaq qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.30"
+},
+{
+"n": "3.31",
+"a": "Bütün məhdudiyyətlər zonasının qurtaracağı",
+"g": "Qadağan nişanları",
+"i": "3.31"
+},
+{
+"n": "3.32",
+"a": "Ehtiyat üçün ayrılmış duracaq yeri",
+"g": "Qadağan nişanları",
+"i": "o3.32"
+},
+{
+"n": "3.33",
+"a": "Nəqliyyat növlərinə görə sürətin məhdudlaşdırılması",
+"g": "Qadağan nişanları",
+"i": "o3.33"
+},
+{
+"n": "3.34",
+"a": "Təhlükəli yükü olan nəqliyyatın hərəkəti qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.32"
+},
+{
+"n": "3.35",
+"a": "Partlayıcı və tezalışan yüklə hərəkət qadağandır",
+"g": "Qadağan nişanları",
+"i": "3.33"
+},
+{
+"n": "4.1.1",
+"a": "Düzünə hərəkət",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.1.1"
+},
+{
+"n": "4.1.2",
+"a": "Sağa hərəkət",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.1.2"
+},
+{
+"n": "4.1.3",
+"a": "Sola hərəkət",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.1.3"
+},
+{
+"n": "4.1.4",
+"a": "Düzünə və ya sağa hərəkət",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.1.4"
+},
+{
+"n": "4.1.5",
+"a": "Düzünə və ya sola hərəkət",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.1.5"
+},
+{
+"n": "4.1.6",
+"a": "Sağa və ya sola hərəkət",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "m4.1.6"
+},
+{
+"n": "4.2.1",
+"a": "Maneəni sağdan keçmə",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.2.1"
+},
+{
+"n": "4.2.2",
+"a": "Maneəni soldan keçmə",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.2.2"
+},
+{
+"n": "4.2.3",
+"a": "Maneəni sağdan və ya soldan keçmə",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.2.3"
+},
+{
+"n": "4.3",
+"a": "Dairəvi hərəkət",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.3"
+},
+{
+"n": "4.4",
+"a": "Minik avtomobillərinin hərəkəti",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.4"
+},
+{
+"n": "4.5",
+"a": "Velosiped zolağı",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.4.1"
+},
+{
+"n": "4.6",
+"a": "Piyada zolağı",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.5.1"
+},
+{
+"n": "4.7",
+"a": "Minimum sürətin məhdudlaşdırılması",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.6"
+},
+{
+"n": "4.8",
+"a": "Minimum sürətin məhdudlaşdırıldığı zonanın qurtaracağı",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.7"
+},
+{
+"n": "4.9.1",
+"a": "Təhlükəli yükü olan nəqliyyatın istiqaməti (sola)",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.8.3"
+},
+{
+"n": "4.9.2",
+"a": "Təhlükəli yükü olan nəqliyyatın istiqaməti (düz)",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.8.1"
+},
+{
+"n": "4.9.3",
+"a": "Təhlükəli yükü olan nəqliyyatın istiqaməti (sağa)",
+"g": "Məcburi hərəkət istiqaməti",
+"i": "4.8.2"
+},
+{
+"n": "5.1",
+"a": "Avtomagistral",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "az-5.1"
+},
+{
+"n": "5.2",
+"a": "Avtomagistralın qurtaracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "az-5.2"
+},
+{
+"n": "5.3",
+"a": "Avtomobillər üçün yol",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.3"
+},
+{
+"n": "5.4",
+"a": "Avtomobillər üçün yolun qurtaracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.4"
+},
+{
+"n": "5.5",
+"a": "Birtərəfli yol",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.5"
+},
+{
+"n": "5.6",
+"a": "Birtərəfli yolun qurtaracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.6"
+},
+{
+"n": "5.7.1",
+"a": "Birtərəfli yola çıxış (sola)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.7.2"
+},
+{
+"n": "5.7.2",
+"a": "Birtərəfli yola çıxış (sağa)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.7.1"
+},
+{
+"n": "5.8.1",
+"a": "Zolaqlarda hərəkət istiqamətləri (bütün zolaqlar)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.15.1"
+},
+{
+"n": "5.8.2",
+"a": "Zolaqda hərəkət istiqaməti (bir zolaq)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.15.2"
+},
+{
+"n": "5.8.3",
+"a": "Zolağın başlanğıcı (sağda)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.15.3"
+},
+{
+"n": "5.8.4",
+"a": "Zolağın başlanğıcı (solda)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.15.4"
+},
+{
+"n": "5.8.5",
+"a": "Zolağın qurtaracağı (sağda)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.15.5"
+},
+{
+"n": "5.8.6",
+"a": "Zolağın qurtaracağı (solda)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.15.6"
+},
+{
+"n": "5.8.7",
+"a": "Üçzolaqlı yolda istiqamətlər (iki zolaq sizin)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.8.7"
+},
+{
+"n": "5.8.8",
+"a": "Üçzolaqlı yolda istiqamətlər (bir zolaq sizin)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.15.7"
+},
+{
+"n": "5.9",
+"a": "İctimai nəqliyyat üçün zolaq",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.14.1"
+},
+{
+"n": "5.10.1",
+"a": "İctimai nəqliyyat zolağı olan yol",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.11.1"
+},
+{
+"n": "5.10.2",
+"a": "İctimai nəqliyyat zolağı olan yola çıxış (soldan)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.13.1"
+},
+{
+"n": "5.10.3",
+"a": "İctimai nəqliyyat zolağı olan yola çıxış (sağdan)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.13.2"
+},
+{
+"n": "5.10.4",
+"a": "İctimai nəqliyyat zolağı olan yolun qurtaracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.12.1"
+},
+{
+"n": "5.11.1",
+"a": "Geriyə dönmə yeri",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.3.1"
+},
+{
+"n": "5.11.2",
+"a": "Geriyə dönmə yerinin zonası",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.11.2"
+},
+{
+"n": "5.12",
+"a": "Avtobus və ya trolleybus dayanacağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.12"
+},
+{
+"n": "5.13",
+"a": "Tramvay dayanacağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.13"
+},
+{
+"n": "5.14",
+"a": "Taksi duracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.14"
+},
+{
+"n": "5.15",
+"a": "Duracaq yeri (parkinq)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.4"
+},
+{
+"n": "5.16.1",
+"a": "Piyada keçidi (sağda qoyulan)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.19.1"
+},
+{
+"n": "5.16.2",
+"a": "Piyada keçidi (solda qoyulan)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.19.2"
+},
+{
+"n": "5.17.1",
+"a": "Yeraltı piyada keçidi (sağa enir)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.17.1"
+},
+{
+"n": "5.17.2",
+"a": "Yeraltı piyada keçidi (sola enir)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "az-5.17.2"
+},
+{
+"n": "5.17.3",
+"a": "Yerüstü piyada keçidi (sağa qalxır)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "az-5.17.3"
+},
+{
+"n": "5.17.4",
+"a": "Yerüstü piyada keçidi (sola qalxır)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.7"
+},
+{
+"n": "5.18",
+"a": "Tövsiyə edilən sürət",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.2"
+},
+{
+"n": "5.19.1",
+"a": "Dalan (düz)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.8.1"
+},
+{
+"n": "5.19.2",
+"a": "Dalan (sağda)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.8.2"
+},
+{
+"n": "5.19.3",
+"a": "Dalan (solda)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.8.3"
+},
+{
+"n": "5.20.1",
+"a": "İstiqamətlərin ilkin göstəricisi",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.20.1"
+},
+{
+"n": "5.20.2",
+"a": "İstiqamətin ilkin göstəricisi",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.20.2"
+},
+{
+"n": "5.20.3",
+"a": "Hərəkət sxemi",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.20.3"
+},
+{
+"n": "5.21.1",
+"a": "İstiqamət göstəricisi (bir yer)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.21.1"
+},
+{
+"n": "5.21.2",
+"a": "İstiqamət göstəricisi (bir neçə yer)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.21.2"
+},
+{
+"n": "5.22",
+"a": "Yaşayış məntəqəsinin başlanğıcı (ağ fon)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "az-5.22"
+},
+{
+"n": "5.23",
+"a": "Yaşayış məntəqəsinin qurtaracağı (ağ fon)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.23"
+},
+{
+"n": "5.24",
+"a": "Yaşayış məntəqəsinin başlanğıcı (göy fon)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.24"
+},
+{
+"n": "5.25",
+"a": "Yaşayış məntəqəsinin qurtaracağı (göy fon)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.25"
+},
+{
+"n": "5.26",
+"a": "Obyektin adı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.26"
+},
+{
+"n": "5.27",
+"a": "Məsafələr göstəricisi",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.27"
+},
+{
+"n": "5.28",
+"a": "Kilometr göstəricisi",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.28"
+},
+{
+"n": "5.29.1",
+"a": "Marşrut nömrəsi",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.14.1"
+},
+{
+"n": "5.29.2",
+"a": "Marşrut nömrəsi və istiqaməti",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.14.2"
+},
+{
+"n": "5.30.1",
+"a": "Yük avtomobilləri üçün istiqamət (düz)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.15.1"
+},
+{
+"n": "5.30.2",
+"a": "Yük avtomobilləri üçün istiqamət (sağa)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.15.2"
+},
+{
+"n": "5.30.3",
+"a": "Yük avtomobilləri üçün istiqamət (sola)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "6.15.3"
+},
+{
+"n": "5.31",
+"a": "Kənardankeçmə sxemi",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.31"
+},
+{
+"n": "5.32.1",
+"a": "Kənardankeçmə (düz)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.32.1"
+},
+{
+"n": "5.32.2",
+"a": "Kənardankeçmə (sola)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.32.3"
+},
+{
+"n": "5.32.3",
+"a": "Kənardankeçmə (sağa)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.32.2"
+},
+{
+"n": "5.33",
+"a": "Stop-xətt",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.33"
+},
+{
+"n": "5.40",
+"a": "Durmaq qadağandır zonası",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.40"
+},
+{
+"n": "5.41",
+"a": "Durmaq qadağandır zonasının qurtaracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.41"
+},
+{
+"n": "5.42",
+"a": "Müəyyən vaxtda durmaq qadağandır zonası",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.42"
+},
+{
+"n": "5.43",
+"a": "Müəyyən vaxtda durmaq qadağandır zonasının qurtaracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.43"
+},
+{
+"n": "5.44",
+"a": "Duracaq zonası",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.44"
+},
+{
+"n": "5.45",
+"a": "Duracaq zonasının qurtaracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.45"
+},
+{
+"n": "5.46",
+"a": "Maksimal sürətin məhdudiyyəti zonası",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.46"
+},
+{
+"n": "5.47",
+"a": "Maksimal sürətin məhdudiyyəti zonasının qurtaracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.47"
+},
+{
+"n": "5.48.1",
+"a": "Qəza dayanacağı yeri (zolaq)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.48.1"
+},
+{
+"n": "5.48.2",
+"a": "Qəza dayanacağı yeri (yol kənarı)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.48.2"
+},
+{
+"n": "5.49.1",
+"a": "Qəza çıxışı (sola)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "o5.49.1"
+},
+{
+"n": "5.49.2",
+"a": "Qəza çıxışı (sağa)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "o5.49.2"
+},
+{
+"n": "5.49.3",
+"a": "Qəza çıxışı (hər iki tərəfə)",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "o5.49.3"
+},
+{
+"n": "5.50.1",
+"a": "Avtomagistraldan çıxışa 300 m",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.50.1"
+},
+{
+"n": "5.50.2",
+"a": "Avtomagistraldan çıxışa 200 m",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.50.2"
+},
+{
+"n": "5.50.3",
+"a": "Avtomagistraldan çıxışa 100 m",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.50.3"
+},
+{
+"n": "5.51",
+"a": "Yaşayış zonası",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.21"
+},
+{
+"n": "5.52",
+"a": "Yaşayış zonasının qurtaracağı",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.22"
+},
+{
+"n": "5.53",
+"a": "Daimi sağa dönmə",
+"g": "Məlumatverici-göstərici nişanlar",
+"i": "5.53"
+},
+{
+"n": "6.1",
+"a": "İlk tibbi yardım məntəqəsi",
+"g": "Servis nişanları",
+"i": "7.1"
+},
+{
+"n": "6.2",
+"a": "Xəstəxana",
+"g": "Servis nişanları",
+"i": "7.2"
+},
+{
+"n": "6.3",
+"a": "Yanacaqdoldurma məntəqəsi",
+"g": "Servis nişanları",
+"i": "7.3"
+},
+{
+"n": "6.4",
+"a": "Avtomobillərə texniki xidmət məntəqəsi",
+"g": "Servis nişanları",
+"i": "7.4"
+},
+{
+"n": "6.5",
+"a": "Avtomobillərin yuyulma məntəqəsi",
+"g": "Servis nişanları",
+"i": "7.5"
+},
+{
+"n": "6.6",
+"a": "Telefon",
+"g": "Servis nişanları",
+"i": "7.6"
+},
+{
+"n": "6.7",
+"a": "Yeməkxana",
+"g": "Servis nişanları",
+"i": "7.7"
+},
+{
+"n": "6.8",
+"a": "İçməli su",
+"g": "Servis nişanları",
+"i": "7.8"
+},
+{
+"n": "6.9",
+"a": "Mehmanxana və ya motel",
+"g": "Servis nişanları",
+"i": "7.9"
+},
+{
+"n": "6.10",
+"a": "Kempinq",
+"g": "Servis nişanları",
+"i": "7.10"
+},
+{
+"n": "6.11",
+"a": "Dincəlmə yeri",
+"g": "Servis nişanları",
+"i": "7.11"
+},
+{
+"n": "6.12",
+"a": "Yol polisinin daimi məntəqəsi",
+"g": "Servis nişanları",
+"i": "6.12"
+},
+{
+"n": "6.13",
+"a": "Polis hissəsi",
+"g": "Servis nişanları",
+"i": "6.13"
+},
+{
+"n": "6.14",
+"a": "İnformasiya stendi",
+"g": "Servis nişanları",
+"i": "6.14"
+},
+{
+"n": "6.15",
+"a": "Tualet",
+"g": "Servis nişanları",
+"i": "7.18"
+},
+{
+"n": "6.16",
+"a": "Çimərlik",
+"g": "Servis nişanları",
+"i": "6.17"
+},
+{
+"n": "6.17",
+"a": "Təcili əlaqə telefonu",
+"g": "Servis nişanları",
+"i": "7.19"
+},
+{
+"n": "6.18",
+"a": "Yanğınsöndürən",
+"g": "Servis nişanları",
+"i": "7.20"
+},
+{
+"n": "7.1.1",
+"a": "Obyektə qədər məsafə",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.1.1"
+},
+{
+"n": "7.1.2",
+"a": "STOP nişanına qədər məsafə",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.1.2"
+},
+{
+"n": "7.1.3",
+"a": "Obyektə qədər məsafə (sağa)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.1.3"
+},
+{
+"n": "7.1.4",
+"a": "Obyektə qədər məsafə (sola)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.1.4"
+},
+{
+"n": "7.2.1",
+"a": "Qüvvədə olma zonası (uzunluq)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.2.1"
+},
+{
+"n": "7.2.2",
+"a": "Qüvvədə olma zonası (nişandan qabağa)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "az-7.2.2"
+},
+{
+"n": "7.2.3",
+"a": "Qüvvədə olma zonasının sonu",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.2.3"
+},
+{
+"n": "7.2.4",
+"a": "Qüvvədə olma zonasının davamı",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.2.4"
+},
+{
+"n": "7.2.5",
+"a": "Qüvvədə olma zonası (sağa)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.2.5"
+},
+{
+"n": "7.2.6",
+"a": "Qüvvədə olma zonası (sola)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.2.6"
+},
+{
+"n": "7.2.7",
+"a": "Qüvvədə olma zonası (ox yuxarı)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "az-7.2.7"
+},
+{
+"n": "7.3.1",
+"a": "Qüvvədə olma istiqaməti (sağa)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.3.1"
+},
+{
+"n": "7.3.2",
+"a": "Qüvvədə olma istiqaməti (sola)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.3.2"
+},
+{
+"n": "7.3.3",
+"a": "Qüvvədə olma istiqaməti (hər iki tərəfə)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.3.3"
+},
+{
+"n": "7.4.1",
+"a": "Nəqliyyat növü: yük avtomobili",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.4.1"
+},
+{
+"n": "7.4.2",
+"a": "Nəqliyyat növü: qoşqulu nəqliyyat",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.4.2"
+},
+{
+"n": "7.4.3",
+"a": "Nəqliyyat növü: minik avtomobili",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.4.3"
+},
+{
+"n": "7.4.4",
+"a": "Nəqliyyat növü: avtobus",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.4.4"
+},
+{
+"n": "7.4.5",
+"a": "Nəqliyyat növü: traktor",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.4.5"
+},
+{
+"n": "7.4.6",
+"a": "Nəqliyyat növü: motosiklet",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.4.6"
+},
+{
+"n": "7.4.7",
+"a": "Nəqliyyat növü: velosiped",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "az-7.4.7"
+},
+{
+"n": "7.4.8",
+"a": "Kiçik elektrik nəqliyyat vasitələri",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.4.7"
+},
+{
+"n": "7.5.1",
+"a": "Şənbə, bazar və bayram günləri",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.5.1"
+},
+{
+"n": "7.5.2",
+"a": "İş günləri",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.5.2"
+},
+{
+"n": "7.5.3",
+"a": "Həftənin günləri",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.5.3"
+},
+{
+"n": "7.5.4",
+"a": "Qüvvədə olma vaxtı (hər gün)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.5.4"
+},
+{
+"n": "7.5.5",
+"a": "Qüvvədə olma vaxtı (şənbə, bazar, bayram)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.5.5"
+},
+{
+"n": "7.5.6",
+"a": "Qüvvədə olma vaxtı (iş günləri)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.5.6"
+},
+{
+"n": "7.5.7",
+"a": "Qüvvədə olma vaxtı (gün və saat)",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "7.5.7"
+},
+{
+"n": "7.5.8",
+"a": "Xidməti parklanma yeri",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "az-7.5.8"
+},
+{
+"n": "7.5.9",
+"a": "Elektromobillər üçün doldurma yeri",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.26"
+},
+{
+"n": "7.6.1",
+"a": "Duracağa qoyulma üsulu: yola paralel",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.6.1"
+},
+{
+"n": "7.6.2",
+"a": "Duracağa qoyulma üsulu: iki təkər səkidə",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.6.2"
+},
+{
+"n": "7.6.3",
+"a": "Duracağa qoyulma üsulu: tam səkidə",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.6.3"
+},
+{
+"n": "7.6.4",
+"a": "Duracağa qoyulma üsulu: qabağı səkiyə, yolda",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.6.4"
+},
+{
+"n": "7.6.5",
+"a": "Duracağa qoyulma üsulu: arxası səkiyə, yolda",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.6.5"
+},
+{
+"n": "7.6.6",
+"a": "Duracağa qoyulma üsulu: qabaq təkərlər səkidə",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.6.6"
+},
+{
+"n": "7.6.7",
+"a": "Duracağa qoyulma üsulu: arxa təkərlər səkidə",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.6.7"
+},
+{
+"n": "7.6.8",
+"a": "Duracağa qoyulma üsulu: qabaqla tam səkidə",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.6.8"
+},
+{
+"n": "7.6.9",
+"a": "Duracağa qoyulma üsulu: arxa ilə tam səkidə",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.6.9"
+},
+{
+"n": "7.7",
+"a": "İşləməyən mühərriklə durma",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.7"
+},
+{
+"n": "7.8",
+"a": "Pullu xidmətlər",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.8"
+},
+{
+"n": "7.9",
+"a": "Durma müddətinin məhdudlaşdırılması",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "az-7.9"
+},
+{
+"n": "7.10",
+"a": "Avtomobillərə baxış üçün yer",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.10"
+},
+{
+"n": "7.11",
+"a": "İcazə verilən kütlənin məhdudlaşdırılması",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "az-7.11"
+},
+{
+"n": "7.12",
+"a": "Təhlükəli yol qırağı",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.12"
+},
+{
+"n": "7.13",
+"a": "Baş yolun istiqaməti",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.13"
+},
+{
+"n": "7.14",
+"a": "Hərəkət zolağı",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.14"
+},
+{
+"n": "7.15",
+"a": "Görmə qabiliyyəti tam məhdud olan piyadalar",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.15"
+},
+{
+"n": "7.16",
+"a": "Yaş örtük",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.16"
+},
+{
+"n": "7.17",
+"a": "Əlilliyi olan şəxslər",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.17"
+},
+{
+"n": "7.18",
+"a": "Əlilliyi olan şəxslərdən başqa",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "8.18"
+},
+{
+"n": "7.19",
+"a": "Faranın yaxın işığı ilə hərəkət",
+"g": "Əlavə məlumat lövhəcikləri",
+"i": "az-7.19"
+}
+]

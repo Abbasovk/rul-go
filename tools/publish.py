@@ -50,7 +50,8 @@ def main():
             b = open(p, 'rb').read()
             if len(b) > 2_000_000: bad('böyük fayl: ' + r)
             files[r] = {'h': hashlib.sha256(b).hexdigest(), 's': len(b)}
-    new = dict(old, checked=today.strftime('%d.%m.%Y'), files=files)
+    # --files qanunla tutuşdurma deyil: tarix olduğu kimi qalır.
+    new = dict(old, checked=old.get('checked', '') if a[0] == '--files' else today.strftime('%d.%m.%Y'), files=files)
     if a[0] == '--checked':
         if files != old['files']: bad('fayllar dəyişib, --change və ya --files yazın')
     else:

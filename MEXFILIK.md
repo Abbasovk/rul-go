@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.20, 29.12.2026
+Versiya 1.21, 30.12.2026
 
 ## Azərbaycanca
 
@@ -21,6 +21,10 @@ Ad, şəhər, maşın, şəkil və profildə yazdığınız qalan sahələr hesa
 **Yeriniz**
 
 Spidometr, radar və sürət həddi telefonun özündə hesablanır. Hava, marşrut, ünvan, sürət həddi və yaxındakı obyektlər üçün yeriniz və ya ətrafınız həmin xidmətlərə yalnız cavab almaq üçün göndərilir: Open-Meteo, OpenStreetMap, OSRM.
+
+**Radar yanında sürət**
+
+Yalnız siz razılıq verəndə. Həddi bilinməyən radarın yanından hansı sürətlə və hansı tərəfə keçdiyiniz göndərilir. Ad, hesab, maşın nömrəsi və vaxt göndərilmir. Ayarlarda istənilən vaxt söndürmək olar.
 
 **Proqram arxada olanda**
 
@@ -76,6 +80,10 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 Спидометр, радары и лимит скорости считаются в самом телефоне. Для погоды, маршрута, адреса, лимита скорости и мест рядом ваше место или район отправляется этим службам только для получения ответа: Open-Meteo, OpenStreetMap, OSRM.
 
+**Скорость у радара**
+
+Только если вы согласились. Отправляется, с какой скоростью и в какую сторону вы проехали радар, у которого неизвестен лимит. Имя, аккаунт, номер машины и время не отправляются. Выключить можно в любой момент в настройках.
+
 **Когда программа свёрнута**
 
 Если перейти в другую программу с экрана вождения или во время движения, GPS продолжает работать ради предупреждений о радарах. В это время сверху видно уведомление, там же можно выключить. После 15 минут стоянки всё отключается само. В настройках можно выключить совсем.
@@ -129,6 +137,10 @@ Your name, city, car, photo and the other profile fields are visible to drivers 
 **Your location**
 
 The speedometer, speed cameras and speed limits are worked out on the phone. For weather, routes, addresses, speed limits and places nearby, your location or area is sent to these services only to get an answer: Open-Meteo, OpenStreetMap, OSRM.
+
+**Speed at cameras**
+
+Only if you agree. We send how fast and in which direction you passed a camera whose limit is unknown. Your name, account, plate and the time are not sent. You can turn it off in settings at any time.
 
 **When the app is in the background**
 

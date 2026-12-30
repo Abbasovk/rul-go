@@ -1,5 +1,5 @@
 {
- "v": 2,
+ "v": 3,
  "files": {
   "fines.json": {
    "h": "f14eda1c8882ea49d09d4e8bf4b2ebeade3f40585e1c330ff85f135eb7dc1d78",
@@ -18,16 +18,100 @@
    "s": 127162
   },
   "words.json": {
-   "h": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
-   "s": 3
+   "h": "835e0b7a2e55aa11d19d78622d4a51a7776339ada0490d88a771b400ef740e7b",
+   "s": 26263
   },
   "signs.json": {
-   "h": "258e228e03f5650a68139af972badc15147ff694aabc12689f2d9846631eeae6",
-   "s": 14256
+   "h": "3053999bbe9e27f132f4fe8115e3b6565c3906c1cb96e884f00c4b5976df4ecc",
+   "s": 29364
   },
   "texts.json": {
    "h": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
    "s": 3
+  },
+  "memes.json": {
+   "h": "0c0bb3780e1e3830e22cc50418fcd88ff0fe39ce4dcd4c94733717e1df7edf6e",
+   "s": 189
+  },
+  "signs/az-5.1.png": {
+   "h": "4d4da282485a70f98cc0c0c986efae4258941620def6042763673e5c2c600198",
+   "s": 8998
+  },
+  "signs/az-7.2.2.png": {
+   "h": "a91797e21a81a7f766c6674a65b31b45ce4a30004146f8c01502585bb1eeac96",
+   "s": 5494
+  },
+  "signs/az-7.19.png": {
+   "h": "4120ad965d070df58d9de4e5a4f7f6ddef901bdd6af629520dd35c8fec667120",
+   "s": 6721
+  },
+  "signs/o5.49.2.png": {
+   "h": "a18bf5b1da958701f213535a05d6b7009e6b58ca49943b4d808e9f7877a2f2fe",
+   "s": 11948
+  },
+  "signs/az-7.2.7.png": {
+   "h": "de7d287d85d04cfdf126a3aaad77be16560c71233cdb7570c46a5fc607e4df20",
+   "s": 5243
+  },
+  "signs/j1.33.png": {
+   "h": "ecea8bf7ad20344c53a9e7ee06f128a9d4ffb68354428f6025ac840384afb731",
+   "s": 13094
+  },
+  "signs/az-7.5.8.png": {
+   "h": "e5ddc1bb10769d4955b311c7b2226aa416f490584fea0678dfd6bd242730dc04",
+   "s": 5796
+  },
+  "signs/az-7.4.7.png": {
+   "h": "fdaa7a71f8f232ac0bf49934a97e65b4196b08b8a342bc4ed9baf9b0ad84bfb1",
+   "s": 8297
+  },
+  "signs/az-5.17.2.png": {
+   "h": "1c88685ff067b703ca8e96b2b19719bd453c55aa8c28b21e7ded39fe3ea9ce7f",
+   "s": 7903
+  },
+  "signs/o5.49.3.png": {
+   "h": "027d268d23d4572fe4f2178ab3daa2083fa6c8bda7b23fec976a6a6f8293f3e3",
+   "s": 9936
+  },
+  "signs/o5.49.1.png": {
+   "h": "64f0bce75641a65cfa18ad09cecafff5b8e62662e4a84fa4000daf4c82a24d5d",
+   "s": 12063
+  },
+  "signs/az-7.9.png": {
+   "h": "4eb0ac0c3c90058e943c8c1109588318532862fdb2020a7f92a23d64d9e8942e",
+   "s": 6005
+  },
+  "signs/o3.32.png": {
+   "h": "ca6304699ceb87db148ccc4c4129a220b43130bd308a9655e07e402fc7219f49",
+   "s": 19787
+  },
+  "signs/az-7.11.png": {
+   "h": "f3bfd38185e639adb4196b7676c2db79ac686b6ace3411290c41b955958513d4",
+   "s": 3963
+  },
+  "signs/1.23c.png": {
+   "h": "6a308d33b110b183ac003f1511a44bc0954a9384b071bf20803ada26cc6f3104",
+   "s": 18606
+  },
+  "signs/az-5.17.3.png": {
+   "h": "7cc52cddbb2c1f3ffbcac3aa9451a38818dc429217cdfd3de5ecc87de962b868",
+   "s": 7080
+  },
+  "signs/az-5.22.png": {
+   "h": "638770e7fdc31483baa0c11d783119114f7b43be4a1bbe1a4a12b08c39d2441a",
+   "s": 4585
+  },
+  "signs/o3.33.png": {
+   "h": "ded7fd43617a29e4446950d4a8549073e85595b31f87d54cd11cc95c4799073e",
+   "s": 23965
+  },
+  "signs/m4.1.6.png": {
+   "h": "53374f91c2769606047c8b143cd5e3b5f5729edf086163972c955349914aab32",
+   "s": 16634
+  },
+  "signs/az-5.2.png": {
+   "h": "53bbfb4ee628eb471c5a4d15b9b7d47eb5c37ea0c6bfcb3c9a33665181e27b4b",
+   "s": 13414
   }
  },
  "changes": [],
