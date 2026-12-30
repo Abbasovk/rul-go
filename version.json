@@ -1,6 +1,6 @@
 {
- "version": "1.32",
- "apk": "YOL-AI-1.32.apk",
+ "version": "1.33",
+ "apk": "RUL-GO-1.33.apk",
  "support": true,
- "notes": "• Ana ekranda canlı şəhər: yol axır, bayraq dalğalanır\n• 11 şəhər: Bakı, Gəncə, Şuşa, Şəki, Naxçıvan, Lənkəran, Quba, Qəbələ, Şamaxı, Sumqayıt, Ağdam\n• Səhər, gündüz, axşam və gecə özü dəyişir, yağış və qar da görünür\n• Ayarlar → Görünüşü dəyiş → Şəhər mövzusu"
+ "notes": "• Proqramın yeni adı: RUL GO (əvvəlki adı YOL AI)\n• Yeni əsas loqo: rul və Alov qüllələri\n• 4 yeni loqo əlavə olundu, köhnələr də qalır: Ayarlar → Görünüşü dəyiş → Telefondakı ikon\n• Hesabınız, çatlar və məlumatlarınız olduğu kimi qalır"
 }

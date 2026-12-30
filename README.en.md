@@ -2,15 +2,15 @@
 
 <a href="README.md">Azərbaycanca</a> · <a href="README.ru.md">Русский</a> · <b>English</b>
 
-<img src="docs/en/hero.webp" width="100%" alt="YOL AI: A free Android app for drivers in Azerbaijan">
+<img src="docs/en/hero.webp" width="100%" alt="RUL GO: A free Android app for drivers in Azerbaijan">
 
-# YOL AI
+# RUL GO
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.32.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.32"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.33"></a>
 
-Android 6.0 or newer · 28 MB · Azərbaycanca, Русский, English
+Android 6.0 or newer · 28 MB · Azərbaycanca, Русский, English<br>Formerly YOL AI
 
 </div>
 
@@ -235,7 +235,7 @@ The gear button at the top right of the home screen.
 | | what for |
 |---|---|
 | **Dark / Light / System** | Screen theme |
-| **Change the look** | Living city (11 cities: time of day and weather change by themselves), the phone icon (6 logos, 3 colours), live background, app colour, button shape |
+| **Change the look** | Living city (11 cities: time of day and weather change by themselves), the phone icon (10 logos, 3 colours), live background, app colour, button shape |
 | **Edit the home screen** | Move, add or hide blocks |
 | **Bottom bar** | Choose the buttons and style |
 | **Map** | Theme, shape, place, car, colours |
@@ -293,7 +293,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.32.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## Common questions
 

@@ -2,15 +2,15 @@
 
 <b>Azərbaycanca</b> · <a href="README.ru.md">Русский</a> · <a href="README.en.md">English</a>
 
-<img src="docs/az/hero.webp" width="100%" alt="YOL AI: Azərbaycan sürücüləri üçün pulsuz Android tətbiqi">
+<img src="docs/az/hero.webp" width="100%" alt="RUL GO: Azərbaycan sürücüləri üçün pulsuz Android tətbiqi">
 
-# YOL AI
+# RUL GO
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.32.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.32"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.33"></a>
 
-Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English
+Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English<br>Əvvəlki adı: YOL AI
 
 </div>
 
@@ -235,7 +235,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 | | nə üçündür |
 |---|---|
 | **Tünd / Açıq / Sistem** | Ekranın rəngi |
-| **Görünüşü dəyiş** | Canlı şəhər (11 şəhər: günün vaxtı və hava özü dəyişir), telefondakı ikon (6 loqo, 3 rəng), canlı fon, proqramın rəngi, düymələrin forması |
+| **Görünüşü dəyiş** | Canlı şəhər (11 şəhər: günün vaxtı və hava özü dəyişir), telefondakı ikon (10 loqo, 3 rəng), canlı fon, proqramın rəngi, düymələrin forması |
 | **Ana ekranı düzəlt** | Blokların yerini dəyişmək, əlavə etmək, gizlətmək |
 | **Aşağı panel** | Düymələri və görünüşünü seçmək |
 | **Xəritə** | Mövzu, forma, yer, maşın, rənglər |
@@ -293,7 +293,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.32.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## Tez-tez verilən suallar
 

@@ -1,8 +1,8 @@
-# YOL AI: şəxsi məlumatlar
+# RUL GO: şəxsi məlumatlar
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.32, 30.12.2026
+Versiya 1.33, 30.12.2026
 
 ## Azərbaycanca
 
@@ -52,7 +52,7 @@ Səfərlər, maşını qoyduğunuz yer, servis kitabçası, xərclər, sənədl�
 
 **Başqa saytlar**
 
-Musiqi axtarışı Deezer, LRCLIB və YouTube-a gedir. Memlər açıq Telegram kanalından, lətifələr anekdot.ru saytından yüklənir. Yanacaq qiymətlərini yeniləyəndə proqram operativmm.az saytını oxuyur, haqqınızda heç nə göndərmir. Cərimə, xəbər və başqa saytlar proqramın içində açılanda onların öz qaydaları işləyir. YOL AI orada yazdığınız şifrəni və kart nömrəsini saxlamır. Dəstək düyməsi tips.az saytını brauzerin öz pəncərəsində açır, ödəniş yalnız orada olur.
+Musiqi axtarışı Deezer, LRCLIB və YouTube-a gedir. Memlər açıq Telegram kanalından, lətifələr anekdot.ru saytından yüklənir. Yanacaq qiymətlərini yeniləyəndə proqram operativmm.az saytını oxuyur, haqqınızda heç nə göndərmir. Cərimə, xəbər və başqa saytlar proqramın içində açılanda onların öz qaydaları işləyir. RUL GO orada yazdığınız şifrəni və kart nömrəsini saxlamır. Dəstək düyməsi tips.az saytını brauzerin öz pəncərəsində açır, ödəniş yalnız orada olur.
 
 **Xəta hesabatı**
 
@@ -114,7 +114,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Другие сайты**
 
-Поиск музыки идёт через Deezer, LRCLIB и YouTube. Мемы загружаются из открытого Telegram-канала, анекдоты с сайта anekdot.ru. Когда вы обновляете цены на топливо, программа читает сайт operativmm.az и ничего о вас не отправляет. Когда внутри программы открывается сайт штрафов, новостей или другой сайт, там действуют его правила. YOL AI не сохраняет пароли и номера карт, которые вы там вводите. Кнопка поддержки открывает сайт tips.az в собственном окне браузера, оплата идёт только там.
+Поиск музыки идёт через Deezer, LRCLIB и YouTube. Мемы загружаются из открытого Telegram-канала, анекдоты с сайта anekdot.ru. Когда вы обновляете цены на топливо, программа читает сайт operativmm.az и ничего о вас не отправляет. Когда внутри программы открывается сайт штрафов, новостей или другой сайт, там действуют его правила. RUL GO не сохраняет пароли и номера карт, которые вы там вводите. Кнопка поддержки открывает сайт tips.az в собственном окне браузера, оплата идёт только там.
 
 **Отчёт об ошибке**
 
@@ -176,7 +176,7 @@ Trips, the place where you left the car, the service book, expenses, document da
 
 **Other websites**
 
-Music search goes to Deezer, LRCLIB and YouTube. Memes load from a public Telegram channel and jokes from anekdot.ru. When you refresh fuel prices, the app reads operativmm.az and sends nothing about you. When a fines, news or other website opens inside the app, its own rules apply. YOL AI does not save passwords or card numbers you type there. The support button opens tips.az in the browser's own window and payment happens only there.
+Music search goes to Deezer, LRCLIB and YouTube. Memes load from a public Telegram channel and jokes from anekdot.ru. When you refresh fuel prices, the app reads operativmm.az and sends nothing about you. When a fines, news or other website opens inside the app, its own rules apply. RUL GO does not save passwords or card numbers you type there. The support button opens tips.az in the browser's own window and payment happens only there.
 
 **Crash report**
 
