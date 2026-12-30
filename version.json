@@ -1,6 +1,6 @@
 {
- "version": "1.28",
- "apk": "YOL-AI-1.28.apk",
+ "version": "1.29",
+ "apk": "YOL-AI-1.29.apk",
  "support": true,
- "notes": "• Yanacaq qiymətlərinin yanında kiçik \"yenilə\" düyməsi: proqram qiymətlərə özü baxır\n• \"Proqram haqqında\" səhifəsi qısaldı: hamısı bir kartda, kim yaradıb və nə qədər iş gedib"
+ "notes": "• Dil siyahısı və digər açılan siyahılar yeni, yumru görünüşdə\n• Radar yaxınlaşanda sürət həddi yol nişanı kimi görünür, yazı kəsilmir\n• Yanacaq qiymətlərini \"yenilə\" düyməsi ilə yoxlamaq olur"
 }

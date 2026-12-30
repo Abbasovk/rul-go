@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.28.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.28"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.29.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.29"></a>
 
 Android 6.0 or newer · 18 MB · Azərbaycanca, Русский, English
 
@@ -272,7 +272,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.28.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.29.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## ❓ Common questions
 
