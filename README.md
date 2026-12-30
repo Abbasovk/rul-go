@@ -8,7 +8,7 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.23.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.23"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.24"></a>
 
 Android 6.0 və yuxarı · 18 MB · Azərbaycanca, Русский, English
 
@@ -116,6 +116,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 - **Qəza oldu:** nə etməli, addım-addım, qeyd nümunəsi ilə.
 - **Kömək çağır:** 112, 103, 102 və yerinizi yaxınınıza göndərmək.
 - **Servislər:** usta, yağ, təkər, yuma, PPF, evakuator. Nömrə, WhatsApp, rəylər və son paylaşımlar.
+- **Xəbərlər:** APA, Report və Patrulaz.az. Xəbərin mətni proqramın içində açılır.
 
 <a id="exam"></a>
 
@@ -265,7 +266,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.23.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## ❓ Tez-tez verilən suallar
 

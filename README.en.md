@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.23.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.23"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.24"></a>
 
 Android 6.0 or newer · 18 MB · Azərbaycanca, Русский, English
 
@@ -116,6 +116,7 @@ Each tile is one section. Every section is shown and explained below.
 - **Accident:** what to do step by step, with a sample note.
 - **Call for help:** 112, 103, 102 and sending your location to someone close.
 - **Services:** mechanics, oil, tyres, car wash, PPF, tow trucks. Phone, WhatsApp, reviews and latest posts.
+- **News:** APA, Report and Patrulaz.az. The text of the story opens inside the app.
 
 <a id="exam"></a>
 
@@ -265,7 +266,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.23.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## ❓ Common questions
 

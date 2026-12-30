@@ -1,6 +1,6 @@
 {
- "version": "1.23",
- "apk": "YOL-AI-1.23.apk",
+ "version": "1.24",
+ "apk": "YOL-AI-1.24.apk",
  "support": true,
- "notes": "• Pleyerdə yuxarıda iki düymə: «Şəkil» və «Video». Şəkildə aydın üz qabığı, videoda böyük klip\n• Şəkil və video dəyişəndə mahnı həmin yerdən davam edir\n• Ana ekranda yanacaq: Aİ-92, Premium 95, Super 98, dizel, qaz və şarj\n• Yanacaq qiymətləri şəbəkələr üzrə: SOCAR, Azpetrol və LUKOIL yan-yana\n• Yeni: «Texniki baxış neçəyədir?» Buraxılış ilini və mühərriki yazın, texniki baxışın, icbari sığortanın və maşını adınıza yazdırmağın qiymətini görün"
+ "notes": "• Yeni mənbə: Patrulaz.az xəbərləri ayrıca düymədə\n• Xəbərə toxunanda sayt açılmır: mətn, şəkillər və tərcümə proqramın içindədir"
 }

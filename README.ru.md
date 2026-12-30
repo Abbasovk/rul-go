@@ -8,7 +8,7 @@
 
 **Бесплатное Android-приложение для водителей Азербайджана**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.23.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: YOL AI 1.23"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: YOL AI 1.24"></a>
 
 Android 6.0 и новее · 18 МБ · Azərbaycanca, Русский, English
 
@@ -116,6 +116,7 @@ Android 6.0 и новее · 18 МБ · Azərbaycanca, Русский, English
 - **Случилась авария:** что делать по шагам, с образцом записки.
 - **Позвать на помощь:** 112, 103, 102 и отправка места близкому.
 - **Сервисы:** мастер, масло, шины, мойка, PPF, эвакуатор. Номер, WhatsApp, отзывы и последние публикации.
+- **Новости:** APA, Report и Patrulaz.az. Текст новости открывается внутри программы.
 
 <a id="exam"></a>
 
@@ -265,7 +266,7 @@ Android 6.0 и новее · 18 МБ · Azərbaycanca, Русский, English
 2. Откройте скачанный файл. Если телефон спросит, выберите «Разрешить из этого источника».
 3. Нажмите **Установить**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.23.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
 
 ## ❓ Частые вопросы
 
