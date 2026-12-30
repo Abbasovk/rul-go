@@ -41,6 +41,13 @@ def prices():
     for k in ('92', '95', '98', 'd', 'lpg', 'cng', 'ev', 'home'):
         v = p.get(k) or bad('qiymət yoxdur: ' + k)
         if not isinstance(v['p'], (int, float)) or not 0.03 <= v['p'] <= 6 or v['by'] not in 'sca': bad('qiymət səhvdir: %s %s' % (k, v))
+    if len(j['nets']) < 2 or any(not n['n'] or not n['p'] or any(not 0.03 <= v <= 6 for v in n['p'].values()) for n in j['nets']): bad('şəbəkə qiymətləri')
+    if any(n['p'].get(k, p[k]['p']) != p[k]['p'] for n in j['nets'] for k in ('92', 'd')): bad('dövlət qiyməti şəbəkədə fərqlidir')
+    c = j['car']
+    for k in ('recycle', 'insurance', 'transfer'):
+        r = c[k]
+        if len(r) < 3 or any(a[0] >= b[0] for a, b in zip(r, r[1:])): bad('maşın ödənişi: ' + k)
+    if not 5 <= c['duty'] <= 300 or any(not 0 < x[1] <= 2000 for x in c['recycle'] + c['insurance']): bad('maşın ödənişinin məbləği')
 
 def main():
     a = sys.argv[1:]

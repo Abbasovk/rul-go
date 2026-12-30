@@ -1,6 +1,6 @@
 {
- "version": "1.22",
- "apk": "YOL-AI-1.22.apk",
+ "version": "1.23",
+ "apk": "YOL-AI-1.23.apk",
  "support": true,
- "notes": "• Benzin, dizel, qaz və şarjın qiyməti: ana ekranda və Alətlərdə\n• Musiqi yeniləndi: günün klipi, indi dinlənən, Top 10, Top 50 və yeni çıxanlar. Siyahı hər gün dəyişir\n• Meqabayta qənaət: klip video və ya şəkil kimi açılır\n• Ana ekranı düzəldəndə ikonlar yavaş və yumşaq tərpənir\n• Radarın yanında həddi və bu sürətlə cəriməni görürsünüz. Həddə az qalanda spidometr sarı olur\n• Yol işarələri: «Yol polisi» və «Zolaq kamerası»\n• Sürət şüşədə: növbəti döngənin oxu, məsafəsi və küçəsi\n• OBD: xətaları silmək, turbo təzyiqi, yanacaq sərfi, zəif akkumulyator xəbərdarlığı\n• Səfərlər: yanacaq, qənaət balı, günün yekunu (istəsəniz AI yazır)\n• Maşını qoyduğunuz yer özü yadda qalır, park taymeri vaxt bitməmiş xəbər verir\n• Maşın almazdan və texniki baxışdan əvvəl yoxlama: bir-bir baxın, nəticəni dərhal görün"
+ "notes": "• Pleyerdə yuxarıda iki düymə: «Şəkil» və «Video». Şəkildə aydın üz qabığı, videoda böyük klip\n• Şəkil və video dəyişəndə mahnı həmin yerdən davam edir\n• Ana ekranda yanacaq: Aİ-92, Premium 95, Super 98, dizel, qaz və şarj\n• Yanacaq qiymətləri şəbəkələr üzrə: SOCAR, Azpetrol və LUKOIL yan-yana\n• Yeni: «Texniki baxış neçəyədir?» Buraxılış ilini və mühərriki yazın, texniki baxışın, icbari sığortanın və maşını adınıza yazdırmağın qiymətini görün"
 }

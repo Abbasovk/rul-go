@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.22.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.22"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.23.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.23"></a>
 
 Android 6.0 or newer · 18 MB · Azərbaycanca, Русский, English
 
@@ -102,6 +102,7 @@ Each tile is one section. Every section is shown and explained below.
 
 - **Service book:** oil, filters, brakes. It reminds you in time and makes a PDF report.
 - **Papers:** shows how many days are left on insurance and inspection.
+- **What it costs:** inspection, compulsory insurance and registering a car.
 - **Expenses:** how much the car cost this month.
 - **Parking:** remembers where the car is and finds the AzParking code.
 - **Dashboard light:** what it means and what to do.
@@ -264,7 +265,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.22.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.23.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## ❓ Common questions
 
