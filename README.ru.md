@@ -8,7 +8,7 @@
 
 **Бесплатное Android-приложение для водителей Азербайджана**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.33"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.34.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.34"></a>
 
 Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<br>Прежнее имя: YOL AI
 
@@ -293,7 +293,7 @@ Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<b
 2. Откройте скачанный файл. Если телефон спросит, выберите «Разрешить из этого источника».
 3. Нажмите **Установить**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.34.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
 
 ## Частые вопросы
 
@@ -311,4 +311,4 @@ Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<b
 
 Тексты штрафов и правил даны для информации, официальный источник: [e-qanun.az](https://e-qanun.az). ИИ может ошибаться. Машина и записи на экранах: пример. Карта: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps.
 
-[Поддержать программу](https://tips.az/yol_ai#donate-form) · [Личные данные](MEXFILIK.md) · <a href="README.md">Azərbaycanca</a> · <b>Русский</b> · <a href="README.en.md">English</a>
+[Поддержать программу](https://tips.az/rul_go#donate-form) · [Личные данные](MEXFILIK.md) · <a href="README.md">Azərbaycanca</a> · <b>Русский</b> · <a href="README.en.md">English</a>

@@ -8,7 +8,7 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.33"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.34.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.34"></a>
 
 Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English<br>Əvvəlki adı: YOL AI
 
@@ -293,7 +293,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.34.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## Tez-tez verilən suallar
 
@@ -311,4 +311,4 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 
 Cərimə və qayda mətnləri məlumat üçündür, rəsmi mənbə: [e-qanun.az](https://e-qanun.az). AI səhv edə bilər. Ekranlardakı maşın və yazılar nümunədir. Xəritə: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps.
 
-[Proqrama dəstək ol](https://tips.az/yol_ai#donate-form) · [Şəxsi məlumatlar](MEXFILIK.md) · <b>Azərbaycanca</b> · <a href="README.ru.md">Русский</a> · <a href="README.en.md">English</a>
+[Proqrama dəstək ol](https://tips.az/rul_go#donate-form) · [Şəxsi məlumatlar](MEXFILIK.md) · <b>Azərbaycanca</b> · <a href="README.ru.md">Русский</a> · <a href="README.en.md">English</a>

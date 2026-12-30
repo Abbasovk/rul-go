@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.33"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.34.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.34"></a>
 
 Android 6.0 or newer · 28 MB · Azərbaycanca, Русский, English<br>Formerly YOL AI
 
@@ -293,7 +293,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.33.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.34.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## Common questions
 
@@ -311,4 +311,4 @@ The gear button at the top right of the home screen.
 
 Fines and rules are for information, the official source is [e-qanun.az](https://e-qanun.az). AI can make mistakes. The car and records on the screens are samples. Map: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps.
 
-[Support the app](https://tips.az/yol_ai#donate-form) · [Privacy](MEXFILIK.md) · <a href="README.md">Azərbaycanca</a> · <a href="README.ru.md">Русский</a> · <b>English</b>
+[Support the app](https://tips.az/rul_go#donate-form) · [Privacy](MEXFILIK.md) · <a href="README.md">Azərbaycanca</a> · <a href="README.ru.md">Русский</a> · <b>English</b>
