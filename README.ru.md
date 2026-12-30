@@ -8,7 +8,7 @@
 
 **Бесплатное Android-приложение для водителей Азербайджана**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.27.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: YOL AI 1.27"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.28.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: YOL AI 1.28"></a>
 
 Android 6.0 и новее · 18 МБ · Azərbaycanca, Русский, English
 
@@ -262,13 +262,17 @@ Android 6.0 и новее · 18 МБ · Azərbaycanca, Русский, English
 | **Помнить разговор** | Только в этом телефоне |
 | **Язык речи** | az, ru или en |
 
+## 👤 Это сделал один человек
+
+**Kamran Abbasov.** Ни компании, ни команды: от идеи до последней версии всё ведёт один человек. Больше 2 месяцев работы, 20 000 строк кода, 3 языка.
+
 ## 📲 Как установить?
 
 1. На телефоне нажмите кнопку **СКАЧАТЬ** вверху.
 2. Откройте скачанный файл. Если телефон спросит, выберите «Разрешить из этого источника».
 3. Нажмите **Установить**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.27.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.28.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
 
 ## ❓ Частые вопросы
 

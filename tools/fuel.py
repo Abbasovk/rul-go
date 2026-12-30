@@ -20,9 +20,9 @@ def parse(t):
     """Səhifədən qiymətlər və oxunma tarixi. Bir şey tapılmasa, təxmin etmir."""
     t = re.sub(r'(?is)<(script|style).*?</\1>', ' ', t); t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t)))
     i = t.find('1 litrin qiyməti'); body = t[i:] if i >= 0 else ''
-    num = r'(\d{1,2}[.,]\d{2}) ₼'
-    row = {'92': r'Aİ-92 Dövlət[^₼]*?' + num, '95': r'Aİ-95 \(Premium\)[^₼]*?' + num, '98': r'Aİ-98 \(Super\)[^₼]*?' + num, 'd': r'Dizel Dövlət[^₼]*?' + num,
-           'cng': r'CNG \(metan\) ₼ / m³[^₼]*?' + num, 'lpg': r'LPG \(propan-butan\)[^₼]*?' + num}
+    num = r'(?:(?!Aİ-|Dizel|CNG|LPG)[^₼])*?(\d{1,2}[.,]\d{2}) ₼'  # başqa yanacağın qiymətinə keçmir
+    row = {'92': r'Aİ-92 Dövlət' + num, '95': r'Aİ-95 \(Premium\)' + num, '98': r'Aİ-98 \(Super\)' + num, 'd': r'Dizel Dövlət' + num,
+           'cng': r'CNG \(metan\) ₼ / m³' + num, 'lpg': r'LPG \(propan-butan\)' + num}
     got = {}
     for k, r in row.items():
         m = re.search(r, body)
