@@ -8,7 +8,7 @@
 
 **Бесплатное Android-приложение для водителей Азербайджана**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: YOL AI 1.24"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: YOL AI 1.25"></a>
 
 Android 6.0 и новее · 18 МБ · Azərbaycanca, Русский, English
 
@@ -146,6 +146,7 @@ Android 6.0 и новее · 18 МБ · Azərbaycanca, Русский, English
 <img src="docs/ru/chat.webp" width="100%" alt="Чат и отдых">
 
 - **Читайте на своём языке:** выберите az, ru или en, и все сообщения будут на нём.
+- **Игры:** шахматы, шашки, четыре в ряд, «Выезд с парковки» и 2048. С телефоном, с тем, кто рядом, или онлайн с другим водителем: видно, с кем играете, и можно писать.
 - **Ответы, реакции, GIF,** профиль водителя и объявления о машинах.
 - **Мемы и анекдоты** из интернета, свежие каждый день.
 - **Музыка:** официальный плеер YouTube и песни из телефона.
@@ -266,7 +267,7 @@ Android 6.0 и новее · 18 МБ · Azərbaycanca, Русский, English
 2. Откройте скачанный файл. Если телефон спросит, выберите «Разрешить из этого источника».
 3. Нажмите **Установить**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
 
 ## ❓ Частые вопросы
 

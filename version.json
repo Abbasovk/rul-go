@@ -1,6 +1,6 @@
 {
- "version": "1.24",
- "apk": "YOL-AI-1.24.apk",
+ "version": "1.25",
+ "apk": "YOL-AI-1.25.apk",
  "support": true,
- "notes": "• Yeni mənbə: Patrulaz.az xəbərləri ayrıca düymədə\n• Xəbərə toxunanda sayt açılmır: mətn, şəkillər və tərcümə proqramın içindədir"
+ "notes": "• Yeni bölmə: Oyunlar. Şahmat, dama, dörd daş, \"Parkdan çıx\" və 2048\n• Hamısı proqramın içində, internetsiz də işləyir\n• Onlayn: başqa sürücü ilə oynayın və ona yazın"
 }

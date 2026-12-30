@@ -8,7 +8,7 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.24"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.25"></a>
 
 Android 6.0 və yuxarı · 18 MB · Azərbaycanca, Русский, English
 
@@ -146,6 +146,7 @@ Hər plitka bir bölmədir. Aşağıda hər biri şəkillə izah olunur.
 <img src="docs/az/chat.webp" width="100%" alt="Çat və əyləncə">
 
 - **Öz dilinizdə oxuyun:** az, ru və ya en seçin, bütün mesajlar o dildə görünür.
+- **Oyunlar:** şahmat, dama, dörd daş, "Parkdan çıx" və 2048. Telefonla, yanınızdakı ilə və ya onlayn başqa sürücü ilə: rəqibi görürsünüz və ona yazırsınız.
 - **Cavab, reaksiya, GIF,** sürücü profili və maşın elanları.
 - **Memlər və lətifələr** internetdən, hər gün təzə.
 - **Musiqi:** YouTube-un rəsmi pleyeri və telefondakı mahnılar.
@@ -266,7 +267,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## ❓ Tez-tez verilən suallar
 

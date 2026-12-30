@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.24, 30.12.2026
+Versiya 1.25, 30.12.2026
 
 ## Azərbaycanca
 
@@ -34,6 +34,10 @@ Sürüş ekranından və ya maşın gedəndə başqa proqrama keçsəniz, GPS ra
 
 Yalnız siz razılıq verəndə yeriniz yaxınlıqdakı istifadəçilərə görünür. Yalnız son yer saxlanılır, getdiyiniz yol yazılmır. Proqramdan çıxanda və ya 4 dəqiqə dayananda yeriniz silinir.
 
+**Oyunlar**
+
+Telefonla və tək oynanan oyunlar telefonun özündə qalır. Onlayn oyunda adınız, gedişlər və oyunun içindəki mesajlar bazada saxlanılır və yalnız rəqibinizə görünür. Rəqib axtaranda adınızı hesabı olan sürücülər görür. Bitmiş oyun 3 gündən sonra, siz və ya rəqib proqramı açanda silinir.
+
 **Süni intellekt**
 
 Yazdığınız sual, göndərdiyiniz şəkil və tərcümə olunan mətn cavab üçün Google-un Gemini xidmətinə gedir. Gemini cavab verməsə, tərcümə olunan cümlə adınız olmadan MyMemory xidmətinə gedir. Maşınınızın yazıları (yürüş, servis, sənəd vaxtı, xərclər) yalnız köməkçinin ayarlarında icazə vermisinizsə göndərilir. Səfər gününün yekunu üçün yalnız rəqəmlər (km, vaxt, əyləc sayı) gedir. Dövlət nömrəsi, VIN və yer göndərilmir. Sadə əmrləri telefon özü başa düşür. Orada şəxsi sənəd və ya şifrə yazmayın.
@@ -56,7 +60,7 @@ Proqram qəfil bağlanıbsa, növbəti açılışda soruşur. Yalnız "Göndər"
 
 **Hesabı silmək**
 
-Profil → "Hesabı sil". Hesab, profil, elan, çat mesajları, GIF-lər və rəylərin mətni silinir. Ad yazılmayan təklif, zarafat, park kodu, yol işarəsi, şikayət, bəyənmə və rəyin ulduzu adsız qalır.
+Profil → "Hesabı sil". Hesab, profil, elan, onlayn oyunlar, çat mesajları, GIF-lər və rəylərin mətni silinir. Ad yazılmayan təklif, zarafat, park kodu, yol işarəsi, şikayət, bəyənmə və rəyin ulduzu adsız qalır.
 
 **Suallar**
 
@@ -92,6 +96,10 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 Ваше место видно людям поблизости, только если вы согласились. Хранится только последнее место, ваш путь не записывается. Когда вы выходите из программы или стоите 4 минуты, место удаляется.
 
+**Игры**
+
+Игры с телефоном и в одиночку остаются в самом телефоне. В онлайн-игре имя, ходы и сообщения внутри игры хранятся в базе и видны только сопернику. Когда вы ищете соперника, ваше имя видят водители с аккаунтом. Законченная игра удаляется через 3 дня, когда вы или соперник откроете программу.
+
 **Искусственный интеллект**
 
 Ваш вопрос, отправленное фото и переводимый текст уходят в службу Google Gemini, чтобы получить ответ. Если Gemini не отвечает, предложение для перевода без вашего имени уходит в службу MyMemory. Записи о машине (пробег, сервис, сроки документов, расходы) отправляются, только если вы разрешили это в настройках помощника. Для итога дня уходят только цифры (километры, время, число торможений). Госномер, VIN и место не отправляются. Простые команды понимает сам телефон. Не пишите туда пароли и данные документов.
@@ -114,7 +122,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Как удалить аккаунт**
 
-Профиль → «Удалить аккаунт». Удаляются аккаунт, профиль, объявление, сообщения в чате, GIF и текст отзывов. Предложения, шутки, коды парковки, отметки на дороге, жалобы, лайки и звёзды отзывов, где имени нет, остаются без имени.
+Профиль → «Удалить аккаунт». Удаляются аккаунт, профиль, объявление, онлайн-игры, сообщения чата, GIF и текст отзывов. Предложения без имени, шутки, коды парковки, отметки на дороге, жалобы, лайки и звёзды отзывов остаются без имени.
 
 **Вопросы**
 
@@ -150,6 +158,10 @@ If you switch to another app from the driving screen or while moving, GPS keeps 
 
 Your location is visible to people close to you only if you agree. Only the last place is stored, your route is not recorded. When you leave the app or stand still for 4 minutes, it is deleted.
 
+**Games**
+
+Games against the phone and solo games stay on the phone. In an online game your name, moves and in-game messages are stored in the database and seen only by your opponent. While you look for an opponent, drivers with an account see your name. A finished game is deleted after 3 days, when you or your opponent opens the app.
+
 **Artificial intelligence**
 
 Your question, the photo you send and the text being translated go to Google Gemini to get an answer. If Gemini does not answer, the sentence to translate goes to MyMemory without your name. Your car records (mileage, service, document dates, expenses) are sent only if you allow it in the assistant settings. For the day’s summary only numbers go (kilometres, time, number of hard brakes). Your plate, VIN and location are not sent. Simple commands are understood on the phone itself. Do not write passwords or document details there.
@@ -172,7 +184,7 @@ If the app closed suddenly, it asks you the next time it opens. Only if you tap 
 
 **Deleting your account**
 
-Profile → "Delete account". Your account, profile, sale ad, chat messages, GIFs and the text of reviews are deleted. Suggestions, jokes, parking codes, road reports, complaints, likes and review stars, which carry no name, stay without a name.
+Profile → "Delete account". The account, profile, ad, online games, chat messages, GIFs and review texts are deleted. Unsigned suggestions, jokes, parking codes, road marks, reports, likes and review stars stay without a name.
 
 **Questions**
 

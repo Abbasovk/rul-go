@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.24"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: YOL AI 1.25"></a>
 
 Android 6.0 or newer · 18 MB · Azərbaycanca, Русский, English
 
@@ -146,6 +146,7 @@ Each tile is one section. Every section is shown and explained below.
 <img src="docs/en/chat.webp" width="100%" alt="Chat and fun">
 
 - **Read in your language:** choose az, ru or en and all messages appear in it.
+- **Games:** chess, draughts, four in a row, "Leave the car park" and 2048. Against the phone, someone nearby or another driver online: you see who you play with and can message them.
 - **Replies, reactions, GIFs,** driver profiles and car ads.
 - **Memes and jokes** from the internet, fresh every day.
 - **Music:** the official YouTube player and songs on your phone.
@@ -266,7 +267,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.24.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.25.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## ❓ Common questions
 
