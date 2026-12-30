@@ -34,6 +34,14 @@ def check(prev):
         if q.get('off'): continue
         if len(q['options']) != 4 or len(set(q['options'])) != 4 or not q['prompt'] or not q['why'] or not q['law']: bad(f'sual: {q}')
 
+def prices():
+    """Yanacaq qiymətləri: hamısı yerində və ağlabatan olmalıdır (manatla)."""
+    j = json.load(open(os.path.join(D, 'prices.json'), encoding='utf8')); p = j['prices']
+    if not re.match(r'^20\d\d-\d\d-\d\d$', j['checked']): bad('qiymətin tarixi')
+    for k in ('92', '95', '98', 'd', 'lpg', 'cng', 'ev', 'home'):
+        v = p.get(k) or bad('qiymət yoxdur: ' + k)
+        if not isinstance(v['p'], (int, float)) or not 0.03 <= v['p'] <= 6 or v['by'] not in 'sca': bad('qiymət səhvdir: %s %s' % (k, v))
+
 def main():
     a = sys.argv[1:]
     if len(a) < 1 or a[0] not in ('--checked', '--change', '--files'): sys.exit(__doc__)
@@ -41,6 +49,7 @@ def main():
     today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=4))).date()
     git = subprocess.run(['git', '-C', D, 'show', 'HEAD:data/fines.json'], capture_output=True)
     check(git.stdout.decode() if git.returncode == 0 else None)
+    prices()
     files = {}
     for root, _, names in os.walk(D):
         for n in names:

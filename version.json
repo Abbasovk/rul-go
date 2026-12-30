@@ -1,6 +1,6 @@
 {
- "version": "1.21",
- "apk": "YOL-AI-1.21.apk",
+ "version": "1.22",
+ "apk": "YOL-AI-1.22.apk",
  "support": true,
- "notes": "• Cərimələrdə «Sadə dildə» düyməsi: qanunun ağır mətnini el dilində, nümunə ilə izah edir\n• Yol nişanları: 265 nişan, hər birinin izahı, cəriməsi və oxşarları. Rənginə və formasına görə axtarış, öyrənmə kartları\n• Ana ekran: bloku basılı saxlayın, yerini, ölçüsünü, ikonunu dəyişin, çıxarın və ya başqası ilə əvəz edin. İstənilən funksiyanı ora əlavə etmək olar\n• Sürət şüşədə: sürət həddi, ekranın fırlanması, ölçü və rəng, qırmızı, yaşıl və ağ işıq\n• Avtomobil nömrəsi: hansı rayonun seriyasıdır, bütün seriyalar, nömrəni internetdə axtarmaq\n• Instagram və TikTok öz proqramında açılır, çatışmayan ünvanı yazmaq olar\n• Həddi bilinməyən radarların yanında təxmini hədd (razılığınızla, adsız)\n• Cərimə məbləğləri rəqəmlə və rəngli"
+ "notes": "• Benzin, dizel, qaz və şarjın qiyməti: ana ekranda və Alətlərdə\n• Musiqi yeniləndi: günün klipi, indi dinlənən, Top 10, Top 50 və yeni çıxanlar. Siyahı hər gün dəyişir\n• Meqabayta qənaət: klip video və ya şəkil kimi açılır\n• Ana ekranı düzəldəndə ikonlar yavaş və yumşaq tərpənir\n• Radarın yanında həddi və bu sürətlə cəriməni görürsünüz. Həddə az qalanda spidometr sarı olur\n• Yol işarələri: «Yol polisi» və «Zolaq kamerası»\n• Sürət şüşədə: növbəti döngənin oxu, məsafəsi və küçəsi\n• OBD: xətaları silmək, turbo təzyiqi, yanacaq sərfi, zəif akkumulyator xəbərdarlığı\n• Səfərlər: yanacaq, qənaət balı, günün yekunu (istəsəniz AI yazır)\n• Maşını qoyduğunuz yer özü yadda qalır, park taymeri vaxt bitməmiş xəbər verir\n• Maşın almazdan və texniki baxışdan əvvəl yoxlama: bir-bir baxın, nəticəni dərhal görün"
 }

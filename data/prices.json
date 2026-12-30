@@ -1,0 +1,44 @@
+{
+ "checked": "2026-12-30",
+ "prices": {
+  "92": {
+   "p": 1.15,
+   "by": "s"
+  },
+  "95": {
+   "p": 1.6,
+   "by": "c"
+  },
+  "98": {
+   "p": 2.3,
+   "by": "c"
+  },
+  "d": {
+   "p": 1.1,
+   "by": "s"
+  },
+  "lpg": {
+   "p": 0.7,
+   "by": "c"
+  },
+  "cng": {
+   "p": 0.4,
+   "by": "c"
+  },
+  "ev": {
+   "p": 0.3,
+   "by": "a"
+  },
+  "home": {
+   "p": 0.084,
+   "max": 0.15,
+   "by": "s"
+  }
+ },
+ "sources": [
+  "https://report.az/analitika/neft-bahalasir-yanacaq-bazari-sinaga-cekilir-azerbaycan-qlobal-bohrandan-nece-qorunur-tehlil",
+  "https://operativmm.az/az/benzin-qiymeti",
+  "https://regulator.gov.az/az/elektrik/elektrik-enerjisinin-olkedaxili-tarifleri",
+  "https://deqiqtv.com/"
+ ]
+}

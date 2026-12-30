@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.21, 30.12.2026
+Versiya 1.22, 30.12.2026
 
 ## Azərbaycanca
 
@@ -36,7 +36,7 @@ Yalnız siz razılıq verəndə yeriniz yaxınlıqdakı istifadəçilərə gör�
 
 **Süni intellekt**
 
-Yazdığınız sual, göndərdiyiniz şəkil və tərcümə olunan mətn cavab üçün Google-un Gemini xidmətinə gedir. Gemini cavab verməsə, tərcümə olunan cümlə adınız olmadan MyMemory xidmətinə gedir. Maşınınızın yazıları (yürüş, servis, sənəd vaxtı, xərclər) yalnız köməkçinin ayarlarında icazə vermisinizsə göndərilir. Dövlət nömrəsi, VIN və yer göndərilmir. Sadə əmrləri telefon özü başa düşür. Orada şəxsi sənəd və ya şifrə yazmayın.
+Yazdığınız sual, göndərdiyiniz şəkil və tərcümə olunan mətn cavab üçün Google-un Gemini xidmətinə gedir. Gemini cavab verməsə, tərcümə olunan cümlə adınız olmadan MyMemory xidmətinə gedir. Maşınınızın yazıları (yürüş, servis, sənəd vaxtı, xərclər) yalnız köməkçinin ayarlarında icazə vermisinizsə göndərilir. Səfər gününün yekunu üçün yalnız rəqəmlər (km, vaxt, əyləc sayı) gedir. Dövlət nömrəsi, VIN və yer göndərilmir. Sadə əmrləri telefon özü başa düşür. Orada şəxsi sənəd və ya şifrə yazmayın.
 
 **Kamera, mikrofon, Bluetooth**
 
@@ -44,7 +44,7 @@ Yalnız videoregistrator, səslə danışmaq, foto ilə tanıma və OBD səhifə
 
 **Yalnız telefonda qalanlar**
 
-Səfərlər, servis kitabçası, xərclər, sənədlərin vaxtı, köməkçi ilə söhbət, videolar və ayarlar. Android ehtiyat nüsxəsi açıqdırsa, telefon onları sizin Google hesabınıza köçürə bilər.
+Səfərlər, maşını qoyduğunuz yer, servis kitabçası, xərclər, sənədlərin vaxtı, köməkçi ilə söhbət, videolar və ayarlar. Android ehtiyat nüsxəsi açıqdırsa, telefon onları sizin Google hesabınıza köçürə bilər.
 
 **Başqa saytlar**
 
@@ -94,7 +94,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Искусственный интеллект**
 
-Ваш вопрос, отправленное фото и переводимый текст уходят в службу Google Gemini, чтобы получить ответ. Если Gemini не отвечает, предложение для перевода без вашего имени уходит в службу MyMemory. Записи о машине (пробег, сервис, сроки документов, расходы) отправляются, только если вы разрешили это в настройках помощника. Госномер, VIN и место не отправляются. Простые команды понимает сам телефон. Не пишите туда пароли и данные документов.
+Ваш вопрос, отправленное фото и переводимый текст уходят в службу Google Gemini, чтобы получить ответ. Если Gemini не отвечает, предложение для перевода без вашего имени уходит в службу MyMemory. Записи о машине (пробег, сервис, сроки документов, расходы) отправляются, только если вы разрешили это в настройках помощника. Для итога дня уходят только цифры (километры, время, число торможений). Госномер, VIN и место не отправляются. Простые команды понимает сам телефон. Не пишите туда пароли и данные документов.
 
 **Камера, микрофон, Bluetooth**
 
@@ -102,7 +102,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Что остаётся только в телефоне**
 
-Поездки, сервисная книжка, расходы, сроки документов, разговор с помощником, видео и настройки. Если на телефоне включена резервная копия Android, телефон может сохранить их в ваш аккаунт Google.
+Поездки, место, где вы оставили машину, сервисная книжка, расходы, сроки документов, разговор с помощником, видео и настройки. Если на телефоне включена резервная копия Android, телефон может сохранить их в ваш аккаунт Google.
 
 **Другие сайты**
 
@@ -152,7 +152,7 @@ Your location is visible to people close to you only if you agree. Only the last
 
 **Artificial intelligence**
 
-Your question, the photo you send and the text being translated go to Google Gemini to get an answer. If Gemini does not answer, the sentence to translate goes to MyMemory without your name. Your car records (mileage, service, document dates, expenses) are sent only if you allow it in the assistant settings. Your plate, VIN and location are not sent. Simple commands are understood on the phone itself. Do not write passwords or document details there.
+Your question, the photo you send and the text being translated go to Google Gemini to get an answer. If Gemini does not answer, the sentence to translate goes to MyMemory without your name. Your car records (mileage, service, document dates, expenses) are sent only if you allow it in the assistant settings. For the day’s summary only numbers go (kilometres, time, number of hard brakes). Your plate, VIN and location are not sent. Simple commands are understood on the phone itself. Do not write passwords or document details there.
 
 **Camera, microphone, Bluetooth**
 
@@ -160,7 +160,7 @@ Only on the dashcam, voice input, photo recognition and OBD pages, and only with
 
 **What stays on the phone only**
 
-Trips, the service book, expenses, document dates, your chat with the assistant, videos and settings. If Android backup is on, the phone may copy them to your own Google account.
+Trips, the place where you left the car, the service book, expenses, document dates, your chat with the assistant, videos and settings. If Android backup is on, the phone may copy them to your own Google account.
 
 **Other websites**
 

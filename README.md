@@ -8,7 +8,7 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.21.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.21"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.22.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: YOL AI 1.22"></a>
 
 Android 6.0 və yuxarı · 18 MB · Azərbaycanca, Русский, English
 
@@ -264,7 +264,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.21.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/YOL-AI-1.22.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## ❓ Tez-tez verilən suallar
 
