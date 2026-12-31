@@ -1,6 +1,6 @@
 {
- "version": "1.40",
- "apk": "RUL-GO-1.40.apk",
+ "version": "1.41",
+ "apk": "RUL-GO-1.41.apk",
  "support": true,
- "notes": "• Telefondakı mahnılar üçün süzgəc: qovluq, uzunluq və ölçü seçilir, WhatsApp səsləri gizlidir\n• Siyahılar yerini yadda saxlayır: içəridən qayıdanda başdan başlamır\n• «Sizin zövqünüz»: dinlədiklərinizə oxşar mahnılar özü seçilir\n• Pleyerin altında «Oxşar mahnılar»\n• YouTube pleylistiniz linklə əlavə olunur, giriş lazım deyil\n• Bu ay ən çox dinlədiyiniz mahnılar\n• Mahnı adları artıq tərcümə olunmur"
+ "notes": "• Xəritə canlandı: palmalar, insanlar, maşınlar və fənər işığı. Bunlar bəzəkdir, həqiqi hərəkəti göstərmir\n• Yol enlidir, evlər kənardadır: maşın rahat sığır\n• Marşrut qızılı işıq zolağıdır, döngə oxu da qızılı şüşədir\n• Yeni görünüş özü açılır. Köhnəsini xəritənin ayarlarında seçmək olar\n• Pleyerdə şüşə düymələr: oxut, dayandır, irəli, geri\n• Mahnının sözləri: oxunan sətir aydındır, qalanları yumşaq bulanır"
 }
