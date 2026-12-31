@@ -8,7 +8,7 @@
 
 **Бесплатное Android-приложение для водителей Азербайджана**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.34.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.34"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.34.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.34"></a>
 
 Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<br>Прежнее имя: YOL AI
 
@@ -293,7 +293,7 @@ Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<b
 2. Откройте скачанный файл. Если телефон спросит, выберите «Разрешить из этого источника».
 3. Нажмите **Установить**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/yol-ai-releases/main/RUL-GO-1.34.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.34.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
 
 ## Частые вопросы
 
