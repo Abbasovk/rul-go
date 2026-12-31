@@ -1,6 +1,6 @@
 {
- "version": "1.39",
- "apk": "RUL-GO-1.39.apk",
+ "version": "1.40",
+ "apk": "RUL-GO-1.40.apk",
  "support": true,
- "notes": "• Mahnı sözləri daha çox tapılır: indi ifaçının öz YouTube səhifəsindən də götürülür\n• Mahnının altında baxışla yanaşı YouTube laykları da görünür\n• «Gizlət» düyməsi: bəyənmədiyiniz mahnı siyahılardan çıxır\n• Mətn tapılmasa, internetdə axtarıb proqrama yapışdıra bilərsiniz\n• Tapılan mətn telefonda qalır, internetsiz də açılır"
+ "notes": "• Telefondakı mahnılar üçün süzgəc: qovluq, uzunluq və ölçü seçilir, WhatsApp səsləri gizlidir\n• Siyahılar yerini yadda saxlayır: içəridən qayıdanda başdan başlamır\n• «Sizin zövqünüz»: dinlədiklərinizə oxşar mahnılar özü seçilir\n• Pleyerin altında «Oxşar mahnılar»\n• YouTube pleylistiniz linklə əlavə olunur, giriş lazım deyil\n• Bu ay ən çox dinlədiyiniz mahnılar\n• Mahnı adları artıq tərcümə olunmur"
 }
