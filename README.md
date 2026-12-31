@@ -8,7 +8,7 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.37.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.37"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.38.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.38"></a>
 
 Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English<br>Sayt: <a href="https://abbasovk.github.io/rul-go/">abbasovk.github.io/rul-go</a> · Əvvəlki adı: YOL AI
 
@@ -295,7 +295,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.37.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.38.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## Tez-tez verilən suallar
 
