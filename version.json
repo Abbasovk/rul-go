@@ -1,6 +1,6 @@
 {
- "version": "1.42",
- "apk": "RUL-GO-1.42.apk",
+ "version": "1.43",
+ "apk": "RUL-GO-1.43.apk",
  "support": true,
- "notes": "• Xəritədə maşınlar həqiqi kimi gedir: məsafə saxlayır, yolayrıcında yol verir, başqa küçəyə dönür\n• Siz tıxacda yavaş gedəndə maşınlar arxadan gəlib növbəyə dayanır, yol boş olanda bir-iki maşın qalır\n• Ayarlarda: maşınların və palmaların sayı faizlə, yolun eni, ağaclar və insanlar ayrıca\n• Gəzdiyiniz yerlərin xəritəsi telefonda saxlanır: dərhal və internetsiz açılır\n• Marşrut və qabaqdakı küçələr əvvəlcədən yüklənir ki, xəritə ilişməsin"
+ "notes": "• Ayarlarda ana ekranın iki rejimi: \"Sadə\" və \"Tam\"\n• Sadə rejimdə yalnız ən lazımlı 5 şey var, qalan hər şey \"Daha çox\" düyməsindədir\n• Bloku basılı saxlayın: başqası ilə əvəz edin (məsələn, musiqi), kiçildin və yanına yenisini qoyun\n• İlk açılışda dildən sonra rejimi iki şəklə baxıb seçmək olur\n• Bələdçi seçdiyiniz rejimə uyğun yolu göstərir"
 }
