@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.34.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.34"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.35.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.35"></a>
 
 Android 6.0 or newer · 28 MB · Azərbaycanca, Русский, English<br>Website: <a href="https://abbasovk.github.io/rul-go/en/">abbasovk.github.io/rul-go</a> · Formerly YOL AI
 
@@ -89,6 +89,8 @@ Tap a cover to jump to its section.
 <img src="docs/en/map.webp" width="100%" alt="Map with buildings">
 
 - **4 themes:** Classic, Night, Sunset, Neon. The background, speedometer and buttons follow the map colour.
+- **Familiar buildings:** Government House, Maiden Tower, Flame Towers and 45 more places look like themselves.
+- **Small signs:** shop, bank, pharmacy, fuel and café logos stand in front of the building and keep the road clear.
 - **6 cars, any colour:** the car stays on the road, and the map and buildings turn with it.
 - **You choose the place and size:** under the speedometer, on top, at the side or full screen. Pinch to zoom.
 - **Drivers nearby:** only those who agreed are visible. You can send them a signal such as "Your brake light is out".
@@ -293,7 +295,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.34.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.35.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## Common questions
 
@@ -309,6 +311,6 @@ The gear button at the top right of the home screen.
 
 ---
 
-Fines and rules are for information, the official source is [e-qanun.az](https://e-qanun.az). AI can make mistakes. The car and records on the screens are samples. Map: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps.
+Fines and rules are for information, the official source is [e-qanun.az](https://e-qanun.az). AI can make mistakes. The car and records on the screens are samples. Map: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps. Logos belong to their owners.
 
 [Support the app](https://tips.az/rul_go#donate-form) · [Privacy](MEXFILIK.md) · <a href="README.md">Azərbaycanca</a> · <a href="README.ru.md">Русский</a> · <b>English</b>

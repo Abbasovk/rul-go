@@ -8,7 +8,7 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.34.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.34"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.35.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.35"></a>
 
 Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English<br>Sayt: <a href="https://abbasovk.github.io/rul-go/">abbasovk.github.io/rul-go</a> · Əvvəlki adı: YOL AI
 
@@ -89,6 +89,8 @@ Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English<br>Sa
 <img src="docs/az/map.webp" width="100%" alt="Binalı xəritə">
 
 - **4 mövzu:** Klassik, Gecə, Qürub, Neon. Fon, spidometr və düymələr xəritənin rənginə uyğunlaşır.
+- **Tanış binalar:** Hökumət Evi, Qız Qalası, Alov qüllələri və daha 45 yer öz görkəmindədir.
+- **Kiçik lövhələr:** mağaza, bank, aptek, yanacaq və kafe loqoları binanın qabağında durur, yolu örtmür.
 - **6 maşın, istənilən rəng:** maşın yolun üstündə gedir, xəritə dönəndə binalar da dönür.
 - **Yeri və ölçüsü sizdən:** spidometrin altında, yuxarıda, yanda və ya bütün ekranda. Barmaqla böyüdülür.
 - **Yaxındakı sürücülər:** yalnız özü razılıq verənlər görünür. Onlara "Stop işığınız yanmır" kimi siqnal göndərmək olur.
@@ -293,7 +295,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.34.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.35.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## Tez-tez verilən suallar
 
@@ -309,6 +311,6 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 
 ---
 
-Cərimə və qayda mətnləri məlumat üçündür, rəsmi mənbə: [e-qanun.az](https://e-qanun.az). AI səhv edə bilər. Ekranlardakı maşın və yazılar nümunədir. Xəritə: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps.
+Cərimə və qayda mətnləri məlumat üçündür, rəsmi mənbə: [e-qanun.az](https://e-qanun.az). AI səhv edə bilər. Ekranlardakı maşın və yazılar nümunədir. Xəritə: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps. Loqolar öz sahiblərinə məxsusdur.
 
 [Proqrama dəstək ol](https://tips.az/rul_go#donate-form) · [Şəxsi məlumatlar](MEXFILIK.md) · <b>Azərbaycanca</b> · <a href="README.ru.md">Русский</a> · <a href="README.en.md">English</a>

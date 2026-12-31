@@ -8,7 +8,7 @@
 
 **Бесплатное Android-приложение для водителей Азербайджана**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.34.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.34"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.35.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.35"></a>
 
 Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<br>Сайт: <a href="https://abbasovk.github.io/rul-go/ru/">abbasovk.github.io/rul-go</a> · Прежнее имя: YOL AI
 
@@ -89,6 +89,8 @@ Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<b
 <img src="docs/ru/map.webp" width="100%" alt="Карта со зданиями">
 
 - **4 темы:** Классика, Ночь, Закат, Неон. Фон, спидометр и кнопки подстраиваются под цвет карты.
+- **Знакомые здания:** Дом Советов, Девичья башня, Пламенные башни и ещё 45 мест выглядят как настоящие.
+- **Маленькие вывески:** логотипы магазинов, банков, аптек, заправок и кафе стоят перед зданием и не закрывают дорогу.
 - **6 машин, любой цвет:** машина едет по дороге, при повороте карта и здания поворачиваются вместе.
 - **Место и размер выбираете вы:** под спидометром, сверху, сбоку или на весь экран. Приближается пальцами.
 - **Водители рядом:** видны только те, кто сам согласился. Им можно послать сигнал, например «Не горит стоп-сигнал».
@@ -293,7 +295,7 @@ Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<b
 2. Откройте скачанный файл. Если телефон спросит, выберите «Разрешить из этого источника».
 3. Нажмите **Установить**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.34.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.35.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
 
 ## Частые вопросы
 
@@ -309,6 +311,6 @@ Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<b
 
 ---
 
-Тексты штрафов и правил даны для информации, официальный источник: [e-qanun.az](https://e-qanun.az). ИИ может ошибаться. Машина и записи на экранах: пример. Карта: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps.
+Тексты штрафов и правил даны для информации, официальный источник: [e-qanun.az](https://e-qanun.az). ИИ может ошибаться. Машина и записи на экранах: пример. Карта: © OpenStreetMap, OpenMapTiles, OpenFreeMap, Overture Maps. Логотипы принадлежат их владельцам.
 
 [Поддержать программу](https://tips.az/rul_go#donate-form) · [Личные данные](MEXFILIK.md) · <a href="README.md">Azərbaycanca</a> · <b>Русский</b> · <a href="README.en.md">English</a>
