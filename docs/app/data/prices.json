@@ -1,0 +1,169 @@
+{
+ "checked": "2026-12-30",
+ "prices": {
+  "92": {
+   "p": 1.15,
+   "by": "s"
+  },
+  "95": {
+   "p": 1.6,
+   "by": "c"
+  },
+  "98": {
+   "p": 2.3,
+   "by": "c"
+  },
+  "d": {
+   "p": 1.1,
+   "by": "s"
+  },
+  "lpg": {
+   "p": 0.7,
+   "by": "c"
+  },
+  "cng": {
+   "p": 0.4,
+   "by": "c"
+  },
+  "ev": {
+   "p": 0.3,
+   "by": "a"
+  },
+  "home": {
+   "p": 0.084,
+   "max": 0.15,
+   "by": "s"
+  }
+ },
+ "nets": [
+  {
+   "n": "SOCAR",
+   "p": {
+    "92": 1.15,
+    "95": 1.6,
+    "98": 2.3,
+    "d": 1.1,
+    "lpg": 0.7,
+    "cng": 0.4
+   }
+  },
+  {
+   "n": "Azpetrol",
+   "p": {
+    "92": 1.15,
+    "95": 1.6,
+    "d": 1.1,
+    "lpg": 0.7,
+    "cng": 0.4,
+    "ev": 0.24
+   }
+  },
+  {
+   "n": "LUKOIL",
+   "p": {
+    "92": 1.15,
+    "95": 1.6,
+    "d": 1.1
+   }
+  }
+ ],
+ "car": {
+  "duty": 30,
+  "moto": 15,
+  "recycle": [
+   [
+    4,
+    10
+   ],
+   [
+    10,
+    20
+   ],
+   [
+    20,
+    30
+   ],
+   [
+    30,
+    40
+   ]
+  ],
+  "insurance": [
+   [
+    1500,
+    50
+   ],
+   [
+    2000,
+    75
+   ],
+   [
+    2500,
+    100
+   ],
+   [
+    3000,
+    125
+   ],
+   [
+    3500,
+    150
+   ],
+   [
+    4000,
+    175
+   ],
+   [
+    4500,
+    200
+   ],
+   [
+    5000,
+    225
+   ],
+   [
+    99999,
+    250
+   ]
+  ],
+  "transfer": [
+   [
+    2000,
+    0,
+    0,
+    0.05
+   ],
+   [
+    3000,
+    100,
+    2000,
+    0.1
+   ],
+   [
+    4000,
+    200,
+    3000,
+    0.2
+   ],
+   [
+    5000,
+    400,
+    4000,
+    0.3
+   ]
+  ],
+  "over": 1500
+ },
+ "sources": [
+  "https://report.az/analitika/neft-bahalasir-yanacaq-bazari-sinaga-cekilir-azerbaycan-qlobal-bohrandan-nece-qorunur-tehlil",
+  "https://operativmm.az/az/benzin-qiymeti",
+  "https://regulator.gov.az/az/elektrik/elektrik-enerjisinin-olkedaxili-tarifleri",
+  "https://deqiqtv.com/",
+  "https://socar-petroleum.az/az/pages/mehsullar",
+  "https://azpetrol.az/products-and-services",
+  "https://lukoil.az/az/Biznes/Neft",
+  "https://e-qanun.az/framework/2860",
+  "https://oxu.az/iqtisadiyyat/azerbaycanda-neqliyyat-vasitelerinin-utilizasiya-haqqinin-meblegi-mueyyenlesdi-cedvel-video",
+  "https://www.cbar.az/law-155/decision-no-q-01"
+ ]
+}
