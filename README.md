@@ -10,7 +10,7 @@
 
 <a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.34.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.34"></a>
 
-Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English<br>Əvvəlki adı: YOL AI
+Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English<br>Sayt: <a href="https://abbasovk.github.io/rul-go/">abbasovk.github.io/rul-go</a> · Əvvəlki adı: YOL AI
 
 </div>
 
