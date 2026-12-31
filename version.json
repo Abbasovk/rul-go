@@ -1,6 +1,6 @@
 {
- "version": "1.38",
- "apk": "RUL-GO-1.38.apk",
+ "version": "1.39",
+ "apk": "RUL-GO-1.39.apk",
  "support": true,
- "notes": "• Pleyerdə kiçik video pəncərəsi yoxdur: video şəklin yerində oxuyur\n• Yeni versiya çıxanda telefona bildiriş gəlir: loqo ilə, bir toxunuşla yenilənir\n• «Şəkil» seçəndə şəkil daha böyükdür, video isə aşağı küncdədir\n• Uzun mahnı adları daha sətrin ortasında qırılmır"
+ "notes": "• Mahnı sözləri daha çox tapılır: indi ifaçının öz YouTube səhifəsindən də götürülür\n• Mahnının altında baxışla yanaşı YouTube laykları da görünür\n• «Gizlət» düyməsi: bəyənmədiyiniz mahnı siyahılardan çıxır\n• Mətn tapılmasa, internetdə axtarıb proqrama yapışdıra bilərsiniz\n• Tapılan mətn telefonda qalır, internetsiz də açılır"
 }
