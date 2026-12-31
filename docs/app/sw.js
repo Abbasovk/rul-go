@@ -1,6 +1,6 @@
 // İnternetsiz işləmək üçün. Proqram faylları versiya ilə, şəkillər isə bir dəfə saxlanılır.
-const V='b88e85e304', CORE='rg-'+V, IMG='rg-img-9604eca2';
-self.addEventListener('install',e=>e.waitUntil(caches.open(CORE).then(c=>c.addAll(["./","app.css?v=b88e85e304","app.js?v=b88e85e304","manifest.webmanifest","credits.html","img/icon-192.png","img/icon-180.png","data/x_az.json?v=b88e85e304","data/x_ru.json?v=b88e85e304","data/x_en.json?v=b88e85e304","data/prices.json?v=b88e85e304","data/fines.json?v=b88e85e304","data/radars.json?v=b88e85e304"])).then(()=>self.skipWaiting())));
+const V='b8c60edf62', CORE='rg-'+V, IMG='rg-img-9604eca2';
+self.addEventListener('install',e=>e.waitUntil(caches.open(CORE).then(c=>c.addAll(["./","app.css?v=b8c60edf62","app.js?v=b8c60edf62","manifest.webmanifest","credits.html","img/icon-192.png","img/icon-180.png","data/x_az.json?v=b8c60edf62","data/x_ru.json?v=b8c60edf62","data/x_en.json?v=b8c60edf62","data/prices.json?v=b8c60edf62","data/fines.json?v=b8c60edf62","data/radars.json?v=b8c60edf62"])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('rg-')&&n!==CORE&&n!==IMG).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
   const u=new URL(e.request.url); if(e.request.method!=='GET'||u.origin!==location.origin) return;

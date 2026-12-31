@@ -1,6 +1,6 @@
 {
- "version": "1.35",
- "apk": "RUL-GO-1.35.apk",
+ "version": "1.36",
+ "apk": "RUL-GO-1.36.apk",
  "support": true,
- "notes": "• Xəritədə tanış binalar öz görkəmindədir: Hökumət Evi, Qız Qalası, Alov qüllələri və daha 45 yer\n• Mağaza, bank, aptek, yanacaq və kafe loqoları binanın qabağında kiçik lövhə kimi görünür, yolu örtmür\n• Lövhələri söndürmək olur: Ayarlar → Xəritə\n• Xəritəni barmaqla çəkəndə marşrut xətti artıq yerindən tərpənmir"
+ "notes": "• Xəritədə maşın sağa və sola axıcı dönür: küncü kəsmir, tullanmır, yerində donmur\n• Xəritə maşının arxasınca yumşaq çevrilir\n• Marşrut xətti döngələrdə yuvarlaqdır\n• Sürət dəyişəndə xəritə yavaş-yavaş yaxınlaşır və uzaqlaşır"
 }
