@@ -1,6 +1,6 @@
 {
- "version": "1.36",
- "apk": "RUL-GO-1.36.apk",
+ "version": "1.37",
+ "apk": "RUL-GO-1.37.apk",
  "support": true,
- "notes": "• Xəritədə maşın sağa və sola axıcı dönür: küncü kəsmir, tullanmır, yerində donmur\n• Xəritə maşının arxasınca yumşaq çevrilir\n• Marşrut xətti döngələrdə yuvarlaqdır\n• Sürət dəyişəndə xəritə yavaş-yavaş yaxınlaşır və uzaqlaşır"
+ "notes": "• Musiqi yenidən qurulub: bölmə üçün 5, pleyer üçün 5 şüşə mövzu. Ayarlar → Musiqi mövzusu və ya musiqidə palitra düyməsi. İstədiyinizi qarışdırın\n• Mahnının sözləri iri və aydın görünür, sətrə toxunanda mahnı oraya keçir\n• Xəritədə yeni «Dəniz» mövzusu: tünd göy şəhər, ləpəli su, işıqlı marşrut\n• Bakı buxtası bütün xəritə mövzularında görünür\n• Xəritəni barmaqla sürüşdürəndə ox düyməsi çıxır: maşının hansı tərəfdə olduğunu göstərir, toxunanda maşın yenə ortadadır"
 }
