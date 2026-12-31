@@ -1,6 +1,6 @@
 {
- "version": "1.41",
- "apk": "RUL-GO-1.41.apk",
+ "version": "1.42",
+ "apk": "RUL-GO-1.42.apk",
  "support": true,
- "notes": "• Xəritə canlandı: palmalar, insanlar, maşınlar və fənər işığı. Bunlar bəzəkdir, həqiqi hərəkəti göstərmir\n• Yol enlidir, evlər kənardadır: maşın rahat sığır\n• Marşrut qızılı işıq zolağıdır, döngə oxu da qızılı şüşədir\n• Yeni görünüş özü açılır. Köhnəsini xəritənin ayarlarında seçmək olar\n• Pleyerdə şüşə düymələr: oxut, dayandır, irəli, geri\n• Mahnının sözləri: oxunan sətir aydındır, qalanları yumşaq bulanır"
+ "notes": "• Xəritədə maşınlar həqiqi kimi gedir: məsafə saxlayır, yolayrıcında yol verir, başqa küçəyə dönür\n• Siz tıxacda yavaş gedəndə maşınlar arxadan gəlib növbəyə dayanır, yol boş olanda bir-iki maşın qalır\n• Ayarlarda: maşınların və palmaların sayı faizlə, yolun eni, ağaclar və insanlar ayrıca\n• Gəzdiyiniz yerlərin xəritəsi telefonda saxlanır: dərhal və internetsiz açılır\n• Marşrut və qabaqdakı küçələr əvvəlcədən yüklənir ki, xəritə ilişməsin"
 }

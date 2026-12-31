@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.41, 31.12.2026
+Versiya 1.42, 31.12.2026
 
 ## Azərbaycanca
 
@@ -48,7 +48,7 @@ Yalnız videoregistrator, səslə danışmaq, foto ilə tanıma və OBD səhifə
 
 **Yalnız telefonda qalanlar**
 
-Səfərlər, maşını qoyduğunuz yer, servis kitabçası, xərclər, sənədlərin vaxtı, köməkçi ilə söhbət, videolar, hansı mahnını neçə dəfə dinlədiyiniz və ayarlar. Android ehtiyat nüsxəsi açıqdırsa, telefon onları sizin Google hesabınıza köçürə bilər.
+Səfərlər, maşını qoyduğunuz yer, gəzdiyiniz yerlərin xəritəsi və oralarda neçə dəfə olduğunuz, servis kitabçası, xərclər, sənədlərin vaxtı, köməkçi ilə söhbət, videolar, hansı mahnını neçə dəfə dinlədiyiniz və ayarlar. Android ehtiyat nüsxəsi açıqdırsa, telefon onları sizin Google hesabınıza köçürə bilər.
 
 **Başqa saytlar**
 
@@ -110,7 +110,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Что остаётся только в телефоне**
 
-Поездки, место, где вы оставили машину, сервисная книжка, расходы, сроки документов, разговор с помощником, видео, сколько раз вы слушали песни, и настройки. Если на телефоне включена резервная копия Android, телефон может сохранить их в ваш аккаунт Google.
+Поездки, место, где вы оставили машину, карта мест, где вы ездите, и сколько раз вы там были, сервисная книжка, расходы, сроки документов, разговор с помощником, видео, сколько раз вы слушали песни, и настройки. Если на телефоне включена резервная копия Android, телефон может сохранить их в ваш аккаунт Google.
 
 **Другие сайты**
 
@@ -172,7 +172,7 @@ Only on the dashcam, voice input, photo recognition and OBD pages, and only with
 
 **What stays on the phone only**
 
-Trips, the place where you left the car, the service book, expenses, document dates, your chat with the assistant, videos, how many times you played each song, and settings. If Android backup is on, the phone may copy them to your own Google account.
+Trips, the place where you left the car, the map of places you drive through and how often you were there, the service book, expenses, document dates, your chat with the assistant, videos, how many times you played each song, and settings. If Android backup is on, the phone may copy them to your own Google account.
 
 **Other websites**
 
