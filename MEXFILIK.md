@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.45, 01.01.2027
+Versiya 1.47, 01.01.2027
 
 ## Azərbaycanca
 
@@ -20,7 +20,7 @@ Ad, şəhər, maşın, şəkil və profildə yazdığınız qalan sahələr hesa
 
 **Yeriniz**
 
-Spidometr, radar və sürət həddi telefonun özündə hesablanır. Hava, marşrut, ünvan, sürət həddi və yaxındakı obyektlər üçün yeriniz və ya ətrafınız həmin xidmətlərə yalnız cavab almaq üçün göndərilir: Open-Meteo, OpenStreetMap, OSRM. Xəritədəki binalar OpenFreeMap saytından və GitHub-dakı öz faylımızdan (Microsoft və Overture Maps-in açıq məlumatı) yüklənir: onlara dəqiq yeriniz yox, 2–8 km-lik xəritə parçasının nömrəsi gedir.
+Spidometr, radar və sürət həddi telefonun özündə hesablanır. Hava, marşrut, ünvan, sürət həddi və yaxındakı obyektlər üçün yeriniz və ya ətrafınız həmin xidmətlərə yalnız cavab almaq üçün göndərilir: Open-Meteo, OpenStreetMap, OSRM. Getdiyiniz yolun başladığı küçənin adı üçün təxmini yer (100 m dəqiqliklə) OpenStreetMap-ə gedir. Xəritədəki binalar OpenFreeMap saytından və GitHub-dakı öz faylımızdan (Microsoft və Overture Maps-in açıq məlumatı) yüklənir: onlara dəqiq yeriniz yox, 2–8 km-lik xəritə parçasının nömrəsi gedir.
 
 **Radar yanında sürət**
 
@@ -48,7 +48,7 @@ Yalnız videoregistrator, səslə danışmaq, foto ilə tanıma və OBD səhifə
 
 **Yalnız telefonda qalanlar**
 
-Səfərlər, maşını qoyduğunuz yer, gəzdiyiniz yerlərin xəritəsi və oralarda neçə dəfə olduğunuz, servis kitabçası, xərclər, sənədlərin vaxtı, köməkçi ilə söhbət, videolar, hansı mahnını neçə dəfə dinlədiyiniz və ayarlar. Android ehtiyat nüsxəsi açıqdırsa, telefon onları sizin Google hesabınıza köçürə bilər.
+Səfərlər, getdiyiniz yolların tarixçəsi və oradakı tıxaclar (istədiyiniz vaxt silə bilərsiniz), maşını qoyduğunuz yer, gəzdiyiniz yerlərin xəritəsi və oralarda neçə dəfə olduğunuz, servis kitabçası, xərclər, sənədlərin vaxtı, köməkçi ilə söhbət, videolar, hansı mahnını neçə dəfə dinlədiyiniz və ayarlar. Android ehtiyat nüsxəsi açıqdırsa, telefon onları sizin Google hesabınıza köçürə bilər.
 
 **Başqa saytlar**
 
@@ -82,7 +82,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Ваше место**
 
-Спидометр, радары и лимит скорости считаются в самом телефоне. Для погоды, маршрута, адреса, лимита скорости и мест рядом ваше место или район отправляется этим службам только для получения ответа: Open-Meteo, OpenStreetMap, OSRM. Здания на карте загружаются с сайта OpenFreeMap и из нашего файла на GitHub (открытые данные Microsoft и Overture Maps): туда уходит не точное место, а номер участка карты размером 2–8 км.
+Спидометр, радары и лимит скорости считаются в самом телефоне. Для погоды, маршрута, адреса, лимита скорости и мест рядом ваше место или район отправляется этим службам только для получения ответа: Open-Meteo, OpenStreetMap, OSRM. Чтобы узнать название улицы, с которой вы выехали, в OpenStreetMap уходит примерное место (с точностью до 100 м). Здания на карте загружаются с сайта OpenFreeMap и из нашего файла на GitHub (открытые данные Microsoft и Overture Maps): туда уходит не точное место, а номер участка карты размером 2–8 км.
 
 **Скорость у радара**
 
@@ -110,7 +110,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Что остаётся только в телефоне**
 
-Поездки, место, где вы оставили машину, карта мест, где вы ездите, и сколько раз вы там были, сервисная книжка, расходы, сроки документов, разговор с помощником, видео, сколько раз вы слушали песни, и настройки. Если на телефоне включена резервная копия Android, телефон может сохранить их в ваш аккаунт Google.
+Поездки, история ваших маршрутов и пробок на них (её можно удалить в любой момент), место, где вы оставили машину, карта мест, где вы ездите, и сколько раз вы там были, сервисная книжка, расходы, сроки документов, разговор с помощником, видео, сколько раз вы слушали песни, и настройки. Если на телефоне включена резервная копия Android, телефон может сохранить их в ваш аккаунт Google.
 
 **Другие сайты**
 
@@ -144,7 +144,7 @@ Your name, city, car, photo and the other profile fields are visible to drivers 
 
 **Your location**
 
-The speedometer, speed cameras and speed limits are worked out on the phone. For weather, routes, addresses, speed limits and places nearby, your location or area is sent to these services only to get an answer: Open-Meteo, OpenStreetMap, OSRM. Buildings on the map come from OpenFreeMap and from our own file on GitHub (open data by Microsoft and Overture Maps): they get the number of a map tile 2–8 km wide, not your exact location.
+The speedometer, speed cameras and speed limits are worked out on the phone. For weather, routes, addresses, speed limits and places nearby, your location or area is sent to these services only to get an answer: Open-Meteo, OpenStreetMap, OSRM. To find the name of the street you set off from, an approximate place (to within 100 m) goes to OpenStreetMap. Buildings on the map come from OpenFreeMap and from our own file on GitHub (open data by Microsoft and Overture Maps): they get the number of a map tile 2–8 km wide, not your exact location.
 
 **Speed at cameras**
 
@@ -172,7 +172,7 @@ Only on the dashcam, voice input, photo recognition and OBD pages, and only with
 
 **What stays on the phone only**
 
-Trips, the place where you left the car, the map of places you drive through and how often you were there, the service book, expenses, document dates, your chat with the assistant, videos, how many times you played each song, and settings. If Android backup is on, the phone may copy them to your own Google account.
+Trips, the history of your routes and the jams on them (you can delete it at any time), the place where you left the car, the map of places you drive through and how often you were there, the service book, expenses, document dates, your chat with the assistant, videos, how many times you played each song, and settings. If Android backup is on, the phone may copy them to your own Google account.
 
 **Other websites**
 

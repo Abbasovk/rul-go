@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.45.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.45"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.47.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.47"></a>
 
 Android 6.0 or newer · 30 MB · Azərbaycanca, Русский, English<br>Website: <a href="https://abbasovk.github.io/rul-go/en/">abbasovk.github.io/rul-go</a> · Formerly YOL AI
 
@@ -77,6 +77,7 @@ Tap a cover to jump to its section.
 <img src="docs/en/drive.webp" width="100%" alt="Driving mode">
 
 - **Speedometer and limit:** the screen turns red and a voice warns you when you speed.
+- **My routes:** when you left, when you arrived and how long you lost in jams.
 - **Speed cameras:** a warning with the distance. It also works while Waze is open or the screen is off, with 5 looks on the map.
 - **Route:** turns are shown and spoken.
 - **Road marks:** potholes, accidents, speed bumps, reported by drivers.
@@ -247,7 +248,7 @@ The gear button at the top right of the home screen.
 
 | | what for |
 |---|---|
-| **Driving settings** | Speedometer size, warning colour, animation, voice, microphone button |
+| **Driving settings** | 5 speedometer styles, size, warning colour, animation, voice, microphone button |
 | **Speed camera alert** | Tells you when a camera is close |
 | **Alert in other apps too** | While Waze is open or the screen is off |
 | **Potholes, accidents, bumps** | Alerts from drivers' marks |
@@ -294,7 +295,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.45.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.47.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## Common questions
 

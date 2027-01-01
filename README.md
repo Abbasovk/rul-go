@@ -8,7 +8,7 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.45.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.45"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.47.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.47"></a>
 
 Android 6.0 və yuxarı · 30 MB · Azərbaycanca, Русский, English<br>Sayt: <a href="https://abbasovk.github.io/rul-go/">abbasovk.github.io/rul-go</a> · Əvvəlki adı: YOL AI
 
@@ -77,6 +77,7 @@ Android 6.0 və yuxarı · 30 MB · Azərbaycanca, Русский, English<br>Sa
 <img src="docs/az/drive.webp" width="100%" alt="Sürüş rejimi">
 
 - **Spidometr və hədd:** həddi aşanda ekran qızarır və səslə deyir.
+- **Getdiyim yollar:** nə vaxt çıxdınız, nə vaxt çatdınız, tıxacda nə qədər itirdiniz.
 - **Radarlar:** məsafə ilə xəbərdarlıq. Waze açıq olanda və ekran sönəndə də işləyir, xəritədə 5 görünüşü var.
 - **Marşrut:** dönmələr ekranda görünür və səslə deyilir.
 - **Yol işarələri:** çala, qəza, süni maneə. Sürücülər özləri qeyd edir.
@@ -247,7 +248,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 
 | | nə üçündür |
 |---|---|
-| **Sürüş ayarları** | Spidometrin ölçüsü, xəbərdarlığın rəngi, animasiya, səs, mikrofon düyməsi |
+| **Sürüş ayarları** | Spidometrin 5 görünüşü, ölçüsü, xəbərdarlığın rəngi, animasiya, səs, mikrofon düyməsi |
 | **Radar xəbərdarlığı** | Radara yaxınlaşanda xəbər verir |
 | **Başqa proqram açıq olanda da xəbər ver** | Waze açıq olanda və ekran sönəndə |
 | **Çala, qəza və süni maneə** | Sürücülərin işarələri ilə xəbərdarlıq |
@@ -294,7 +295,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.45.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.47.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## Tez-tez verilən suallar
 
