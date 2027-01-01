@@ -8,9 +8,9 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.44.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.44"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.45.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.45"></a>
 
-Android 6.0 or newer · 28 MB · Azərbaycanca, Русский, English<br>Website: <a href="https://abbasovk.github.io/rul-go/en/">abbasovk.github.io/rul-go</a> · Formerly YOL AI
+Android 6.0 or newer · 30 MB · Azərbaycanca, Русский, English<br>Website: <a href="https://abbasovk.github.io/rul-go/en/">abbasovk.github.io/rul-go</a> · Formerly YOL AI
 
 </div>
 
@@ -89,7 +89,7 @@ Tap a cover to jump to its section.
 <img src="docs/en/map.webp" width="100%" alt="Map with buildings">
 
 - **4 themes:** Classic, Night, Sunset, Neon. The background, speedometer and buttons follow the map colour.
-- **Familiar buildings:** Government House, Maiden Tower, Flame Towers and 45 more places look like themselves.
+- **Familiar buildings:** Government House, Maiden Tower, Flame Towers and 70 more places, hotels, mosques, theatres, metro entrances and police posts look like themselves.
 - **Small signs:** shop, bank, pharmacy, fuel and café logos stand in front of the building and keep the road clear.
 - **6 cars, any colour:** the car stays on the road, and the map and buildings turn with it.
 - **You choose the place and size:** under the speedometer, on top, at the side or full screen. Pinch to zoom.
@@ -294,7 +294,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.44.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.45.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## Common questions
 

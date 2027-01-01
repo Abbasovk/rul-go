@@ -8,9 +8,9 @@
 
 **Azərbaycan sürücüləri üçün pulsuz Android tətbiqi**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.44.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.44"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.45.apk"><img src="docs/az/load.png" width="330" alt="YÜKLƏ: RUL GO 1.45"></a>
 
-Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English<br>Sayt: <a href="https://abbasovk.github.io/rul-go/">abbasovk.github.io/rul-go</a> · Əvvəlki adı: YOL AI
+Android 6.0 və yuxarı · 30 MB · Azərbaycanca, Русский, English<br>Sayt: <a href="https://abbasovk.github.io/rul-go/">abbasovk.github.io/rul-go</a> · Əvvəlki adı: YOL AI
 
 </div>
 
@@ -89,7 +89,7 @@ Android 6.0 və yuxarı · 28 MB · Azərbaycanca, Русский, English<br>Sa
 <img src="docs/az/map.webp" width="100%" alt="Binalı xəritə">
 
 - **4 mövzu:** Klassik, Gecə, Qürub, Neon. Fon, spidometr və düymələr xəritənin rənginə uyğunlaşır.
-- **Tanış binalar:** Hökumət Evi, Qız Qalası, Alov qüllələri və daha 45 yer öz görkəmindədir.
+- **Tanış binalar:** Hökumət Evi, Qız Qalası, Alov qüllələri və daha 70 yer, otellər, məscidlər, teatrlar, metro girişləri və postlar öz görkəmindədir.
 - **Kiçik lövhələr:** mağaza, bank, aptek, yanacaq və kafe loqoları binanın qabağında durur, yolu örtmür.
 - **6 maşın, istənilən rəng:** maşın yolun üstündə gedir, xəritə dönəndə binalar da dönür.
 - **Yeri və ölçüsü sizdən:** spidometrin altında, yuxarıda, yanda və ya bütün ekranda. Barmaqla böyüdülür.
@@ -294,7 +294,7 @@ Ana ekranda yuxarı sağdakı dişli çarx düyməsi.
 2. Fayl yüklənəndə açın. Telefon soruşsa, "Bu mənbəyə icazə ver" seçin.
 3. **Quraşdır** düyməsinə toxunun.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.44.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.45.apk"><img src="docs/az/load.png" width="280" alt="YÜKLƏ"></a>
 
 ## Tez-tez verilən suallar
 

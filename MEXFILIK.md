@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.44, 01.01.2027
+Versiya 1.45, 01.01.2027
 
 ## Azərbaycanca
 
@@ -20,7 +20,7 @@ Ad, şəhər, maşın, şəkil və profildə yazdığınız qalan sahələr hesa
 
 **Yeriniz**
 
-Spidometr, radar və sürət həddi telefonun özündə hesablanır. Hava, marşrut, ünvan, sürət həddi və yaxındakı obyektlər üçün yeriniz və ya ətrafınız həmin xidmətlərə yalnız cavab almaq üçün göndərilir: Open-Meteo, OpenStreetMap, OSRM. Xəritədəki binalar OpenFreeMap saytından yüklənir: ona dəqiq yeriniz yox, təxminən 2 km-lik xəritə parçasının nömrəsi gedir.
+Spidometr, radar və sürət həddi telefonun özündə hesablanır. Hava, marşrut, ünvan, sürət həddi və yaxındakı obyektlər üçün yeriniz və ya ətrafınız həmin xidmətlərə yalnız cavab almaq üçün göndərilir: Open-Meteo, OpenStreetMap, OSRM. Xəritədəki binalar OpenFreeMap saytından və GitHub-dakı öz faylımızdan (Microsoft və Overture Maps-in açıq məlumatı) yüklənir: onlara dəqiq yeriniz yox, 2–8 km-lik xəritə parçasının nömrəsi gedir.
 
 **Radar yanında sürət**
 
@@ -82,7 +82,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Ваше место**
 
-Спидометр, радары и лимит скорости считаются в самом телефоне. Для погоды, маршрута, адреса, лимита скорости и мест рядом ваше место или район отправляется этим службам только для получения ответа: Open-Meteo, OpenStreetMap, OSRM. Здания на карте загружаются с сайта OpenFreeMap: он получает не точное место, а номер участка карты размером около 2 км.
+Спидометр, радары и лимит скорости считаются в самом телефоне. Для погоды, маршрута, адреса, лимита скорости и мест рядом ваше место или район отправляется этим службам только для получения ответа: Open-Meteo, OpenStreetMap, OSRM. Здания на карте загружаются с сайта OpenFreeMap и из нашего файла на GitHub (открытые данные Microsoft и Overture Maps): туда уходит не точное место, а номер участка карты размером 2–8 км.
 
 **Скорость у радара**
 
@@ -144,7 +144,7 @@ Your name, city, car, photo and the other profile fields are visible to drivers 
 
 **Your location**
 
-The speedometer, speed cameras and speed limits are worked out on the phone. For weather, routes, addresses, speed limits and places nearby, your location or area is sent to these services only to get an answer: Open-Meteo, OpenStreetMap, OSRM. Buildings on the map come from OpenFreeMap: it gets the number of a map tile about 2 km wide, not your exact location.
+The speedometer, speed cameras and speed limits are worked out on the phone. For weather, routes, addresses, speed limits and places nearby, your location or area is sent to these services only to get an answer: Open-Meteo, OpenStreetMap, OSRM. Buildings on the map come from OpenFreeMap and from our own file on GitHub (open data by Microsoft and Overture Maps): they get the number of a map tile 2–8 km wide, not your exact location.
 
 **Speed at cameras**
 
