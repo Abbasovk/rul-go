@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.47, 01.01.2027
+Versiya 1.48, 01.01.2027
 
 ## Azərbaycanca
 
@@ -17,6 +17,10 @@ E-poçtunuz, qeydiyyat və son giriş vaxtı Google Firebase-də saxlanılır. �
 **Profil və yazılar**
 
 Ad, şəhər, maşın, şəkil və profildə yazdığınız qalan sahələr hesabı olan sürücülərə görünür. Dövlət nömrəsi və WhatsApp yalnız siz açanda görünür. Çat mesajı, satış elanı, rəy, park kodu və yol işarəsi hamı üçündür. Proqramı yaradan onları bazada görə və qaydanı pozanı silə bilər.
+
+**Yer və servis əlavə etmək**
+
+Əlavə etdiyiniz yerin adı, nişanı, loqosu, yazdığınız nömrə və profillər yoxlanmaq üçün bazaya göndərilir, təsdiqdən sonra hamıya görünür. Proqramda kimin əlavə etdiyini yalnız onu yaradan görür.
 
 **Yeriniz**
 
