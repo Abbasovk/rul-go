@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.48, 01.01.2027
+Versiya 1.49, 01.01.2027
 
 ## Azərbaycanca
 

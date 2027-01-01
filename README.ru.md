@@ -8,7 +8,7 @@
 
 **Бесплатное Android-приложение для водителей Азербайджана**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.48.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.48"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.49.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.49"></a>
 
 Android 6.0 и новее · 29 МБ · Azərbaycanca, Русский, English<br>Сайт: <a href="https://abbasovk.github.io/rul-go/ru/">abbasovk.github.io/rul-go</a>
 
@@ -295,7 +295,7 @@ Android 6.0 и новее · 29 МБ · Azərbaycanca, Русский, English<b
 2. Откройте скачанный файл. Если телефон спросит, выберите «Разрешить из этого источника».
 3. Нажмите **Установить**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.48.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.49.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
 
 ## Частые вопросы
 
