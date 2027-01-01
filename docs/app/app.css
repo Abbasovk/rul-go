@@ -77,3 +77,4 @@ ol{padding:0;list-style:none;counter-reset:n;display:grid;gap:12px}ol li{counter
 .sg span{overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}.wl .btn{position:sticky;bottom:calc(var(--sb) + 14px);box-shadow:0 10px 34px rgba(3,8,20,.85)}
 .dr canvas{-webkit-mask:linear-gradient(transparent 4%,#000 46%);mask:linear-gradient(transparent 4%,#000 46%)}.dr .me{z-index:1}.dr .ov{z-index:2}.dr .ra{white-space:nowrap}
 .grid{align-items:start}
+.ws{font-size:13px;font-weight:500;color:var(--sub)}

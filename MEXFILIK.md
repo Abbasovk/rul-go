@@ -2,17 +2,21 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.50, 01.01.2027
+Versiya 1.51, 02.01.2027
 
 ## Azərbaycanca
 
 **Qısaca**
 
-Reklam yoxdur, məlumatınız satılmır, hərəkətləriniz statistika üçün izlənmir. Hesab açmadan da proqramın çox bölməsi işləyir.
+Reklam yoxdur, məlumatınız satılmır. Neçə nəfərin istifadə etdiyi sayılır, bunu proqramda «Şəxsi məlumatlar» səhifəsinin sonunda söndürmək olar. Hesab açmadan da proqramın çox bölməsi işləyir.
 
 **Hesab**
 
-E-poçtunuz, qeydiyyat və son giriş vaxtı Google Firebase-də saxlanılır. Şifrəni heç kim görə bilmir, proqramı yaradan da. Hesabsız istifadə edəndə sizə adsız nömrə verilir ki, bir adam iki dəfə səs verməsin.
+Nikiniz, e-poçtunuz (yazmısınızsa), qeydiyyat və son giriş vaxtı Google Firebase-də saxlanılır. Google ilə girəndə Google hesabınızın adı və şəkli də ora düşür. Şifrəni heç kim görə bilmir, proqramı yaradan da. Hesabsız istifadə edəndə sizə adsız nömrə verilir ki, bir adam iki dəfə səs verməsin.
+
+**İstifadəçi sayı**
+
+Proqram açıq olanda bazaya bunlar yazılır: telefonun markası və modeli, Android versiyası, dil, proqramın versiyası, ilk və son açdığınız vaxt, neçə dəfə açdığınız və son 14 gündə hansı günlər. Hesabınız varsa, bu yazı ona bağlanır: proqramı yaradan kimin nə vaxt daxil olduğunu görür. Yeriniz və proqramda nə etdiyiniz yazılmır. Başqa heç kim görmür. Söndürəndə yazı bazadan silinir.
 
 **Profil və yazılar**
 
@@ -74,15 +78,23 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Коротко**
 
-Рекламы нет, ваши данные не продаются, ваши действия не отслеживаются для статистики. Большая часть разделов работает и без аккаунта.
+Рекламы нет, ваши данные не продаются. Мы считаем, сколько человек пользуется программой, это можно выключить в программе, внизу страницы «Личные данные». Большая часть разделов работает и без аккаунта.
 
 **Аккаунт**
 
-Почта, время регистрации и последнего входа хранятся в Google Firebase. Пароль не может увидеть никто, даже создатель программы. Без аккаунта вам даётся номер без имени, чтобы один человек не голосовал дважды.
+Ник, почта (если вы её указали), время регистрации и последнего входа хранятся в Google Firebase. При входе через Google туда попадают и имя с фото вашего аккаунта Google. Пароль не видит никто, даже создатель программы. Если аккаунта нет, вам даётся безымянный номер, чтобы один человек не голосовал дважды.
+
+**Число пользователей**
+
+Когда программа открыта, в базу записываются: марка и модель телефона, версия Android, язык, версия программы, время первого и последнего входа, сколько раз вы её открывали и в какие из последних 14 дней. Если у вас есть аккаунт, запись связана с ним: создатель программы видит, кто и когда заходил. Ваше место и то, что вы делаете в программе, не записываются. Больше никто этого не видит. Если выключить, запись удаляется из базы.
 
 **Профиль и записи**
 
 Имя, город, машина, фото и остальные поля профиля видны водителям с аккаунтом. Госномер и WhatsApp видны, только если вы сами их открыли. Сообщение в чате, объявление, отзыв, код парковки и отметка на дороге видны всем. Создатель программы видит их в базе и может удалить то, что нарушает правила.
+
+**Добавление мест и сервисов**
+
+Название, место, логотип, номер и профили, которые вы указали, отправляются в базу на проверку и после одобрения видны всем. В программе видно только её создателю, кто добавил место.
 
 **Ваше место**
 
@@ -136,15 +148,23 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **In short**
 
-There are no ads, your data is not sold, and your actions are not tracked for statistics. Most sections work without an account.
+There are no ads and your data is not sold. We count how many people use the app; you can turn this off in the app, at the bottom of the “Personal data” page. Most sections work without an account.
 
 **Account**
 
-Your e-mail and the time of sign-up and last sign-in are stored in Google Firebase. Nobody can see your password, not even the author of the app. Without an account you get a nameless number so that one person cannot vote twice.
+Your username, e-mail (if you gave it), sign-up time and last sign-in time are stored in Google Firebase. If you sign in with Google, your Google account name and photo go there too. Nobody can see your password, not even the app's creator. Without an account you get an anonymous number so that one person can't vote twice.
+
+**User count**
+
+While the app is open, this is stored: phone brand and model, Android version, language, app version, the time of your first and last visit, how many times you opened it and on which of the last 14 days. If you have an account, the record is linked to it: the app's creator sees who visited and when. Your location and what you do in the app are not recorded. Nobody else sees it. Turning it off deletes the record.
 
 **Profile and posts**
 
 Your name, city, car, photo and the other profile fields are visible to drivers with an account. Your plate and WhatsApp are visible only if you turn them on. Chat messages, sale ads, reviews, parking codes and road reports are for everyone. The author of the app can see them in the database and can delete what breaks the rules.
+
+**Adding places and services**
+
+The name, location, logo, phone number and profiles you enter are sent for a check and become visible to everyone after approval. In the app, only its author sees who added them.
 
 **Your location**
 
