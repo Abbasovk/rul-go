@@ -1,5 +1,5 @@
 {
- "v": 7,
+ "v": 8,
  "files": {
   "fines.json": {
    "h": "f14eda1c8882ea49d09d4e8bf4b2ebeade3f40585e1c330ff85f135eb7dc1d78",
@@ -30,8 +30,8 @@
    "s": 3
   },
   "prices.json": {
-   "h": "742cd8d75099c17cc25f82acc7efa186b058c1b79065d643fcc5b5541728c7a7",
-   "s": 2078
+   "h": "71fc8dcc3b9bf14ed74508200e3b8cdce9869c303365dddd0fc7960c95a5f0c4",
+   "s": 2355
   },
   "memes.json": {
    "h": "0c0bb3780e1e3830e22cc50418fcd88ff0fe39ce4dcd4c94733717e1df7edf6e",
