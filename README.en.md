@@ -8,7 +8,7 @@
 
 **A free Android app for drivers in Azerbaijan**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.43.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.43"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.44.apk"><img src="docs/en/load.png" width="330" alt="DOWNLOAD: RUL GO 1.44"></a>
 
 Android 6.0 or newer · 28 MB · Azərbaycanca, Русский, English<br>Website: <a href="https://abbasovk.github.io/rul-go/en/">abbasovk.github.io/rul-go</a> · Formerly YOL AI
 
@@ -77,7 +77,7 @@ Tap a cover to jump to its section.
 <img src="docs/en/drive.webp" width="100%" alt="Driving mode">
 
 - **Speedometer and limit:** the screen turns red and a voice warns you when you speed.
-- **Speed cameras:** a warning with the distance. It also works while Waze is open or the screen is off.
+- **Speed cameras:** a warning with the distance. It also works while Waze is open or the screen is off, with 5 looks on the map.
 - **Route:** turns are shown and spoken.
 - **Road marks:** potholes, accidents, speed bumps, reported by drivers.
 - **My trips:** distance, time and a driving score, kept only on your phone.
@@ -159,7 +159,6 @@ Tap a cover to jump to its section.
 
 - **Read in your language:** choose az, ru or en and all messages appear in it.
 - **Replies, reactions, GIFs,** driver profiles and car ads.
-- **Memes and jokes** from the internet, fresh every day.
 - **Music:** the official YouTube player and songs on your phone.
 
 <a id="games"></a>
@@ -295,7 +294,7 @@ The gear button at the top right of the home screen.
 2. Open the downloaded file. If the phone asks, choose "Allow from this source".
 3. Tap **Install**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.43.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.44.apk"><img src="docs/en/load.png" width="280" alt="DOWNLOAD"></a>
 
 ## Common questions
 

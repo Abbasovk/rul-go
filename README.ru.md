@@ -8,7 +8,7 @@
 
 **Бесплатное Android-приложение для водителей Азербайджана**
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.43.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.43"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.44.apk"><img src="docs/ru/load.png" width="330" alt="СКАЧАТЬ: RUL GO 1.44"></a>
 
 Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<br>Сайт: <a href="https://abbasovk.github.io/rul-go/ru/">abbasovk.github.io/rul-go</a> · Прежнее имя: YOL AI
 
@@ -77,7 +77,7 @@ Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<b
 <img src="docs/ru/drive.webp" width="100%" alt="Режим вождения">
 
 - **Спидометр и лимит:** при превышении экран краснеет и звучит голос.
-- **Радары:** предупреждение с расстоянием. Работает и при открытом Waze, и при погашенном экране.
+- **Радары:** предупреждение с расстоянием. Работает и при открытом Waze, и при погашенном экране, на карте 5 видов на выбор.
 - **Маршрут:** повороты видны на экране и озвучиваются.
 - **Отметки на дороге:** яма, авария, лежачий полицейский. Их ставят сами водители.
 - **Мои поездки:** расстояние, время и балл вождения. Остаётся только в телефоне.
@@ -159,7 +159,6 @@ Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<b
 
 - **Читайте на своём языке:** выберите az, ru или en, и все сообщения будут на нём.
 - **Ответы, реакции, GIF,** профиль водителя и объявления о машинах.
-- **Мемы и анекдоты** из интернета, свежие каждый день.
 - **Музыка:** официальный плеер YouTube и песни из телефона.
 
 <a id="games"></a>
@@ -295,7 +294,7 @@ Android 6.0 и новее · 28 МБ · Azərbaycanca, Русский, English<b
 2. Откройте скачанный файл. Если телефон спросит, выберите «Разрешить из этого источника».
 3. Нажмите **Установить**.
 
-<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.43.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
+<a href="https://raw.githubusercontent.com/Abbasovk/rul-go/main/RUL-GO-1.44.apk"><img src="docs/ru/load.png" width="280" alt="СКАЧАТЬ"></a>
 
 ## Частые вопросы
 
