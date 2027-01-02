@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.52.2, 02.01.2027
+Versiya 1.53, 02.01.2027
 
 ## Azərbaycanca
 
@@ -49,6 +49,18 @@ Yalnız siz razılıq verəndə yeriniz yaxınlıqdakı istifadəçilərə gör�
 **Oyunlar**
 
 Telefonla və tək oynanan oyunlar telefonun özündə qalır. Onlayn oyunda adınız, gedişlər və oyunun içindəki mesajlar bazada saxlanılır və yalnız eyni oyunda olanlara (ən çox dörd nəfər) görünür. Rəqib axtaranda adınızı hesabı olan sürücülər görür. Bitmiş oyun 3 gündən sonra, oynayanlardan biri proqramı açanda silinir.
+
+**Oyun reytinqi**
+
+Yalnız özünüz qoşulanda: adınız, hər oyundakı xalınız, düz və səhv cavablarınızın sayı, qələbə, uduzma və orta cavab vaxtı hamıya görünür. «Reytinqdən çıx» basanda bazadan silinir, hesab silinəndə də.
+
+**Dəstək çeki**
+
+Çekin şəkli, məbləğ və ad bazaya göndərilir, onları yalnız siz və proqramı yaradan oxuya bilir. Təsdiqdən sonra şəkil silinir, ad və seçmisinizsə məbləğ hamıya görünür. Adı boş qoysanız, «Anonim» yazılır.
+
+**Vəkil səhifəsi**
+
+Vəkil özü yazır: ad, vəsiqə nömrəsi, telefon, şəhər, işləri, qiymət və profil şəkli. Təsdiqdən sonra hamıya görünür. Səhifəni istənilən vaxt özü götürə bilər, onda daha heç kimə görünmür; hesab silinəndə də belə olur. Rəsmi siyahıdakı vəkillərin adı, vəsiqə nömrəsi və şəhəri Vəkillər Kollegiyasının açıq reyestrindəndir, telefonu hər dəfə həmin reyestrdən oxunur. Siyahıda görünmək istəmirsinizsə, bizə yazın: gizlədirik.
 
 **Süni intellekt**
 
@@ -124,6 +136,18 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 Игры с телефоном и в одиночку остаются в самом телефоне. В онлайн-игре имя, ходы и сообщения внутри игры хранятся в базе и видны только тем, кто в этой же игре (не больше четырёх человек). Когда вы ищете соперника, ваше имя видят водители с аккаунтом. Законченная игра удаляется через 3 дня, когда кто-то из игроков откроет программу.
 
+**Рейтинг игр**
+
+Только если вы сами присоединились: всем видны ваше имя, очки в каждой игре, число верных и неверных ответов, победы, поражения и среднее время ответа. При нажатии «Выйти из рейтинга» удаляется из базы, при удалении аккаунта тоже.
+
+**Чек поддержки**
+
+Фото чека, сумма и имя отправляются в базу, прочитать их можете только вы и создатель программы. После подтверждения фото удаляется, имя и, если вы выбрали, сумма видны всем. Если имя не указано, будет «Аноним».
+
+**Страница адвоката**
+
+Адвокат пишет сам: имя, номер удостоверения, телефон, город, дела, цену и фото профиля. После подтверждения видно всем. Страницу он может убрать в любой момент, тогда её никто не видит; при удалении аккаунта то же самое. Имя, номер удостоверения и город адвокатов официального списка взяты из открытого реестра Коллегии адвокатов, телефон каждый раз читается из этого реестра. Если не хотите быть в списке, напишите нам: скроем.
+
 **Искусственный интеллект**
 
 Ваш вопрос, отправленное фото и переводимый текст уходят в службу Google Gemini, чтобы получить ответ. Если Gemini не отвечает, предложение для перевода без вашего имени уходит в службу MyMemory. Записи о машине (пробег, сервис, сроки документов, расходы) отправляются, только если вы разрешили это в настройках помощника. Для итога дня уходят только цифры (километры, время, число торможений). Госномер, VIN и место не отправляются. Простые команды понимает сам телефон. Не пишите туда пароли и данные документов.
@@ -197,6 +221,18 @@ Your location is visible to people close to you only if you agree. Only the last
 **Games**
 
 Games against the phone and solo games stay on the phone. In an online game your name, moves and in-game messages are stored in the database and seen only by the people in that game (four at most). While you look for an opponent, drivers with an account see your name. A finished game is deleted after 3 days, when one of the players opens the app.
+
+**Game rating**
+
+Only if you join yourself: your name, points in each game, right and wrong answers, wins, losses and average answer time are visible to everyone. Tapping “Leave the rating” removes it from the database, and so does deleting your account.
+
+**Support receipt**
+
+The receipt photo, amount and name are sent to the database, where only you and the app’s creator can read them. After approval the photo is deleted, and your name and, if you chose so, the amount are visible to everyone. If you leave the name empty, it says “Anonymous”.
+
+**Lawyer page**
+
+The lawyer writes it: name, licence number, phone, city, cases, price and profile photo. Visible to everyone after approval. They can take the page down at any time and nobody sees it any more; the same happens when the account is deleted. Names, licence numbers and cities in the official list come from the Bar Association’s public register, and the phone is read from it each time. If you do not want to be listed, write to us and we will hide you.
 
 **Artificial intelligence**
 
