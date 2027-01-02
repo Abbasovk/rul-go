@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.52.1, 02.01.2027
+Versiya 1.52.2, 02.01.2027
 
 ## Azərbaycanca
 
@@ -64,7 +64,7 @@ Səfərlər, getdiyiniz yolların tarixçəsi və oradakı tıxaclar (istədiyin
 
 **Başqa saytlar**
 
-Musiqi axtarışı Deezer, LRCLIB və YouTube-a gedir. Yanacaq qiymətlərini yeniləyəndə proqram operativmm.az saytını oxuyur, haqqınızda heç nə göndərmir. Cərimə, xəbər və başqa saytlar proqramın içində açılanda onların öz qaydaları işləyir. RUL GO orada yazdığınız şifrəni və kart nömrəsini saxlamır. Dəstək düyməsi tips.az saytını brauzerin öz pəncərəsində açır, ödəniş yalnız orada olur.
+Musiqi axtarışı Deezer, LRCLIB və YouTube-a gedir. Yanacaq qiymətlərini yeniləyəndə proqram operativmm.az saytını oxuyur, haqqınızda heç nə göndərmir. Cərimə, xəbər və başqa saytlar proqramın içində açılanda onların öz qaydaları işləyir. RUL GO orada yazdığınız şifrəni və kart nömrəsini saxlamır. Dəstək köçürməsi M10 tətbiqində edilir, RUL GO ödəniş məlumatınızı görmür.
 
 **Xəta hesabatı**
 
@@ -138,7 +138,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Другие сайты**
 
-Поиск музыки идёт через Deezer, LRCLIB и YouTube. Когда вы обновляете цены на топливо, программа читает сайт operativmm.az и ничего о вас не отправляет. Когда внутри программы открывается сайт штрафов, новостей или другой сайт, там действуют его правила. RUL GO не сохраняет пароли и номера карт, которые вы там вводите. Кнопка поддержки открывает сайт tips.az в собственном окне браузера, оплата идёт только там.
+Поиск музыки идёт через Deezer, LRCLIB и YouTube. Когда вы обновляете цены на топливо, программа читает сайт operativmm.az и ничего о вас не отправляет. Когда внутри программы открывается сайт штрафов, новостей или другой сайт, там действуют его правила. RUL GO не сохраняет пароли и номера карт, которые вы там вводите. Перевод поддержки делается в приложении M10, RUL GO не видит ваши платёжные данные.
 
 **Отчёт об ошибке**
 
@@ -212,7 +212,7 @@ Trips, the history of your routes and the jams on them (you can delete it at any
 
 **Other websites**
 
-Music search goes to Deezer, LRCLIB and YouTube. When you refresh fuel prices, the app reads operativmm.az and sends nothing about you. When a fines, news or other website opens inside the app, its own rules apply. RUL GO does not save passwords or card numbers you type there. The support button opens tips.az in the browser's own window and payment happens only there.
+Music search goes to Deezer, LRCLIB and YouTube. When you refresh fuel prices, the app reads operativmm.az and sends nothing about you. When a fines, news or other website opens inside the app, its own rules apply. RUL GO does not save passwords or card numbers you type there. Support transfers are made in the M10 app; RUL GO does not see your payment details.
 
 **Crash report**
 
