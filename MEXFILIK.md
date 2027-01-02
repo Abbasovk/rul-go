@@ -2,7 +2,7 @@
 
 [Azərbaycanca](#azərbaycanca) · [Русский](#русский) · [English](#english)
 
-Versiya 1.51, 02.01.2027
+Versiya 1.52, 02.01.2027
 
 ## Azərbaycanca
 
@@ -16,11 +16,15 @@ Nikiniz, e-poçtunuz (yazmısınızsa), qeydiyyat və son giriş vaxtı Google F
 
 **İstifadəçi sayı**
 
-Proqram açıq olanda bazaya bunlar yazılır: telefonun markası və modeli, Android versiyası, dil, proqramın versiyası, ilk və son açdığınız vaxt, neçə dəfə açdığınız və son 14 gündə hansı günlər. Hesabınız varsa, bu yazı ona bağlanır: proqramı yaradan kimin nə vaxt daxil olduğunu görür. Yeriniz və proqramda nə etdiyiniz yazılmır. Başqa heç kim görmür. Söndürəndə yazı bazadan silinir.
+Proqram açıq olanda bazaya bunlar yazılır: telefonun markası və modeli, Android versiyası, dil, proqramın versiyası, ilk və son açdığınız vaxt, neçə dəfə açdığınız və son 14 gündə hansı günlər. Hesabınız varsa, bu yazı ona bağlanır: proqramı yaradan kimin nə vaxt daxil olduğunu görür. Yeriniz və proqramda nə etdiyiniz yazılmır. Başqa heç kim görmür, hamıya yalnız ümumi say göstərilə bilər. Söndürəndə yazı bazadan silinir.
 
 **Profil və yazılar**
 
 Ad, şəhər, maşın, şəkil və profildə yazdığınız qalan sahələr hesabı olan sürücülərə görünür. Dövlət nömrəsi və WhatsApp yalnız siz açanda görünür. Çat mesajı, satış elanı, rəy, park kodu və yol işarəsi hamı üçündür. Proqramı yaradan onları bazada görə və qaydanı pozanı silə bilər.
+
+**Şəxsi mesajlar**
+
+Mesajı proqramda yalnız yazan və alan görür. Bazada şifrələnmədən saxlanılır, ona görə oraya şifrə, kart nömrəsi və sənəd yazmayın. Öz mesajınızı hər iki tərəfdən silə bilərsiniz.
 
 **Yer və servis əlavə etmək**
 
@@ -68,7 +72,7 @@ Proqram qəfil bağlanıbsa, növbəti açılışda soruşur. Yalnız "Göndər"
 
 **Hesabı silmək**
 
-Profil → "Hesabı sil". Hesab, profil, elan, onlayn oyunlar, çat mesajları, GIF-lər və rəylərin mətni silinir. Ad yazılmayan təklif, zarafat, park kodu, yol işarəsi, şikayət, bəyənmə və rəyin ulduzu adsız qalır.
+Profil → "Hesabı sil". Hesab, profil, elan, onlayn oyunlar, çat və şəxsi mesajlar, GIF-lər və rəylərin mətni silinir. Ad yazılmayan təklif, zarafat, park kodu, yol işarəsi, şikayət, bəyənmə və rəyin ulduzu adsız qalır.
 
 **Suallar**
 
@@ -86,11 +90,15 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Число пользователей**
 
-Когда программа открыта, в базу записываются: марка и модель телефона, версия Android, язык, версия программы, время первого и последнего входа, сколько раз вы её открывали и в какие из последних 14 дней. Если у вас есть аккаунт, запись связана с ним: создатель программы видит, кто и когда заходил. Ваше место и то, что вы делаете в программе, не записываются. Больше никто этого не видит. Если выключить, запись удаляется из базы.
+Когда программа открыта, в базу записываются: марка и модель телефона, версия Android, язык, версия программы, время первого и последнего входа, сколько раз вы её открывали и в какие из последних 14 дней. Если у вас есть аккаунт, запись связана с ним: создатель программы видит, кто и когда заходил. Ваше место и то, что вы делаете в программе, не записываются. Больше никто этого не видит, всем может показываться только общее число. Если выключить, запись удаляется из базы.
 
 **Профиль и записи**
 
 Имя, город, машина, фото и остальные поля профиля видны водителям с аккаунтом. Госномер и WhatsApp видны, только если вы сами их открыли. Сообщение в чате, объявление, отзыв, код парковки и отметка на дороге видны всем. Создатель программы видит их в базе и может удалить то, что нарушает правила.
+
+**Личные сообщения**
+
+В программе сообщение видят только отправитель и получатель. В базе оно хранится без шифрования, поэтому не пишите там пароли, номера карт и документы. Своё сообщение можно удалить у обоих.
 
 **Добавление мест и сервисов**
 
@@ -138,7 +146,7 @@ Proqramı yaradana "Proqram haqqında" səhifəsindən yaza bilərsiniz.
 
 **Как удалить аккаунт**
 
-Профиль → «Удалить аккаунт». Удаляются аккаунт, профиль, объявление, онлайн-игры, сообщения чата, GIF и текст отзывов. Предложения без имени, шутки, коды парковки, отметки на дороге, жалобы, лайки и звёзды отзывов остаются без имени.
+Профиль → «Удалить аккаунт». Удаляются аккаунт, профиль, объявление, онлайн-игры, сообщения чата и личные сообщения, GIF и текст отзывов. Предложения без имени, шутки, коды парковки, отметки на дороге, жалобы, лайки и звёзды отзывов остаются без имени.
 
 **Вопросы**
 
@@ -156,11 +164,15 @@ Your username, e-mail (if you gave it), sign-up time and last sign-in time are s
 
 **User count**
 
-While the app is open, this is stored: phone brand and model, Android version, language, app version, the time of your first and last visit, how many times you opened it and on which of the last 14 days. If you have an account, the record is linked to it: the app's creator sees who visited and when. Your location and what you do in the app are not recorded. Nobody else sees it. Turning it off deletes the record.
+While the app is open, this is stored: phone brand and model, Android version, language, app version, the time of your first and last visit, how many times you opened it and on which of the last 14 days. If you have an account, the record is linked to it: the app's creator sees who visited and when. Your location and what you do in the app are not recorded. Nobody else sees it; only the total number may be shown to everyone. Turning it off deletes the record.
 
 **Profile and posts**
 
 Your name, city, car, photo and the other profile fields are visible to drivers with an account. Your plate and WhatsApp are visible only if you turn them on. Chat messages, sale ads, reviews, parking codes and road reports are for everyone. The author of the app can see them in the database and can delete what breaks the rules.
+
+**Private messages**
+
+In the app only the sender and the recipient see a message. It is stored in the database unencrypted, so do not write passwords, card numbers or documents there. You can delete your own message for both sides.
 
 **Adding places and services**
 
@@ -208,7 +220,7 @@ If the app closed suddenly, it asks you the next time it opens. Only if you tap 
 
 **Deleting your account**
 
-Profile → "Delete account". The account, profile, ad, online games, chat messages, GIFs and review texts are deleted. Unsigned suggestions, jokes, parking codes, road marks, reports, likes and review stars stay without a name.
+Profile → "Delete account". The account, profile, ad, online games, chat and private messages, GIFs and review texts are deleted. Unsigned suggestions, jokes, parking codes, road marks, reports, likes and review stars stay without a name.
 
 **Questions**
 
